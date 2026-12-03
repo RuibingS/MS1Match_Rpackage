@@ -123,7 +123,7 @@ join_annotation_results <- function(FT,
     #                              downgraded from Tier1c in either case)
     #   Tier1d_NeutralLoss        (cpp Phase 1 — feature in Phase 1 lib group)
     #   Tier1a_exp_AnnoMatch    (cpp Phase 2 — feature NOT in Phase 1)
-    #   Tier1c_exp_NeutralLoss    (cpp Phase 2 — feature NOT in Phase 1)
+    #   Tier1d_exp_NeutralLoss    (cpp Phase 2 — feature NOT in Phase 1)
     #   Tier2_Unexplained         (cpp — in group but no Tier-1 rule fires)
     # Priority: 1a > 1b > 1c > 1d > 2 > 1a_exp > 1b_exp > 1c_exp > 1d_exp
     # Tier2 (Unexplained) is a Phase 1 assignment — the feature IS in a
@@ -132,7 +132,10 @@ join_annotation_results <- function(FT,
       # ── Phase 1 ─────────────────────────────────────────────────────────
       grepl("^Tier1a_AnnoMatch$|^Tier1a$|^1a$",
                                    tier, ignore.case = TRUE) ~ 1L,
-      grepl("^Tier1b",             tier, ignore.case = TRUE) ~ 2L,   # Tier1b_Isotope
+      # exact match: "^Tier1b" alone would also catch Tier1b_exp_Isotope and
+      # rank it above Tier1d / Tier2
+      grepl("^Tier1b_Isotope$|^Tier1b$|^1b$",
+                                   tier, ignore.case = TRUE) ~ 2L,   # Tier1b_Isotope
       grepl("^Tier1c_MS2Fragment$|^Tier1c$|^1c$",
                                    tier, ignore.case = TRUE) ~ 3L,
       grepl("^Tier1d_NeutralLoss$|^Tier1d$|^1d$",
@@ -143,7 +146,7 @@ join_annotation_results <- function(FT,
       grepl("^Tier1b_exp",         tier, ignore.case = TRUE) ~ 7L,   # Tier1b_exp_Isotope
       grepl("Tier1c_MS2Fragment_exp|Tier1c_exp|1c_exp",
                                    tier, ignore.case = TRUE) ~ 8L,   # Tier1c_MS2Fragment_exp
-      grepl("^Tier1c_exp_NeutralLoss|1d_exp",
+      grepl("^Tier1d_exp_NeutralLoss|1d_exp",
                                    tier, ignore.case = TRUE) ~ 9L,   # Tier1d_exp NeutralLoss
       # ── Catch-all ────────────────────────────────────────────────────────
       grepl("^Tier3|^3$",          tier, ignore.case = TRUE) ~ 10L,
@@ -298,8 +301,12 @@ join_annotation_results <- function(FT,
     }
 
     # add Phase 2 expansion features
+    # A Phase 2 row is new unless the same feature is a library match of the
+    # SAME library group. (Keying on feature_name alone dropped Phase 2 rows
+    # whenever the feature was a library match of some OTHER compound.)
+    direct_fl <- paste(direct_df$feature_name, direct_df$Lib_group, sep = "||")
     phase2_features <- anno_df[
-      !anno_df$feature_name %in% direct_df$feature_name &
+      !paste(anno_df$feature_name, anno_df$Lib_group, sep = "||") %in% direct_fl &
       grepl("Phase2", anno_df$annotation_phase, ignore.case = TRUE), ,
       drop = FALSE
     ]
@@ -500,25 +507,9 @@ join_annotation_results <- function(FT,
       )
 
 
-    lib_evidence_cols <- intersect(
-      c("grp_anno_match", "grp_anno_ppm", "grp_anno_mda", "grp_anno_confidence",
-        "exp_anno_match", "exp_anno_ppm", "exp_anno_mda", "exp_anno_confidence",
-        "NL_match"),
-      names(match_df)
-    )
-    ms2_evidence_cols <- intersect(
-      c("ms2_tier", "ms2_parent_feature",
-        "ms2_matched_fragment_mz", "ms2_ppm", "ms2_mda", "ms2_rt_diff",
-        "ms2_annotation_phase"),
-      names(match_df)
-    )
-
-    if (length(lib_evidence_cols) > 0L) {
-      match_df[match_df$.ms2_wins %in% TRUE, lib_evidence_cols] <- NA
-    }
-    if (length(ms2_evidence_cols) > 0L) {
-      match_df[match_df$.lib_wins %in% TRUE, ms2_evidence_cols] <- NA
-    }
+    # All evidence is kept: reference_tier (set above) records the winning
+    # tier, while NL_match / grp_anno_* / ms2_* stay filled even when another
+    # evidence type wins (e.g. an MS2 fragment that is also an NL product).
 
     match_df <- match_df %>%
       dplyr::select(-.p_lib, -.p_ms2, -.ms2_wins, -.lib_wins)
@@ -527,12 +518,35 @@ join_annotation_results <- function(FT,
     if ("Lib_group" %in% names(match_df)) {
       is_exp <- grepl("_exp", match_df$reference_tier, fixed = TRUE)
 
+      # A library-matched feature is a member of its library group by
+      # definition and can never carry an _exp tier.
+      direct_key <- paste(direct_df$feature_name, direct_df$Lib_group, sep = "||")
+      bad_exp <- is_exp & paste(match_df$feature_name, match_df$Lib_group,
+                                sep = "||") %in% direct_key
+      if (any(bad_exp))
+        stop("[join_annotation_results] ", sum(bad_exp),
+             " library-matched feature(s) received an _exp tier, e.g. ",
+             paste(utils::head(unique(match_df$feature_name[bad_exp]), 5),
+                   collapse = ", "))
+
       match_df$Lib_group_exp <- dplyr::if_else(
         is_exp & !is.na(match_df$Lib_group),
         paste0(match_df$Lib_group, "_exp"),
         NA_character_
       )
       match_df$Lib_group[is_exp] <- NA_character_
+
+      # Phase 2 (_exp) features are not library matches: per-feature
+      # library-match evidence does not apply to them, whatever upstream
+      # step may have filled it in.
+      lib_match_cols <- intersect(
+        c("Match_peak_score", "Matched_peaks",
+          "Matched_features_mz", "Matched_features_rt", "Matched_features_int",
+          "inner_cosine", "outer_cosine", "intensity_ratio",
+          "Compound_peak_mz", "Compound_peak_int"),
+        names(match_df))
+      if (length(lib_match_cols) > 0L && any(is_exp))
+        match_df[is_exp, lib_match_cols] <- NA
     }
   } else {
 
@@ -609,28 +623,38 @@ join_annotation_results <- function(FT,
         dplyr::group_by(feature_name, Compound_name, .dedup_key) %>%
         dplyr::slice(first(.best_row_dd)) %>%
         dplyr::ungroup() %>%
-        { if (.mhas("iso_annotation")) {
-
-            iso_pool <- needs_dedup %>%
+        { pool_cols <- intersect(
+            c("iso_annotation", "NL_match",
+              "grp_anno_match", "grp_anno_ppm", "grp_anno_mda", "grp_anno_confidence",
+              "exp_anno_match", "exp_anno_ppm", "exp_anno_mda", "exp_anno_confidence",
+              "ms2_tier", "ms2_lib_group", "ms2_parent_feature",
+              "ms2_matched_fragment_mz", "ms2_ppm", "ms2_mda", "ms2_rt_diff",
+              "ms2_annotation_phase"),
+            names(needs_dedup))
+          if (length(pool_cols) == 0L) . else {
+            # Evidence from every row of the same feature x compound is kept:
+            # the best-tier row wins reference_tier, and its empty evidence
+            # columns are filled from the other rows (e.g. NL_match of an
+            # NL_exp row next to the ms2_* of the winning MS2 row).
+            .is_empty <- function(v) {
+              e <- is.na(v); if (is.character(v)) e <- e | v == ""; e }
+            .first_filled <- function(v) {
+              ok <- !.is_empty(v); if (any(ok)) v[ok][1L] else v[1L] }
+            pooled <- needs_dedup %>%
               dplyr::group_by(feature_name, Compound_name, .dedup_key) %>%
-              dplyr::summarise(
-                iso_annotation_pool = {
-                  vals <- iso_annotation[!is.na(iso_annotation) &
-                                         iso_annotation != ""]
-                  if (length(vals) > 0L) vals[1L] else NA_character_
-                },
-                .groups = "drop"
-              )
-            dplyr::left_join(., iso_pool,
-                             by = c("feature_name", "Compound_name",
-                                    ".dedup_key")) %>%
-              dplyr::mutate(
-                iso_annotation = dplyr::coalesce(
-                  dplyr::na_if(iso_annotation, ""),
-                  iso_annotation_pool)
-              ) %>%
-              dplyr::select(-iso_annotation_pool)
-          } else . } %>%
+              dplyr::summarise(dplyr::across(dplyr::all_of(pool_cols), .first_filled,
+                                             .names = "{.col}__pool"),
+                               .groups = "drop")
+            out <- dplyr::left_join(., pooled,
+                                    by = c("feature_name", "Compound_name", ".dedup_key"))
+            for (cc in pool_cols) {
+              pc <- paste0(cc, "__pool")
+              fill <- .is_empty(out[[cc]])
+              out[[cc]][fill] <- out[[pc]][fill]
+              out[[pc]] <- NULL
+            }
+            out
+          } } %>%
         dplyr::select(-.best_row_dd, -.row_in_grp)
 
       match_anno <- dplyr::bind_rows(clean_rows, deduped)
@@ -677,7 +701,9 @@ join_annotation_results <- function(FT,
   # ---------------------------------------------------------------------------
   # Annotation column list
   # ---------------------------------------------------------------------------
-  feature_id_cols <- c("feature_name", mz_col, rt_col)
+  # keep the feature-table intensity mean and median (from processFeatureTable())
+  int_cols_ft     <- intersect(c("intensity_mean", "intensity_median"), names(FT))
+  feature_id_cols <- c("feature_name", mz_col, rt_col, int_cols_ft)
 
   annotation_cols <- c(
     # Library match
@@ -746,13 +772,24 @@ join_annotation_results <- function(FT,
       dplyr::select(-.suffix_default)
 
 
+    # Rows from  a Phase 2 add suffix of the library group
+    # they were expanded from, not the compound default ("_1"):
+    #   _exp rows from the expansions -> Lib_group_exp ("Lib_group_7_exp")
+    #   ISF Phase 2 rows                  -> ms2_lib_group
+    lib_suffix_vec <- setNames(lib_suffix_map$.suffix_lib, lib_suffix_map$Lib_group)
+    if ("Lib_group_exp" %in% names(FT_full)) {
+      exp_mask <- !is.na(FT_full$Lib_group_exp) & is.na(FT_full$Lib_group)
+      if (any(exp_mask)) {
+        sfx <- lib_suffix_vec[sub("_exp$", "", FT_full$Lib_group_exp[exp_mask])]
+        FT_full$.suffix[exp_mask] <- ifelse(is.na(sfx), FT_full$.suffix[exp_mask], sfx)
+      }
+    }
     if ("ms2_lib_group" %in% names(FT_full)) {
-      lib_suffix_vec <- setNames(lib_suffix_map$.suffix_lib,
-                                 lib_suffix_map$Lib_group)
-      isf_p2_mask <- !is.na(FT_full$ms2_lib_group) & is.na(FT_full$Lib_group)
+      isf_p2_mask <- !is.na(FT_full$ms2_lib_group) & is.na(FT_full$Lib_group) &
+        (if ("Lib_group_exp" %in% names(FT_full)) is.na(FT_full$Lib_group_exp) else TRUE)
       if (any(isf_p2_mask)) {
-        FT_full$.suffix[isf_p2_mask] <-
-          lib_suffix_vec[FT_full$ms2_lib_group[isf_p2_mask]]
+        sfx <- lib_suffix_vec[FT_full$ms2_lib_group[isf_p2_mask]]
+        FT_full$.suffix[isf_p2_mask] <- ifelse(is.na(sfx), FT_full$.suffix[isf_p2_mask], sfx)
       }
     }
 
@@ -769,6 +806,16 @@ join_annotation_results <- function(FT,
   # export_reduced_table
   # ---------------------------------------------------------------------------
   export_reduced_table <- FT_full %>%
+    dplyr::mutate(
+      .lg_exp = if ("Lib_group_exp" %in% names(.)) .data$Lib_group_exp else NA_character_,
+      .lg_isf = if (all(c("ms2_lib_group", "ms2_annotation_phase") %in% names(.)))
+        dplyr::if_else(!is.na(.data$ms2_lib_group) &
+                         .data$ms2_annotation_phase %in% "Phase2_MS2frag",
+                       paste0(.data$ms2_lib_group, "_exp"), NA_character_)
+      else NA_character_,
+      Lib_group = dplyr::coalesce(.data$Lib_group, .lg_exp, .lg_isf)
+    ) %>%
+    dplyr::select(-.lg_exp, -.lg_isf) %>%
     dplyr::select(dplyr::any_of(c(feature_id_cols, annotation_cols))) %>%
     dplyr::distinct() %>%
     data.frame()
@@ -807,6 +854,9 @@ join_annotation_results <- function(FT,
       rt                      = dplyr::first(.data[[rt_col]]),
       intensity               = if (!is.null(int_col))
                                   dplyr::first(.data[[int_col]])
+                                else NA_real_,
+      intensity_median        = if ("intensity_median" %in% names(FT))
+                                  dplyr::first(.data[["intensity_median"]])
                                 else NA_real_,
       inner_cosine       = if (has_col(dplyr::pick(dplyr::everything()),
                                             "inner_cosine"))
@@ -952,67 +1002,8 @@ join_annotation_results <- function(FT,
     dplyr::select(-.grp_key)
 
 
-  if ("iso_annotation" %in% names(match_df) &&
-      "mz"            %in% names(match_df) &&
-      "Lib_group"     %in% names(match_df)) {
-
-    iso_threshold <- 1.003355
-
-    anchors_iso <- match_df %>%
-      dplyr::filter(!is.na(iso_annotation),
-                    grepl("\\[M\\]", iso_annotation),
-                    !grepl("_exp", iso_annotation),
-                    !is.na(Lib_group)) %>%
-      dplyr::select(feature_name, mz, Lib_group, iso_annotation) %>%
-      dplyr::mutate(
-        anchor_grp = sub(".*\\[grp[0-9]+_([0-9]+)\\].*", "\\1", iso_annotation),
-        lib_num    = sub(".*_([0-9]+)$", "\1", Lib_group)
-      )
-
-    relabel <- function(iso_ann, mz_feat, lib_group_feat) {
-      if (is.na(iso_ann) || iso_ann == "") return(iso_ann)
-      m <- regmatches(iso_ann,
-             regexec("^(\\[grp([0-9]+)_([0-9]+)\\])\\[M\\]([0-9]*)\\+_exp$",
-                     iso_ann))[[1]]
-      if (length(m) == 0) return(iso_ann)
-      c_val <- if (nchar(m[5]) == 0) 1L else as.integer(m[5])
-      if (c_val < 2L) return(iso_ann)
-
-      lib_num_feat <- sub(".*_([0-9]+)$", "\1", if (is.null(lib_group_feat) || is.na(lib_group_feat)) "" else lib_group_feat)
-      if (is.na(lib_num_feat) || lib_num_feat == "") return(iso_ann)
-
-      cands <- anchors_iso[anchors_iso$lib_num == lib_num_feat, ]
-      if (nrow(cands) == 0) return(iso_ann)
-
-      for (i in seq_len(nrow(cands))) {
-        mz_diff <- mz_feat - cands$mz[i]
-        for (mm in 1:4) {
-          for (cc in 2:4) {
-            expected <- mm * iso_threshold / cc
-            if (abs(mz_diff - expected) <= 0.005) {
-              c_str <- if (cc > 1) as.character(cc) else ""
-              return(paste0("[grp", lib_num_feat, "_", cands$anchor_grp[i],
-                            "][M+", mm, "]", c_str, "+_exp"))
-            }
-          }
-        }
-      }
-      return(iso_ann)
-    }
-
-    needs_check <- !is.na(match_df$iso_annotation) &
-                   grepl("\\[M\\][0-9]+\\+_exp$", match_df$iso_annotation)
-
-    if (any(needs_check)) {
-      match_df$iso_annotation[needs_check] <- mapply(
-        relabel,
-        match_df$iso_annotation[needs_check],
-        match_df$mz[needs_check],
-        match_df$Lib_group[needs_check],
-        USE.NAMES = FALSE
-      )
-    }
-  }
+  # (Removed: post-hoc relabelling of "[grpN_k][M]c+_exp" labels. Isotope
+  #  labels now come unchanged from the single global isotope run.)
 
   match_df <- match_df %>%
     dplyr::arrange(rt) %>%

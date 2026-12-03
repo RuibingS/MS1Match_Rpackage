@@ -569,8 +569,13 @@ vector formats for publication figures, PNG as a raster preview — at a fixed
 fig_width_mm  <- 180
 fig_height_mm <- 120
 fig_dpi       <- 600
-fig_base      <- "SuperPool_tier_distribution"
 
+export_date     <- format(Sys.Date(), "%Y%m%d")
+export_plot_dir <- paste0("SuperPool_tier_distribution", export_date)
+dir.create(export_plot_dir, showWarnings = FALSE, recursive = TRUE)
+
+fig_base <- file.path(export_plot_dir,
+                      paste0("SuperPool_tier_distribution_", export_date))
 ggplot2::ggsave(paste0(fig_base, ".pdf"),
                 plot   = p,
                 width  = fig_width_mm,

@@ -5,8 +5,8 @@ annotate_and_summarize <- function(lib, adduct_table, lib_name, filter_names = N
     .Call(`_MS1Match_annotate_and_summarize`, lib, adduct_table, lib_name, filter_names, desired_polarity, tol, ppm_tol)
 }
 
-annotate_librarymatch_phase1_cpp <- function(library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold = 0.005, ppm = 30, pi_ppm = 10, nl_ppm = 5, iso_ppm = 5.0, rt_threshold = 3.0, pi_rt_threshold = 30.0, rt_exp_threshold = 5.0, iso_threshold = 1.003355, max_charge = 3L, max_isotope = 4L, mzabs = 0.002) {
-    .Call(`_MS1Match_annotate_librarymatch_phase1_cpp`, library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold, ppm, pi_ppm, nl_ppm, iso_ppm, rt_threshold, pi_rt_threshold, rt_exp_threshold, iso_threshold, max_charge, max_isotope, mzabs)
+annotate_librarymatch_phase1_cpp <- function(library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold = 0.005, ppm = 30, pi_ppm = 10, nl_ppm = 5, iso_ppm = 5.0, rt_threshold = 3.0, pi_rt_threshold = 30.0, rt_exp_threshold = 5.0, iso_threshold = 1.003355, max_charge = 3L, max_isotope = 4L, mzabs = 0.002, ppm_exp = 5.0, nl_expansion = FALSE, nl_mda = 0.002) {
+    .Call(`_MS1Match_annotate_librarymatch_phase1_cpp`, library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold, ppm, pi_ppm, nl_ppm, iso_ppm, rt_threshold, pi_rt_threshold, rt_exp_threshold, iso_threshold, max_charge, max_isotope, mzabs, ppm_exp, nl_expansion, nl_mda)
 }
 
 annotate_librarymatch_phase2_cpp <- function(FT, confirmed_M_df, iso_labels_df, phase1_features, adducts_df, neutral_loss_table, polarity, mz_threshold = 0.005, ppm_exp = 5.0, nl_ppm = 5.0, rt_exp_threshold = 5.0) {

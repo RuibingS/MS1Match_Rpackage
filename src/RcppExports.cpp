@@ -29,8 +29,8 @@ BEGIN_RCPP
 END_RCPP
 }
 // annotate_librarymatch_phase1_cpp
-Rcpp::List annotate_librarymatch_phase1_cpp(Rcpp::List library_matches, Rcpp::DataFrame FT, Rcpp::DataFrame adducts_df, Rcpp::DataFrame neutral_loss_table, std::string polarity, double mz_threshold, double ppm, double pi_ppm, double nl_ppm, double iso_ppm, double rt_threshold, double pi_rt_threshold, double rt_exp_threshold, double iso_threshold, int max_charge, int max_isotope, double mzabs);
-RcppExport SEXP _MS1Match_annotate_librarymatch_phase1_cpp(SEXP library_matchesSEXP, SEXP FTSEXP, SEXP adducts_dfSEXP, SEXP neutral_loss_tableSEXP, SEXP polaritySEXP, SEXP mz_thresholdSEXP, SEXP ppmSEXP, SEXP pi_ppmSEXP, SEXP nl_ppmSEXP, SEXP iso_ppmSEXP, SEXP rt_thresholdSEXP, SEXP pi_rt_thresholdSEXP, SEXP rt_exp_thresholdSEXP, SEXP iso_thresholdSEXP, SEXP max_chargeSEXP, SEXP max_isotopeSEXP, SEXP mzabsSEXP) {
+Rcpp::List annotate_librarymatch_phase1_cpp(Rcpp::List library_matches, Rcpp::DataFrame FT, Rcpp::DataFrame adducts_df, Rcpp::DataFrame neutral_loss_table, std::string polarity, double mz_threshold, double ppm, double pi_ppm, double nl_ppm, double iso_ppm, double rt_threshold, double pi_rt_threshold, double rt_exp_threshold, double iso_threshold, int max_charge, int max_isotope, double mzabs, double ppm_exp, bool nl_expansion, double nl_mda);
+RcppExport SEXP _MS1Match_annotate_librarymatch_phase1_cpp(SEXP library_matchesSEXP, SEXP FTSEXP, SEXP adducts_dfSEXP, SEXP neutral_loss_tableSEXP, SEXP polaritySEXP, SEXP mz_thresholdSEXP, SEXP ppmSEXP, SEXP pi_ppmSEXP, SEXP nl_ppmSEXP, SEXP iso_ppmSEXP, SEXP rt_thresholdSEXP, SEXP pi_rt_thresholdSEXP, SEXP rt_exp_thresholdSEXP, SEXP iso_thresholdSEXP, SEXP max_chargeSEXP, SEXP max_isotopeSEXP, SEXP mzabsSEXP, SEXP ppm_expSEXP, SEXP nl_expansionSEXP, SEXP nl_mdaSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
@@ -51,7 +51,10 @@ BEGIN_RCPP
     Rcpp::traits::input_parameter< int >::type max_charge(max_chargeSEXP);
     Rcpp::traits::input_parameter< int >::type max_isotope(max_isotopeSEXP);
     Rcpp::traits::input_parameter< double >::type mzabs(mzabsSEXP);
-    rcpp_result_gen = Rcpp::wrap(annotate_librarymatch_phase1_cpp(library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold, ppm, pi_ppm, nl_ppm, iso_ppm, rt_threshold, pi_rt_threshold, rt_exp_threshold, iso_threshold, max_charge, max_isotope, mzabs));
+    Rcpp::traits::input_parameter< double >::type ppm_exp(ppm_expSEXP);
+    Rcpp::traits::input_parameter< bool >::type nl_expansion(nl_expansionSEXP);
+    Rcpp::traits::input_parameter< double >::type nl_mda(nl_mdaSEXP);
+    rcpp_result_gen = Rcpp::wrap(annotate_librarymatch_phase1_cpp(library_matches, FT, adducts_df, neutral_loss_table, polarity, mz_threshold, ppm, pi_ppm, nl_ppm, iso_ppm, rt_threshold, pi_rt_threshold, rt_exp_threshold, iso_threshold, max_charge, max_isotope, mzabs, ppm_exp, nl_expansion, nl_mda));
     return rcpp_result_gen;
 END_RCPP
 }
@@ -371,7 +374,7 @@ END_RCPP
 
 static const R_CallMethodDef CallEntries[] = {
     {"_MS1Match_annotate_and_summarize", (DL_FUNC) &_MS1Match_annotate_and_summarize, 7},
-    {"_MS1Match_annotate_librarymatch_phase1_cpp", (DL_FUNC) &_MS1Match_annotate_librarymatch_phase1_cpp, 17},
+    {"_MS1Match_annotate_librarymatch_phase1_cpp", (DL_FUNC) &_MS1Match_annotate_librarymatch_phase1_cpp, 20},
     {"_MS1Match_annotate_librarymatch_phase2_cpp", (DL_FUNC) &_MS1Match_annotate_librarymatch_phase2_cpp, 11},
     {"_MS1Match_classify_Ion_Forms_library", (DL_FUNC) &_MS1Match_classify_Ion_Forms_library, 7},
     {"_MS1Match_classify_match_cpp", (DL_FUNC) &_MS1Match_classify_match_cpp, 6},

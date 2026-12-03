@@ -51,9 +51,7 @@ Rcpp::CharacterVector Check_Iso_Charge(
   const int n = name.size();
 
   // ── Sort all inputs by mz ascending ────────────────────────────
-  // If FT is RT-ordered; without this sort, the break on
-  // mz_diff > window fires on the first high-mz unrelated feature,
-  // skipping any isotope partner that appears later in the array.
+
   std::vector<int> idx = compute_sorted_index(mz);
   Rcpp::CharacterVector name_s = reorder_chr(name,      idx);
   Rcpp::NumericVector   mz_s   = reorder_num(mz,        idx);
@@ -70,30 +68,18 @@ Rcpp::CharacterVector Check_Iso_Charge(
     bool foundAny   = false;
     int  confirmedC = -1;
 
-    for (int c = 1; c <= max_charge; ++c) {
+    for (int c = max_charge; c >= 1; --c) {
 
-      if (confirmedC != -1) break;   // lowest confirmed charge wins
+      if (confirmedC != -1) break;   // highest confirmed charge wins
 
       int maxIsoFound = 0;
 
       // claimed_m: tracks which isotope positions (m=1,2,...) have already
-      // been assigned a label in this c-pass.  Because the j-loop walks in
-      // mz-sorted ascending order, the first j that passes all checks for a
-      // given m is always the nearest-mz match — exactly what we want.
-      // Any subsequent j that also matches the same m (e.g. FT0231 at +10 mDa
-      // after FT0230 already claimed [M+2]+) is skipped for the label write
-      // but still advances maxIsoFound so higher isotopes remain reachable.
+      // been assigned a label in this c-pass
       std::set<int> claimed_m;
 
       for (int j = i + 1; j < n; ++j) {
 
-        // NOTE: do NOT skip already-labeled j here.
-        // If we skip the entire j when labels[j] != "", maxIsoFound never
-        // advances past the already-labeled position, and the sequential
-        // enforcement (m > maxIsoFound + 1) then gates out all higher
-        // isotopes even though a valid m=1 partner exists at that position.
-        // Instead we let the m-loop run normally and only block the label
-        // write below (not the maxIsoFound advance).
 
         double mz_diff = mz_s[j] - mz_s[i];   // always >= 0 after sort
         double rt_diff = std::fabs(rt_s[j] - rt_s[i]);
@@ -122,19 +108,10 @@ Rcpp::CharacterVector Check_Iso_Charge(
           //     min = expected * 0.05  (allow very low — detection noise)
           //     max = expected * 4.0   (allow up to 4x — adduct overlap,
           //                             co-eluting isobaric species)
-          //   This correctly handles large lipids (mz~700+) where a naive
-          //   upper-bound of (mz/12)*0.011 ≈ 64% is far too permissive
-          //   and would accept unrelated co-eluting features as satellites.
-          //   A window forces the satellite to be in a physically realistic
-          //   range around the expected C13 abundance.
           //
-          // m=1, c>=2: [M+1]2+ etc. — isotope envelope shape depends on
-          //   charge and mass.  Apply same window logic with expected ratio
-          //   computed from neutral mass = (mz * c) - c * 1.00728.
+          // m=1, c>=2: [M+1]2+ etc
           //
-          // m>=2, any c: must be <= [M+1] intensity (isotope envelope
-          //   decreases or plateaus for common metabolomics elements).
-          //   Use loose upper bound of monoisotope intensity.
+          // m>=2, any c: must be <= [M+1] intensity
           if (m == 1) {
             // Neutral mass approximation: mz * c - c * 1.00728
             double neutral_mass = mz_s[i] * c - c * 1.00728;
@@ -163,10 +140,8 @@ Rcpp::CharacterVector Check_Iso_Charge(
 
           // Write satellite label only if:
           //   (a) j not yet labeled by any earlier monoisotope, AND
-          //   (b) this isotope position m not yet claimed in this c-pass.
-          // Condition (b) ensures nearest-mz wins: the first j that reaches
-          // this point for a given m is always the closest one (mz-sorted).
-          // ALWAYS advance maxIsoFound regardless, so m+1 remains reachable.
+          //   (b) this isotope position m not yet claimed in this c-pass
+
           if (labels[j] == "" && claimed_m.find(m) == claimed_m.end()) {
             std::string lbl = "[" + std::to_string(groupIndex) +
               "][M+" + std::to_string(m) + "]";
@@ -176,7 +151,7 @@ Rcpp::CharacterVector Check_Iso_Charge(
             claimed_m.insert(m);
           }
 
-          maxIsoFound = m;   // advance regardless of label write outcome
+          maxIsoFound = m;   //
 
         } // m
       }   // j
@@ -187,8 +162,7 @@ Rcpp::CharacterVector Check_Iso_Charge(
   } // i
 
   // ── Unsort: map sorted labels back to original input order ─────
-  // idx[sorted_pos] = original_pos, so writing labels_out[idx[i]]
-  // inverts the permutation correctly.
+
   Rcpp::CharacterVector labels_out(n, "");
   for (int i = 0; i < n; ++i) {
     labels_out[idx[i]] = labels[i];
