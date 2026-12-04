@@ -89,36 +89,44 @@ import(xcms)
 importFrom(IRanges,NumericList)
 importFrom(MSnbase,readMSData)
 importFrom(MetaboCoreUtils,mass2mz)
-importFrom(Rcpp,evalCpp)
-importFrom(Rcpp,sourceCpp)
+importFrom(Rcpp,
+  evalCpp,
+  sourceCpp
+)
 importFrom(S4Vectors,DataFrame)
-importFrom(dplyr,across)
-importFrom(dplyr,any_of)
-importFrom(dplyr,arrange)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,case_when)
-importFrom(dplyr,coalesce)
-importFrom(dplyr,desc)
-importFrom(dplyr,distinct)
-importFrom(dplyr,filter)
-importFrom(dplyr,group_by)
-importFrom(dplyr,if_else)
-importFrom(dplyr,left_join)
-importFrom(dplyr,mutate)
-importFrom(dplyr,n)
-importFrom(dplyr,n_distinct)
-importFrom(dplyr,pull)
-importFrom(dplyr,rename)
-importFrom(dplyr,select)
-importFrom(dplyr,slice_head)
-importFrom(dplyr,starts_with)
-importFrom(dplyr,summarise)
-importFrom(dplyr,ungroup)
+importFrom(dplyr,
+  across,
+  any_of,
+  arrange,
+  bind_rows,
+  case_when,
+  coalesce,
+  desc,
+  distinct,
+  filter,
+  group_by,
+  if_else,
+  left_join,
+  mutate,
+  n,
+  n_distinct,
+  pull,
+  rename,
+  select,
+  slice_head,
+  starts_with,
+  summarise,
+  ungroup
+)
 importFrom(enviPat,isopattern)
-importFrom(stringr,str_extract)
-importFrom(stringr,str_extract_all)
-importFrom(stringr,str_split)
+importFrom(stringr,
+  str_extract,
+  str_extract_all,
+  str_split
+)
 importFrom(tidyr,pivot_wider)
-importFrom(utils,data)
-importFrom(utils,read.csv)
+importFrom(utils,
+  data,
+  read.csv
+)
 useDynLib(MS1Match, .registration = TRUE)

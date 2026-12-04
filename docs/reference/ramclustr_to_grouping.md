@@ -12,11 +12,9 @@ ramclustr_to_grouping(RC)
 
 - RC:
 
-  Output of
-  [`RAMClustR::ramclustR()`](https://rdrr.io/pkg/RAMClustR/man/ramclustR.html),
-  run on the same feature table as MS1Match (e.g. the xcms object).
-  `RC$frt` then has the same RT unit as that table, i.e. seconds, and is
-  used as it is.
+  Output of `RAMClustR::ramclustR()`, run on the same feature table as
+  MS1Match (e.g. the xcms object). `RC$frt` then has the same RT unit as
+  that table, i.e. seconds, and is used as it is.
 
 ## Value
 

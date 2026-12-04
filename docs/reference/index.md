@@ -2,6 +2,26 @@
 
 ## All functions
 
+- [`DirectLibMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/DirectLibMatch-class.md)
+  : Class for Direct Library Matching
+- [`DirectTargetMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/DirectTargetMatch-class.md)
+  : Class for Direct Target Matching
+- [`HMDB_target_list_import()`](https://ruibings.github.io/MS1Match_Rpackage/reference/HMDB_target_list_import.md)
+  : Import HUMD Metabolite Data and Calculate Adducts
+- [`PAMD_target_list_import()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PAMD_target_list_import.md)
+  : Import PAMD Metabolite Data and Calculate Adducts
+- [`PImatch_df()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PImatch_df.md)
+  : Flatten PI target match result list to a data.frame
+- [`PImatch_target()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PImatch_target.md)
+  : Perform primary-ion matching against a direct target list
+- [`PeakAnnotationFromLibraryMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationFromLibraryMatch-class.md)
+  : PeakAnnotationFromLibraryMatch S4 class
+- [`PeakAnnotationFromLibraryMatch()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationFromLibraryMatch.md)
+  : Constructor for PeakAnnotationFromLibraryMatch
+- [`PeakAnnotationISF-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationISF-class.md)
+  : PeakAnnotationISF S4 class
+- [`PeakAnnotationISF()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationISF.md)
+  : Constructor for PeakAnnotationISF
 - [`annotateISF(`*`<PeakAnnotationISF>`*`)`](https://ruibings.github.io/MS1Match_Rpackage/reference/annotateISF-PeakAnnotationISF-method.md)
   : Annotate features as MS2 fragment ions (Tier 1c / 1c_exp)
 - [`annotateLibMatch(`*`<PeakAnnotationFromLibraryMatch>`*`)`](https://ruibings.github.io/MS1Match_Rpackage/reference/annotateLibMatch-PeakAnnotationFromLibraryMatch-method.md)
@@ -16,10 +36,10 @@
   : Build simple feature table
 - [`build_anchors()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_anchors.md)
   : Define the M+H+ anchor feature for each compound instance
-- [`build_annot_lookup()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_annot_lookup.md)
-  : Build a per-feature annotation lookup table
 - [`build_anno_accuracy()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_anno_accuracy.md)
   : Assess Tier 1a adduct annotation accuracy
+- [`build_annot_lookup()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_annot_lookup.md)
+  : Build a per-feature annotation lookup table
 - [`build_benchmark_table()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_benchmark_table.md)
   : Build the tier-stratified benchmark summary table
 - [`build_benchmark_table_from_full()`](https://ruibings.github.io/MS1Match_Rpackage/reference/build_benchmark_table_from_full.md)
@@ -69,10 +89,6 @@
   : Create a PeakAnnotationFromLibraryMatch object
 - [`createPeakAnnotationISF()`](https://ruibings.github.io/MS1Match_Rpackage/reference/createPeakAnnotationISF.md)
   : Create a PeakAnnotationISF object
-- [`DirectLibMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/DirectLibMatch-class.md)
-  : Class for Direct Library Matching
-- [`DirectTargetMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/DirectTargetMatch-class.md)
-  : Class for Direct Target Matching
 - [`.strip_one_adduct()`](https://ruibings.github.io/MS1Match_Rpackage/reference/dot-strip_one_adduct.md)
   : Strip trailing mass value from a single adduct token
 - [`evaluate_grouping()`](https://ruibings.github.io/MS1Match_Rpackage/reference/evaluate_grouping.md)
@@ -100,8 +116,6 @@
   : Get MS2 peaks with feature_name assigned
 - [`hello()`](https://ruibings.github.io/MS1Match_Rpackage/reference/hello.md)
   : Hello, World!
-- [`HMDB_target_list_import()`](https://ruibings.github.io/MS1Match_Rpackage/reference/HMDB_target_list_import.md)
-  : Import HUMD Metabolite Data and Calculate Adducts
 - [`import_msp()`](https://ruibings.github.io/MS1Match_Rpackage/reference/import_msp.md)
   : Import a standardized NIST MSP spectral library
 - [`inspect_compound()`](https://ruibings.github.io/MS1Match_Rpackage/reference/inspect_compound.md)
@@ -124,20 +138,6 @@
   : Normalize raw query feature intensities to 0-100 scale
 - [`normalize_target_list()`](https://ruibings.github.io/MS1Match_Rpackage/reference/normalize_target_list.md)
   : Normalize a target list data frame to a standard schema
-- [`PAMD_target_list_import()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PAMD_target_list_import.md)
-  : Import PAMD Metabolite Data and Calculate Adducts
-- [`PeakAnnotationFromLibraryMatch-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationFromLibraryMatch-class.md)
-  : PeakAnnotationFromLibraryMatch S4 class
-- [`PeakAnnotationFromLibraryMatch()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationFromLibraryMatch.md)
-  : Constructor for PeakAnnotationFromLibraryMatch
-- [`PeakAnnotationISF-class`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationISF-class.md)
-  : PeakAnnotationISF S4 class
-- [`PeakAnnotationISF()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PeakAnnotationISF.md)
-  : Constructor for PeakAnnotationISF
-- [`PImatch_df()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PImatch_df.md)
-  : Flatten PI target match result list to a data.frame
-- [`PImatch_target()`](https://ruibings.github.io/MS1Match_Rpackage/reference/PImatch_target.md)
-  : Perform primary-ion matching against a direct target list
 - [`plotMirrorSpectra()`](https://ruibings.github.io/MS1Match_Rpackage/reference/plotMirrorSpectra.md)
   : Plot mirror plots for a list of spectral matches
 - [`plotMirrorSpectraSingle()`](https://ruibings.github.io/MS1Match_Rpackage/reference/plotMirrorSpectraSingle.md)
@@ -167,12 +167,12 @@
   : Flatten DirectLibMatch results to a data.frame
 - [`rt_thr_coelution()`](https://ruibings.github.io/MS1Match_Rpackage/reference/rt_thr_coelution.md)
   : Access strict RT co-elution threshold
-- [`runxcmsFT()`](https://ruibings.github.io/MS1Match_Rpackage/reference/runxcmsFT.md)
-  : Pipeline function feature table pipeline
 - [`runXCMSProcessing()`](https://ruibings.github.io/MS1Match_Rpackage/reference/runXCMSProcessing.md)
   : Run XCMS preprocessing
 - [`run_isf_annotation()`](https://ruibings.github.io/MS1Match_Rpackage/reference/run_isf_annotation.md)
   : Run MS2 fragment annotation (Phase 1 + Phase 2)
+- [`runxcmsFT()`](https://ruibings.github.io/MS1Match_Rpackage/reference/runxcmsFT.md)
+  : Pipeline function feature table pipeline
 - [`sanitize_filename()`](https://ruibings.github.io/MS1Match_Rpackage/reference/sanitize_filename.md)
   : Extract a string for use as a filename
 - [`scale_intensity()`](https://ruibings.github.io/MS1Match_Rpackage/reference/scale_intensity.md)

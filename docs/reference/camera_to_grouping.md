@@ -12,9 +12,8 @@ camera_to_grouping(peaklist, feature_names = NULL)
 
 - peaklist:
 
-  Output of
-  [`CAMERA::getPeaklist()`](https://rdrr.io/pkg/CAMERA/man/getPeaklist-methods.html)
-  (or a saved copy). Must contain `pcgroup`.
+  Output of `CAMERA::getPeaklist()` (or a saved copy). Must contain
+  `pcgroup`.
 
 - feature_names:
 

@@ -26,7 +26,7 @@ Main functions:
 
 ![MS1Match workflow: inputs, the four-step MS1Match pipeline producing
 anno_result, and the optional evaluation of feature-grouping
-tools](reference/figures/ms1match_overview.svg)
+tools](reference/figures/ms1match_overview.png)
 
 # Installation
 
@@ -86,15 +86,8 @@ install.packages("RAMClustR")
 if (!requireNamespace("remotes", quietly = TRUE))
   install.packages("remotes")
 
-remotes::install_github("RuibingS/MS1Match_Rpackage",
-                        build_vignettes = TRUE,
-                        dependencies    = TRUE)
+remotes::install_github("RuibingS/MS1Match_Rpackage", dependencies = TRUE)
 ```
-
-`build_vignettes = TRUE` knits the tutorials during installation, which
-takes a few minutes. Leave it out for a faster install; the tutorials
-are then not available offline with
-[`vignette()`](https://rdrr.io/r/utils/vignette.html).
 
 ## Check the installation
 

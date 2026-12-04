@@ -679,8 +679,8 @@ print(per_cpd,    row.names = FALSE)
     ##                                                      N-Methyltryptamine      12
     ##                                                             Adipic acid      11
     ##                                                                  Biotin      11
-    ##                                                              L-Anserine      11
     ##                                                   10-Hydroxydecanoate_2      10
+    ##                                                              L-Anserine      10
     ##                                                      Selenomethionine_1      10
     ##                                                            Suberic acid      10
     ##                                                                Cortisol       9
@@ -690,7 +690,6 @@ print(per_cpd,    row.names = FALSE)
     ##                                                            L-Kynurenine       9
     ##                                                Rac-glycerol 1-myristate       9
     ##                                                   2-MethylGlutaric acid       8
-    ##                                                       3-Methylhistamine       8
     ##                                           Alpha-D-Galactose 1-phosphate       8
     ##                                                               Carnosine       8
     ##                                                            L-Tryptophan       8
@@ -701,6 +700,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                  Thiamine monophosphate       8
     ##                                                              Tryptamine       8
     ##                                             2-Quinoline-carboxylic acid       7
+    ##                                                       3-Methylhistamine       7
     ##                                                     Alpha-amino-adipate       7
     ##                                             Alpha-D-Glucose-1-phosphate       7
     ##                                                   D-Mannose 6-phosphate       7
@@ -724,7 +724,6 @@ print(per_cpd,    row.names = FALSE)
     ##                            N(E),N(E),N(E)-Trimethyllysine hydrochloride       6
     ##                                                          Phosphocholine       6
     ##                                                            Pyridoxamine       6
-    ##                                                                Thiamine       6
     ##                                                       1-Naphthylamine_2       5
     ##                                         3-Amino-4-hydroxybenzoic acid_2       5
     ##                                                   3,5-Diiodo-L-Tyrosine       5
@@ -748,6 +747,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                                 Sucrose       5
     ##                                                      Taurolitho cholate       5
     ##                                                          Theophylline_1       5
+    ##                                                                Thiamine       5
     ##                                                  Thiamine pyrophosphate       5
     ##                                                              Tyramine_2       5
     ##                              Uridine 5'-Diphospho-N-acetylgalactosamine       5
@@ -761,7 +761,6 @@ print(per_cpd,    row.names = FALSE)
     ##                                                      4-Aminobutanoate_2       4
     ##                                                             Adenosine_2       4
     ##                                                                     CMP       4
-    ##                                                          Corticosterone       4
     ##                                                                Creatine       4
     ##                                                                Cytidine       4
     ##                                                         D-(+)-Trehalose       4
@@ -770,7 +769,6 @@ print(per_cpd,    row.names = FALSE)
     ##                                              Formyl-L-Methionyl Peptide       4
     ##                                                    Glycerol 2-phosphate       4
     ##                                                               Inosine_2       4
-    ##                                                            L-Asparagine       4
     ##                                                           L-Aspartate_2       4
     ##                                                L-Methionine sulfoximine       4
     ##                                                             L-Threonine       4
@@ -784,7 +782,6 @@ print(per_cpd,    row.names = FALSE)
     ##                                                       O-Acetyl-L-Serine       4
     ##                                                              Palatinose       4
     ##                                                          Paraxanthine_1       4
-    ##                                                Reichstein`S Substance S       4
     ##                                                            Riboflavin_2       4
     ##                                        S-(5'-Adenosyl)-L-Homocysteine_1       4
     ##                                             SN-glycero-3-phosphocholine       4
@@ -796,32 +793,31 @@ print(per_cpd,    row.names = FALSE)
     ##                                                       1-Naphthylamine_1       3
     ##                                                   1-Oleoyl-rac-glycerol       3
     ##                              1;2-Didecanoyl-SN-glycero-3-phosphocholine       3
+    ##                                            2-Hydroxyphenylacetic acid_1       3
     ##                                                     2'-Deoxyadenosine_2       3
     ##                                                     2'-Deoxyadenosine_3       3
     ##                                                     2'-Deoxyadenosine_4       3
     ##                                       2'-Deoxycytidine 5'-monophosphate       3
     ##                                      2'-Deoxyguanosine 5'-monophosphate       3
     ##                                          2';4'-Dihydroxy-acetophenone_1       3
-    ##                                            2-Hydroxyphenylacetic acid_1       3
-    ##                                                                  3'-CMP       3
     ##                                         3-Amino-5-hydroxybenzoic acid_1       3
     ##                                         3-Amino-5-hydroxybenzoic acid_2       3
     ##                                                  3-Hydroxy-Kynurenine_2       3
     ##                                                    3-Methoxy-tyramine_1       3
     ##                                                    3-Methoxy-tyramine_2       3
     ##                                                      3-Nitro-L-Tyrosine       3
-    ##                                                     3-Ureido-propionate       3
+    ##                                                                  3'-CMP       3
     ##                                                       4-Aminobenzoate_2       3
     ##                                   4-Hydroxy-2-quinoline carboxylic acid       3
     ##                                                     4-Hydroxy-L-Proline       3
     ##                                               4-Imidazole-acetic acid_3       3
-    ##                                                     5'-Deoxyadenosine_2       3
-    ##                                                     5'-Deoxyadenosine_3       3
     ##                                                   5-Aminolevulinic acid       3
     ##                                                     5-Aminopentanoate_1       3
     ##                                                5-Hydroxy-indole-acetate       3
     ##                                                5-Hydroxy-L-Tryptophan_2       3
     ##                                                       5-Oxo-L-Proline_2       3
+    ##                                                     5'-Deoxyadenosine_2       3
+    ##                                                     5'-Deoxyadenosine_3       3
     ##                                                           Acetylcholine       3
     ##                                                               Adenine_5       3
     ##                                  Adenosine 2';3'-Cyclic monophosphate_1       3
@@ -830,6 +826,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                             Adenosine_1       3
     ##                                                                Caffeine       3
     ##                                                 Cis-4-hydroxy-D-Proline       3
+    ##                                                          Corticosterone       3
     ##                                                              Creatinine       3
     ##                                                              Cytosine_3       3
     ##                                                           D-Aspartate_2       3
@@ -843,13 +840,13 @@ print(per_cpd,    row.names = FALSE)
     ##                                                               Histamine       3
     ##                                              Inosine 5'-monophosphate_2       3
     ##                                                  Inosine 5'-phosphate_2       3
+    ##                                                            L-Asparagine       3
     ##                                                             L-Carnitine       3
     ##                                                         L-Glutamic acid       3
     ##                                                             L-Glutamine       3
     ##                                                            L-Methionine       3
     ##                                                             L-Ornithine       3
     ##                                                         L-Phenylalanine       3
-    ##                                                        L-Pipecolic acid       3
     ##                                            LL-2;6-Diaminoheptane-dioate       3
     ##                                                              Lumichrome       3
     ##                                                      N-Acetyl-DL-Serine       3
@@ -857,17 +854,12 @@ print(per_cpd,    row.names = FALSE)
     ##                                                      O-Phospho-L-Serine       3
     ##                                                    Phenylethanolamine_2       3
     ##                                                        Picolinic acid_2       3
-    ##                                                              Pipecolate       3
     ##                                                            Pyridoxine_1       3
+    ##                                                Reichstein`S Substance S       3
     ##                                                     S-Hexyl-Glutathione       3
-    ##                                                          Salicylamide_2       3
-    ##                                                             Serotonin_2       3
     ##                                                               Thymidine       3
     ##                                                  Trans-4-hydroxyproline       3
     ##                                                              Tyramine_3       3
-    ##                                                     2'-Deoxyadenosine_1       2
-    ##                                                       2'-Deoxyguanosine       2
-    ##                                          2';4'-Dihydroxy-acetophenone_2       2
     ##                                            2-Amino-2-methylpropanoate_2       2
     ##                                       2-Aminoethyl dihydrogen phosphate       2
     ##                                                         2-Aminophenol_2       2
@@ -876,32 +868,35 @@ print(per_cpd,    row.names = FALSE)
     ##                                                 2;3-Dihydroxybenzoate_2       2
     ##                                                 2;5-Dihydroxybenozate_1       2
     ##                                                 2;5-Dihydroxybenozate_2       2
-    ##                                                      3';5'-Cyclic AMP_1       2
-    ##                                                      3';5'-Cyclic AMP_2       2
+    ##                                                     2'-Deoxyadenosine_1       2
+    ##                                                       2'-Deoxyguanosine       2
+    ##                                          2';4'-Dihydroxy-acetophenone_2       2
     ##                                                  3-Amino-isobutanoate_2       2
     ##                                                       3-Hydroxybenzoate       2
     ##                                                  3-Methoxy-L-Tyrosine_2       2
     ##                                                     3-Sulfino-L-Alanine       2
+    ##                                                     3-Ureido-propionate       2
     ##                                                3,3',5'-Triiodothyronine       2
     ##                                         3,4-Dihydroxy-L-phenylalanine_1       2
     ##                                                 3;4-Dihydroxybenzoate_1       2
     ##                                                 3;4-Dihydroxybenzoate_2       2
     ##                                                 3;5-Di-iodo-L-Thyronine       2
+    ##                                                      3';5'-Cyclic AMP_1       2
+    ##                                                      3';5'-Cyclic AMP_2       2
     ##                                                             4-Coumarate       2
     ##                                                       4-Hydroxybenzoate       2
     ##                                                4-Hydroxyphenylacetate_1       2
     ##                                                4-Hydroxyphenylacetate_2       2
     ##                                                          4-Pyridoxate_1       2
-    ##                                                     5'-Deoxyadenosine_1       2
     ##  5-Aminoimidazole-4-carboxamide-1-beta-D-Ribofuranosyl 5'-monophosphate       2
     ##                                                5-Hydroxy-L-Tryptophan_1       2
     ##                                                       5-Oxo-D-Proline_2       2
     ##                                                       5-Oxo-L-Proline_1       2
+    ##                                                     5'-Deoxyadenosine_1       2
     ##                                  Adenosine 2';3'-Cyclic monophosphate_2       2
     ##                                  Adenosine 3';5'-Cyclic monophosphate_2       2
     ##                                                        Agmatine sulfate       2
     ##                                                               Allantoin       2
-    ##                                                          Anthranilate_2       2
     ##                                                            Beta-Alanine       2
     ##                                                               Betaine_1       2
     ##                                                                 Choline       2
@@ -911,6 +906,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                              Dopamine_1       2
     ##                                                              Dopamine_2       2
     ##                                                  Ethanolamine phosphate       2
+    ##                                                       Guanidino-acetate       2
     ##                                                             Guanosine_1       2
     ##                                                             Hypotaurine       2
     ##                                                          Hypoxanthine_2       2
@@ -918,9 +914,9 @@ print(per_cpd,    row.names = FALSE)
     ##                                                      Indole-3-ethanol_3       2
     ##                                                               Inosine_1       2
     ##                                                                L-Cystin       2
-    ##                                              L-Homocysteine thiolactone       2
     ##                                                            L-Isoleucine       2
     ##                                                           L-Norvaline_1       2
+    ##                                                        L-Pipecolic acid       2
     ##                                                            L-Tyrosine_1       2
     ##                                                              L-Valine_1       2
     ##                                                              L-Valine_2       2
@@ -935,20 +931,23 @@ print(per_cpd,    row.names = FALSE)
     ##                                                     O-Phospho-DL-Serine       2
     ##                                                        Ophtalmic acid_2       2
     ##                                                    Phenylethanolamine_1       2
+    ##                                                              Pipecolate       2
     ##                                                                  Pterin       2
     ##                                              Pyridine-2;3-Dicarboxylate       2
     ##                                                                 Quinate       2
     ##                                                Resorcinol monoacetate_1       2
     ##                                                Resorcinol monoacetate_2       2
+    ##                                                          Salicylamide_2       2
     ##                                                             Serotonin_1       2
+    ##                                                             Serotonin_2       2
     ##                                                           Theobromine_1       2
     ##                                                               Thymine_3       2
     ##                                         Thyrotropin releasing hormone_1       2
     ##                                         Thyrotropin releasing hormone_2       2
     ##                                                              Tyramine_1       2
-    ##                                                 Uridine-5-monophosphate       2
     ##                                                               Uridine_1       2
     ##                                                               Uridine_2       2
+    ##                                                 Uridine-5-monophosphate       2
     ##                                                               Urocanate       2
     ##                                                            Xanthosine_1       2
     ##                                                     (S)-Dihydro-orotate       1
@@ -994,6 +993,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                               Adenine_4       1
     ##                                                 Aniline-2-sulfonic acid       1
     ##                                                          Anthranilate_1       1
+    ##                                                          Anthranilate_2       1
     ##                                                              Benzoate_1       1
     ##                                                              Benzoate_2       1
     ##                                                            Benzoic acid       1
@@ -1008,7 +1008,6 @@ print(per_cpd,    row.names = FALSE)
     ##                                                              Folic acid       1
     ##                                                                  Glycin       1
     ##                                                                Guaiacol       1
-    ##                                                       Guanidino-acetate       1
     ##                                                               Guanine_1       1
     ##                                                               Guanine_2       1
     ##                                                               Guanine_3       1
@@ -1024,6 +1023,7 @@ print(per_cpd,    row.names = FALSE)
     ##                                                                L-Alanin       1
     ##                                                           L-Aspartate_1       1
     ##                                                          L-Cysteic acid       1
+    ##                                              L-Homocysteine thiolactone       1
     ##                                                                L-Lysine       1
     ##                                                           L-Norvaline_2       1
     ##                                                               L-Proline       1
@@ -1083,8 +1083,8 @@ print(per_cpd,    row.names = FALSE)
     ##         1        4            7        0             0             0        8.3
     ##         8        1            0        1             0             1       72.7
     ##         6        4            0        0             0             1       54.5
-    ##         2        1            0        4             4             0       18.2
     ##         4        4            2        0             0             0       40.0
+    ##         2        1            0        3             4             0       20.0
     ##         3        1            0        2             3             1       30.0
     ##         6        2            0        1             0             1       60.0
     ##         3        5            0        0             1             0       33.3
@@ -1094,7 +1094,6 @@ print(per_cpd,    row.names = FALSE)
     ##         2        2            5        0             0             0       22.2
     ##         4        4            0        0             1             0       44.4
     ##         7        1            0        0             0             0       87.5
-    ##         2        1            2        0             3             0       25.0
     ##         2        0            0        4             2             0       25.0
     ##         3        1            0        2             2             0       37.5
     ##         2        3            3        0             0             0       25.0
@@ -1105,6 +1104,7 @@ print(per_cpd,    row.names = FALSE)
     ##         2        0            0        1             5             0       25.0
     ##         2        3            3        0             0             0       25.0
     ##         3        3            1        0             0             0       42.9
+    ##         2        1            2        0             2             0       28.6
     ##         3        1            1        2             0             0       42.9
     ##         2        0            0        3             2             0       28.6
     ##         2        0            0        2             3             0       28.6
@@ -1128,7 +1128,6 @@ print(per_cpd,    row.names = FALSE)
     ##         1        1            0        0             4             0       16.7
     ##         1        1            0        1             2             1       16.7
     ##         4        0            0        0             2             0       66.7
-    ##         3        1            1        0             1             0       50.0
     ##         1        1            3        0             0             0       20.0
     ##         1        1            0        3             0             0       20.0
     ##         3        2            0        0             0             0       60.0
@@ -1152,6 +1151,7 @@ print(per_cpd,    row.names = FALSE)
     ##         3        0            0        2             0             0       60.0
     ##         4        1            0        0             0             0       80.0
     ##         2        2            1        0             0             0       40.0
+    ##         3        1            1        0             0             0       60.0
     ##         2        0            0        1             2             0       40.0
     ##         2        2            1        0             0             0       40.0
     ##         1        1            0        2             1             0       20.0
@@ -1165,7 +1165,6 @@ print(per_cpd,    row.names = FALSE)
     ##         3        0            0        0             1             0       75.0
     ##         1        1            1        0             1             0       25.0
     ##         1        1            0        1             1             0       25.0
-    ##         3        0            0        0             0             1       75.0
     ##         2        1            1        0             0             0       50.0
     ##         1        2            0        1             0             0       25.0
     ##         3        0            0        1             0             0       75.0
@@ -1174,7 +1173,6 @@ print(per_cpd,    row.names = FALSE)
     ##         3        0            1        0             0             0       75.0
     ##         1        0            0        0             3             0       25.0
     ##         2        1            1        0             0             0       50.0
-    ##         1        0            0        1             1             1       25.0
     ##         2        0            0        1             1             0       50.0
     ##         1        0            1        0             2             0       25.0
     ##         2        2            0        0             0             0       50.0
@@ -1188,7 +1186,6 @@ print(per_cpd,    row.names = FALSE)
     ##         2        1            1        0             0             0       50.0
     ##         2        0            0        1             1             0       50.0
     ##         1        2            1        0             0             0       25.0
-    ##         2        1            0        0             0             1       50.0
     ##         2        2            0        0             0             0       50.0
     ##         2        0            0        0             2             0       50.0
     ##         1        0            0        1             2             0       25.0
@@ -1200,32 +1197,31 @@ print(per_cpd,    row.names = FALSE)
     ##         1        1            0        0             1             0       33.3
     ##         2        0            0        0             1             0       66.7
     ##         1        2            0        0             0             0       33.3
+    ##         3        0            0        0             0             0      100.0
     ##         1        1            1        0             0             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         1        1            0        0             1             0       33.3
     ##         1        1            0        0             1             0       33.3
     ##         3        0            0        0             0             0      100.0
-    ##         3        0            0        0             0             0      100.0
-    ##         1        1            0        0             1             0       33.3
     ##         1        1            0        1             0             0       33.3
     ##         1        1            0        1             0             0       33.3
     ##         2        0            1        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
-    ##         1        0            0        1             0             1       33.3
+    ##         1        1            0        0             1             0       33.3
     ##         2        1            0        0             0             0       66.7
     ##         1        1            1        0             0             0       33.3
     ##         3        0            0        0             0             0      100.0
     ##         1        2            0        0             0             0       33.3
-    ##         1        1            1        0             0             0       33.3
-    ##         1        1            1        0             0             0       33.3
     ##         3        0            0        0             0             0      100.0
     ##         2        1            0        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
     ##         2        0            0        1             0             0       66.7
     ##         2        0            0        0             1             0       66.7
+    ##         1        1            1        0             0             0       33.3
+    ##         1        1            1        0             0             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         2        0            0        0             0             1       66.7
     ##         1        1            1        0             0             0       33.3
@@ -1234,6 +1230,7 @@ print(per_cpd,    row.names = FALSE)
     ##         1        1            1        0             0             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         2        0            0        0             1             0       66.7
+    ##         3        0            0        0             0             0      100.0
     ##         1        1            0        0             1             0       33.3
     ##         2        1            0        0             0             0       66.7
     ##         2        0            0        0             1             0       66.7
@@ -1247,13 +1244,13 @@ print(per_cpd,    row.names = FALSE)
     ##         2        0            0        0             1             0       66.7
     ##         1        0            0        0             2             0       33.3
     ##         1        0            0        0             2             0       33.3
+    ##         1        0            0        1             1             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         2        1            0        0             0             0       66.7
     ##         1        0            0        1             1             0       33.3
     ##         3        0            0        0             0             0      100.0
     ##         3        0            0        0             0             0      100.0
     ##         2        1            0        0             0             0       66.7
-    ##         2        0            0        0             0             1       66.7
     ##         2        0            0        1             0             0       66.7
     ##         2        1            0        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
@@ -1261,60 +1258,59 @@ print(per_cpd,    row.names = FALSE)
     ##         1        0            0        1             1             0       33.3
     ##         1        1            1        0             0             0       33.3
     ##         1        1            1        0             0             0       33.3
-    ##         2        0            0        0             0             1       66.7
+    ##         2        1            0        0             0             0       66.7
     ##         2        1            0        0             0             0       66.7
     ##         1        2            0        0             0             0       33.3
-    ##         2        0            0        0             0             1       66.7
-    ##         2        0            1        0             0             0       66.7
     ##         2        0            1        0             0             0       66.7
     ##         2        0            0        0             1             0       66.7
     ##         2        1            0        0             0             0       66.7
+    ##         2        0            0        0             0             0      100.0
+    ##         1        0            0        0             1             0       50.0
+    ##         1        1            0        0             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
     ##         1        0            1        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         2        0            0        0             0             0      100.0
-    ##         1        0            0        0             1             0       50.0
-    ##         1        1            0        0             0             0       50.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         1        1            0        0             0             0       50.0
-    ##         1        1            0        0             0             0       50.0
-    ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        0            0        0             1             0       50.0
+    ##         1        0            0        1             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        0            0        1             0             0       50.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        1            0        0             0             0       50.0
+    ##         1        1            0        0             0             0       50.0
+    ##         1        1            0        0             0             0       50.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        0            0        1             0             0       50.0
+    ##         1        0            0        0             1             0       50.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
+    ##         1        0            0        0             1             0       50.0
     ##         1        0            1        0             0             0       50.0
-    ##         1        0            0        0             1             0       50.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         1        0            0        0             1             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         2        0            0        0             0             0      100.0
     ##         1        0            0        1             0             0       50.0
     ##         1        0            0        0             0             1       50.0
+    ##         1        1            0        0             0             0       50.0
+    ##         1        1            0        0             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
+    ##         1        0            0        1             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
+    ##         1        0            0        0             1             0       50.0
+    ##         1        0            0        0             1             0       50.0
     ##         1        0            0        0             0             1       50.0
-    ##         1        1            0        0             0             0       50.0
-    ##         1        1            0        0             0             0       50.0
-    ##         2        0            0        0             0             0      100.0
-    ##         2        0            0        0             0             0      100.0
-    ##         1        0            0        1             0             0       50.0
-    ##         2        0            0        0             0             0      100.0
-    ##         1        0            0        0             1             0       50.0
-    ##         1        0            0        0             1             0       50.0
     ##         1        0            1        0             0             0       50.0
     ##         1        0            0        0             1             0       50.0
     ##         1        1            0        0             0             0       50.0
@@ -1322,9 +1318,9 @@ print(per_cpd,    row.names = FALSE)
     ##         1        1            0        0             0             0       50.0
     ##         1        0            1        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
-    ##         1        0            0        0             0             1       50.0
     ##         2        0            0        0             0             0      100.0
     ##         1        1            0        0             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        1            0        0             0             0       50.0
     ##         1        0            0        0             0             1       50.0
@@ -1339,20 +1335,23 @@ print(per_cpd,    row.names = FALSE)
     ##         1        0            0        1             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        0            1        0             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
     ##         1        0            0        0             1             0       50.0
     ##         1        0            0        0             1             0       50.0
     ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        1            0        0             0             0       50.0
+    ##         2        0            0        0             0             0      100.0
+    ##         2        0            0        0             0             0      100.0
     ##         2        0            0        0             0             0      100.0
     ##         1        1            0        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        1            0        0             0             0       50.0
     ##         1        0            1        0             0             0       50.0
+    ##         1        0            0        1             0             0       50.0
+    ##         1        0            0        1             0             0       50.0
     ##         1        0            0        0             1             0       50.0
-    ##         1        0            0        1             0             0       50.0
-    ##         1        0            0        1             0             0       50.0
     ##         2        0            0        0             0             0      100.0
     ##         1        0            1        0             0             0       50.0
     ##         1        0            0        0             0             0      100.0
@@ -1367,6 +1366,7 @@ print(per_cpd,    row.names = FALSE)
     ##         1        0            0        0             0             0      100.0
     ##         1        0            0        0             0             0      100.0
     ##         0        0            0        1             0             0        0.0
+    ##         1        0            0        0             0             0      100.0
     ##         1        0            0        0             0             0      100.0
     ##         1        0            0        0             0             0      100.0
     ##         1        0            0        0             0             0      100.0
@@ -1487,8 +1487,8 @@ print(per_cpd,    row.names = FALSE)
     ##        33.3           58.3        0.0             0.0             0.0
     ##         9.1            0.0        9.1             0.0             9.1
     ##        36.4            0.0        0.0             0.0             9.1
-    ##         9.1            0.0       36.4            36.4             0.0
     ##        40.0           20.0        0.0             0.0             0.0
+    ##        10.0            0.0       30.0            40.0             0.0
     ##        10.0            0.0       20.0            30.0            10.0
     ##        20.0            0.0       10.0             0.0            10.0
     ##        55.6            0.0        0.0            11.1             0.0
@@ -1498,7 +1498,6 @@ print(per_cpd,    row.names = FALSE)
     ##        22.2           55.6        0.0             0.0             0.0
     ##        44.4            0.0        0.0            11.1             0.0
     ##        12.5            0.0        0.0             0.0             0.0
-    ##        12.5           25.0        0.0            37.5             0.0
     ##         0.0            0.0       50.0            25.0             0.0
     ##        12.5            0.0       25.0            25.0             0.0
     ##        37.5           37.5        0.0             0.0             0.0
@@ -1509,6 +1508,7 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0       12.5            62.5             0.0
     ##        37.5           37.5        0.0             0.0             0.0
     ##        42.9           14.3        0.0             0.0             0.0
+    ##        14.3           28.6        0.0            28.6             0.0
     ##        14.3           14.3       28.6             0.0             0.0
     ##         0.0            0.0       42.9            28.6             0.0
     ##         0.0            0.0       28.6            42.9             0.0
@@ -1532,7 +1532,6 @@ print(per_cpd,    row.names = FALSE)
     ##        16.7            0.0        0.0            66.7             0.0
     ##        16.7            0.0       16.7            33.3            16.7
     ##         0.0            0.0        0.0            33.3             0.0
-    ##        16.7           16.7        0.0            16.7             0.0
     ##        20.0           60.0        0.0             0.0             0.0
     ##        20.0            0.0       60.0             0.0             0.0
     ##        40.0            0.0        0.0             0.0             0.0
@@ -1556,6 +1555,7 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0       40.0             0.0             0.0
     ##        20.0            0.0        0.0             0.0             0.0
     ##        40.0           20.0        0.0             0.0             0.0
+    ##        20.0           20.0        0.0             0.0             0.0
     ##         0.0            0.0       20.0            40.0             0.0
     ##        40.0           20.0        0.0             0.0             0.0
     ##        20.0            0.0       40.0            20.0             0.0
@@ -1569,7 +1569,6 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0        0.0            25.0             0.0
     ##        25.0           25.0        0.0            25.0             0.0
     ##        25.0            0.0       25.0            25.0             0.0
-    ##         0.0            0.0        0.0             0.0            25.0
     ##        25.0           25.0        0.0             0.0             0.0
     ##        50.0            0.0       25.0             0.0             0.0
     ##         0.0            0.0       25.0             0.0             0.0
@@ -1578,7 +1577,6 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0           25.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            75.0             0.0
     ##        25.0           25.0        0.0             0.0             0.0
-    ##         0.0            0.0       25.0            25.0            25.0
     ##         0.0            0.0       25.0            25.0             0.0
     ##         0.0           25.0        0.0            50.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
@@ -1592,7 +1590,6 @@ print(per_cpd,    row.names = FALSE)
     ##        25.0           25.0        0.0             0.0             0.0
     ##         0.0            0.0       25.0            25.0             0.0
     ##        50.0           25.0        0.0             0.0             0.0
-    ##        25.0            0.0        0.0             0.0            25.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0            0.0       25.0            50.0             0.0
@@ -1604,32 +1601,31 @@ print(per_cpd,    row.names = FALSE)
     ##        33.3            0.0        0.0            33.3             0.0
     ##         0.0            0.0        0.0            33.3             0.0
     ##        66.7            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3            0.0        0.0            33.3             0.0
     ##        33.3            0.0        0.0            33.3             0.0
     ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##        33.3            0.0        0.0            33.3             0.0
     ##        33.3            0.0       33.3             0.0             0.0
     ##        33.3            0.0       33.3             0.0             0.0
     ##         0.0           33.3        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
-    ##         0.0            0.0       33.3             0.0            33.3
+    ##        33.3            0.0        0.0            33.3             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        66.7            0.0        0.0             0.0             0.0
-    ##        33.3           33.3        0.0             0.0             0.0
-    ##        33.3           33.3        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##         0.0            0.0       33.3             0.0             0.0
     ##         0.0            0.0        0.0            33.3             0.0
+    ##        33.3           33.3        0.0             0.0             0.0
+    ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0            33.3
     ##        33.3           33.3        0.0             0.0             0.0
@@ -1638,6 +1634,7 @@ print(per_cpd,    row.names = FALSE)
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##         0.0            0.0        0.0            33.3             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0            33.3             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            33.3             0.0
@@ -1651,13 +1648,13 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0        0.0            33.3             0.0
     ##         0.0            0.0        0.0            66.7             0.0
     ##         0.0            0.0        0.0            66.7             0.0
+    ##         0.0            0.0       33.3            33.3             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##         0.0            0.0       33.3            33.3             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0            33.3
     ##         0.0            0.0       33.3             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
@@ -1665,60 +1662,59 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0       33.3            33.3             0.0
     ##        33.3           33.3        0.0             0.0             0.0
     ##        33.3           33.3        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0            33.3
+    ##        33.3            0.0        0.0             0.0             0.0
     ##        33.3            0.0        0.0             0.0             0.0
     ##        66.7            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0            33.3
-    ##         0.0           33.3        0.0             0.0             0.0
     ##         0.0           33.3        0.0             0.0             0.0
     ##         0.0            0.0        0.0            33.3             0.0
     ##        33.3            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0            50.0             0.0
+    ##        50.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0            50.0             0.0
-    ##        50.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##        50.0            0.0        0.0             0.0             0.0
-    ##        50.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
+    ##         0.0            0.0       50.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0       50.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
+    ##        50.0            0.0        0.0             0.0             0.0
+    ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0       50.0             0.0             0.0
+    ##         0.0            0.0        0.0            50.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0            50.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0            50.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0       50.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0            50.0
+    ##        50.0            0.0        0.0             0.0             0.0
+    ##        50.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0       50.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0            50.0             0.0
+    ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0            0.0        0.0             0.0            50.0
-    ##        50.0            0.0        0.0             0.0             0.0
-    ##        50.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0       50.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0            50.0             0.0
-    ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
@@ -1726,9 +1722,9 @@ print(per_cpd,    row.names = FALSE)
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
-    ##         0.0            0.0        0.0             0.0            50.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0            50.0
@@ -1743,20 +1739,23 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0       50.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##        50.0            0.0        0.0             0.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
+    ##         0.0            0.0       50.0             0.0             0.0
+    ##         0.0            0.0       50.0             0.0             0.0
     ##         0.0            0.0        0.0            50.0             0.0
-    ##         0.0            0.0       50.0             0.0             0.0
-    ##         0.0            0.0       50.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0           50.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
@@ -1771,6 +1770,7 @@ print(per_cpd,    row.names = FALSE)
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0      100.0             0.0             0.0
+    ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
     ##         0.0            0.0        0.0             0.0             0.0
@@ -1899,14 +1899,16 @@ print(per_cpd_p2, row.names = FALSE)
     ##                              Deoxycorticosterone acetate       5            3
     ##                                                 Ferulate       5            3
     ##                                                Lipoamide       5            3
+    ##                                 N-Acetyl-D-Galactosamine       5            1
     ##                                   N-Acetyl-D-Mannosamine       5            1
-    ##                                 N-Acetyl-D-Galactosamine       4            1
     ##                                 N-Acetyl-L-phenylalanine       4            3
     ##                         N6-(Delta-2-isopentenyl)-Adenine       4            2
     ##               1;2-Didecanoyl-SN-glycero-3-phosphocholine       3            1
+    ##                                        3-Methylhistamine       3            0
     ##                                    3,5-Diiodo-L-Tyrosine       3            2
     ##                                                Cortisone       3            0
     ##                                       Indole-3-acetamide       3            3
+    ##                                               L-Anserine       3            1
     ##                                   N-Acetyl-D-Tryptophane       3            2
     ##                                       N-Acetyl-L-Leucine       3            2
     ##                                             Pyridoxamine       3            0
@@ -1915,86 +1917,87 @@ print(per_cpd_p2, row.names = FALSE)
     ##               Uridine 5'-Diphospho-N-acetylgalactosamine       3            0
     ##                 Uridine 5'-Diphospho-N-acetylglucosamine       3            0
     ##                                    10-Hydroxydecanoate_1       2            2
+    ##                        2-Aminoethyl dihydrogen phosphate       2            2
     ##                                    2-MethylGlutaric acid       2            1
     ##                                   3-Hydroxy-Kynurenine_2       2            0
-    ##                                        3-Methylhistamine       2            0
-    ##                                  5'-Methylthio-adenosine       2            1
     ##                                      5-Aminopentanoate_1       2            2
+    ##                                  5'-Methylthio-adenosine       2            1
     ##                                              Adipic acid       2            1
-    ##                            Alpha-D-Galactose 1-phosphate       2            1
-    ##                              Alpha-D-Glucose-1-phosphate       2            1
     ##                                             Beta-Alanine       2            2
     ##                                      D-(+)-Galactosamine       2            0
-    ##                                   Ethanolamine phosphate       2            2
     ##                                                Hippurate       2            2
-    ##                                               L-Anserine       2            1
     ##                                              L-Histidine       2            2
     ##                                             L-Histidinol       2            0
     ##                                             L-Methionine       2            0
+    ##                                         L-Pipecolic acid       2            1
     ##                                               L-Valine_1       2            2
-    ##                                                Melibiose       2            1
+    ##                                   N-Acetyl-D-Glucosamine       2            1
     ##                                 N(Pi)-methyl-L-Histidine       2            1
-    ##                                               Palatinose       2            1
     ##                                     Phenylethanolamine_1       2            1
     ##                                                Retinoate       2            2
     ##                                             Riboflavin_1       2            1
     ##                                          Rosmarinic acid       2            1
-    ##                                                  Sucrose       2            1
+    ##                                              Serotonin_1       2            0
     ##                                 Thiopurine S-methylether       2            1
     ##  1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_1       1            0
-    ##                                      2'-Deoxyadenosine_1       1            0
-    ##                           2';4'-Dihydroxy-acetophenone_2       1            0
+    ##  1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_2       1            0
     ##                             2-Hydroxyphenylacetic acid_2       1            0
     ##                             2-Hydroxyphenylacetic acid_3       1            0
     ##                              2-Quinoline-carboxylic acid       1            1
+    ##                                      2'-Deoxyadenosine_1       1            0
+    ##                           2';4'-Dihydroxy-acetophenone_2       1            0
     ##                              3-(4-Hydroxyphenyl)pyruvate       1            1
-    ##                              3-Hydroxy-3-methylglutarate       1            0
+    ##                                  3-Hydroxybenzaldehyde_1       1            1
     ##                                      3-Methyl-2-oxindole       1            1
     ##                                          3-Methyladenine       1            0
+    ##                                      3-Ureido-propionate       1            0
     ##                                   4-Acetamidobutanoate_1       1            0
-    ##                                  4-Hydroxybenzaldehyde_1       1            1
     ##                                 4-Hydroxyphenylacetate_2       1            0
     ##                                           4-Pyridoxate_1       1            0
     ##                                           4-Pyridoxate_2       1            0
-    ##                                      5'-Deoxyadenosine_1       1            0
     ##                                 5-Hydroxy-indole-acetate       1            1
     ##                                        5-Oxo-D-Proline_1       1            1
     ##                                        5-Oxo-L-Proline_1       1            1
     ##                                          5-Valerolactone       1            1
+    ##                                      5'-Deoxyadenosine_1       1            0
     ##                                     6-Hydroxy-Nicotinate       1            0
     ##                                            Acetylcholine       1            0
     ##                                                Adenine_3       1            0
     ##                   Adenosine 2';3'-Cyclic monophosphate_1       1            0
     ##                   Adenosine 3';5'-Cyclic monophosphate_1       1            0
+    ##                            Alpha-D-Galactose 1-phosphate       1            1
+    ##                              Alpha-D-Glucose-1-phosphate       1            1
+    ##                                           Anthranilate_1       1            0
     ##                                                 Caffeate       1            1
     ##                                                Carnosine       1            0
     ##                                                  Choline       1            1
+    ##                                           Corticosterone       1            0
     ##                                        D-(+)-Glucosamine       1            0
-    ##                                          D-(+)-Trehalose       1            0
     ##                                            D-Mannosamine       1            0
     ##                                    D-Mannose 6-phosphate       1            1
+    ##                                               D-Sorbitol       1            0
     ##                                             D-Tryptophan       1            1
     ##                                           Deoxycarnitine       1            0
     ##                                            Deoxycytidine       1            1
     ##                                    Dimethylbenzimidazole       1            1
     ##                                      DL-5-hydroxy-Lysine       1            0
-    ##                                        Guanidino-acetate       1            0
     ##                                                Guanine_1       1            1
     ##                                           Hypoxanthine_1       1            0
     ##                                         Indole-3-acetate       1            1
-    ##                                                 L-Alanin       1            1
     ##                                               L-Arginine       1            1
+    ##                                             L-Asparagine       1            0
+    ##                               L-Homocysteine thiolactone       1            0
     ##                                              L-Ornithine       1            1
     ##                                          L-Phenylalanine       1            0
     ##                                             L-Tryptophan       1            1
     ##                                        L-Tryptophanamide       1            1
     ##                             LL-2;6-Diaminoheptane-dioate       1            1
     ##                                               Lumichrome       1            0
+    ##                                                Melibiose       1            1
     ##                                  Methyl Indole-3-acetate       1            1
     ##                                         Methyl Vanillate       1            1
     ##                                  Mono-methyl-Glutarate_1       1            1
     ##                                  Mono-methyl-Glutarate_2       1            0
-    ##                                   N-Acetyl-D-Glucosamine       1            1
     ##                                   N-Acetyl-DL-Methionine       1            1
     ##                                       N-Acetyl-L-Alanine       1            0
     ##                                 N-Acetyl-L-Aspartic acid       1            0
@@ -2002,15 +2005,20 @@ print(per_cpd_p2, row.names = FALSE)
     ##                                          Noradrenaline_2       1            0
     ##                                      O-Phospho-DL-Serine       1            1
     ##                                       O-Phospho-L-Serine       1            1
-    ##                                               Pipecolate       1            1
+    ##                                               Palatinose       1            1
+    ##                                               Pipecolate       1            0
     ##                                             Pyridoxine_2       1            0
     ##                                                  Quinate       1            0
     ##                                 Rac-glycerol 1-myristate       1            1
+    ##                                 Reichstein`S Substance S       1            0
     ##                                 Resorcinol monoacetate_2       1            0
     ##                                      S-Hexyl-Glutathione       1            1
-    ##                                              Serotonin_1       1            0
+    ##                                           Salicylamide_1       1            0
+    ##                                                Sarcosine       1            1
     ##                                            Sphinganine_2       1            0
     ##                                             Suberic acid       1            1
+    ##                                                  Sucrose       1            1
+    ##                                                 Thiamine       1            0
     ##                                               Tyramine_1       1            0
     ##  n_Tier1b_exp n_Tier1c_MS2_exp n_Tier1d_exp pct_Tier1a_exp pct_Tier1b_exp
     ##             4                2            0           40.0           40.0
@@ -2025,13 +2033,15 @@ print(per_cpd_p2, row.names = FALSE)
     ##             2                0            0           60.0           40.0
     ##             1                1            0           60.0           20.0
     ##             1                3            0           20.0           20.0
-    ##             0                3            0           25.0            0.0
+    ##             1                3            0           20.0           20.0
     ##             1                0            0           75.0           25.0
     ##             0                2            0           50.0            0.0
     ##             2                0            0           33.3           66.7
+    ##             3                0            0            0.0          100.0
     ##             1                0            0           66.7           33.3
     ##             3                0            0            0.0          100.0
     ##             0                0            0          100.0            0.0
+    ##             1                1            0           33.3           33.3
     ##             0                1            0           66.7            0.0
     ##             1                0            0           66.7           33.3
     ##             3                0            0            0.0          100.0
@@ -2040,49 +2050,35 @@ print(per_cpd_p2, row.names = FALSE)
     ##             0                3            0            0.0            0.0
     ##             0                3            0            0.0            0.0
     ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
     ##             0                1            0           50.0            0.0
     ##             0                2            0            0.0            0.0
-    ##             2                0            0            0.0          100.0
-    ##             0                1            0           50.0            0.0
     ##             0                0            0          100.0            0.0
-    ##             0                1            0           50.0            0.0
     ##             0                1            0           50.0            0.0
     ##             0                1            0           50.0            0.0
     ##             0                0            0          100.0            0.0
     ##             1                1            0            0.0           50.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
-    ##             0                1            0           50.0            0.0
-    ##             0                0            0          100.0            0.0
     ##             2                0            0            0.0          100.0
     ##             1                1            0            0.0           50.0
+    ##             1                0            0           50.0           50.0
     ##             0                0            0          100.0            0.0
-    ##             0                1            0           50.0            0.0
-    ##             0                1            0           50.0            0.0
+    ##             1                0            0           50.0           50.0
     ##             0                1            0           50.0            0.0
     ##             1                0            0           50.0           50.0
     ##             0                0            0          100.0            0.0
     ##             1                0            0           50.0           50.0
     ##             1                0            0           50.0           50.0
+    ##             1                1            0            0.0           50.0
     ##             0                1            0           50.0            0.0
-    ##             0                1            0           50.0            0.0
     ##             1                0            0            0.0          100.0
     ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                1            0            0.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
@@ -2091,51 +2087,71 @@ print(per_cpd_p2, row.names = FALSE)
     ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             1                0            0            0.0          100.0
-    ##             0                0            0          100.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             1                0            0            0.0          100.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             1                0            0            0.0          100.0
-    ##             1                0            0            0.0          100.0
-    ##             0                0            0          100.0            0.0
-    ##             1                0            0            0.0          100.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
     ##             0                1            0            0.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                1            0            0.0            0.0
+    ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                0            0          100.0            0.0
     ##             0                0            0          100.0            0.0
     ##             1                0            0            0.0          100.0
-    ##             1                0            0            0.0          100.0
-    ##             1                0            0            0.0          100.0
-    ##             0                1            0            0.0            0.0
     ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                0            0          100.0            0.0
-    ##             0                1            0            0.0            0.0
     ##             1                0            0            0.0          100.0
     ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                1            0            0.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                0            0          100.0            0.0
-    ##             0                1            0            0.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
     ##             0                1            0            0.0            0.0
     ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                1            0            0.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                1            0            0.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             1                0            0            0.0          100.0
+    ##             1                0            0            0.0          100.0
+    ##             0                1            0            0.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                1            0            0.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                1            0            0.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
+    ##             0                0            0          100.0            0.0
+    ##             0                1            0            0.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             0                0            0          100.0            0.0
+    ##             1                0            0            0.0          100.0
     ##             0                1            0            0.0            0.0
     ##  pct_Tier1c_MS2_exp pct_Tier1d_exp
     ##                20.0              0
@@ -2150,13 +2166,15 @@ print(per_cpd_p2, row.names = FALSE)
     ##                 0.0              0
     ##                20.0              0
     ##                60.0              0
-    ##                75.0              0
+    ##                60.0              0
     ##                 0.0              0
     ##                50.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
+    ##                 0.0              0
+    ##                33.3              0
     ##                33.3              0
     ##                 0.0              0
     ##                 0.0              0
@@ -2165,25 +2183,21 @@ print(per_cpd_p2, row.names = FALSE)
     ##               100.0              0
     ##               100.0              0
     ##                 0.0              0
+    ##                 0.0              0
     ##                50.0              0
     ##               100.0              0
     ##                 0.0              0
     ##                50.0              0
-    ##                 0.0              0
-    ##                50.0              0
-    ##                50.0              0
     ##                50.0              0
     ##                 0.0              0
     ##                50.0              0
     ##                 0.0              0
     ##                 0.0              0
-    ##                50.0              0
-    ##                 0.0              0
     ##                 0.0              0
     ##                50.0              0
     ##                 0.0              0
-    ##                50.0              0
-    ##                50.0              0
+    ##                 0.0              0
+    ##                 0.0              0
     ##                50.0              0
     ##                 0.0              0
     ##                 0.0              0
@@ -2195,19 +2209,9 @@ print(per_cpd_p2, row.names = FALSE)
     ##               100.0              0
     ##               100.0              0
     ##               100.0              0
-    ##               100.0              0
-    ##                 0.0              0
-    ##                 0.0              0
-    ##               100.0              0
     ##                 0.0              0
     ##               100.0              0
     ##               100.0              0
-    ##                 0.0              0
-    ##               100.0              0
-    ##               100.0              0
-    ##               100.0              0
-    ##               100.0              0
-    ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
@@ -2216,8 +2220,13 @@ print(per_cpd_p2, row.names = FALSE)
     ##               100.0              0
     ##               100.0              0
     ##               100.0              0
+    ##               100.0              0
     ##                 0.0              0
     ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##               100.0              0
+    ##               100.0              0
     ##                 0.0              0
     ##               100.0              0
     ##               100.0              0
@@ -2229,21 +2238,17 @@ print(per_cpd_p2, row.names = FALSE)
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
-    ##                 0.0              0
-    ##                 0.0              0
-    ##                 0.0              0
-    ##                 0.0              0
-    ##                 0.0              0
-    ##                 0.0              0
+    ##               100.0              0
     ##               100.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
-    ##               100.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
-    ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
     ##                 0.0              0
@@ -2256,10 +2261,29 @@ print(per_cpd_p2, row.names = FALSE)
     ##               100.0              0
     ##                 0.0              0
     ##                 0.0              0
-    ##               100.0              0
+    ##                 0.0              0
     ##                 0.0              0
     ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
     ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##                 0.0              0
+    ##               100.0              0
+    ##                 0.0              0
+    ##                 0.0              0
     ##                 0.0              0
     ##               100.0              0
 
@@ -2396,8 +2420,8 @@ per_cpd
     ## 15                                                      N-Methyltryptamine
     ## 16                                                             Adipic acid
     ## 17                                                                  Biotin
-    ## 18                                                              L-Anserine
-    ## 19                                                   10-Hydroxydecanoate_2
+    ## 18                                                   10-Hydroxydecanoate_2
+    ## 19                                                              L-Anserine
     ## 20                                                      Selenomethionine_1
     ## 21                                                            Suberic acid
     ## 22                                                                Cortisol
@@ -2407,17 +2431,17 @@ per_cpd
     ## 26                                                            L-Kynurenine
     ## 27                                                Rac-glycerol 1-myristate
     ## 28                                                   2-MethylGlutaric acid
-    ## 29                                                       3-Methylhistamine
-    ## 30                                           Alpha-D-Galactose 1-phosphate
-    ## 31                                                               Carnosine
-    ## 32                                                            L-Tryptophan
-    ## 33                                                  N-Acetyl-D-Mannosamine
-    ## 34                                                   N-Amidino-L-Aspartate
-    ## 35                                                N(Pi)-methyl-L-Histidine
-    ## 36                                        N6-(Delta-2-isopentenyl)-Adenine
-    ## 37                                                  Thiamine monophosphate
-    ## 38                                                              Tryptamine
-    ## 39                                             2-Quinoline-carboxylic acid
+    ## 29                                           Alpha-D-Galactose 1-phosphate
+    ## 30                                                               Carnosine
+    ## 31                                                            L-Tryptophan
+    ## 32                                                  N-Acetyl-D-Mannosamine
+    ## 33                                                   N-Amidino-L-Aspartate
+    ## 34                                                N(Pi)-methyl-L-Histidine
+    ## 35                                        N6-(Delta-2-isopentenyl)-Adenine
+    ## 36                                                  Thiamine monophosphate
+    ## 37                                                              Tryptamine
+    ## 38                                             2-Quinoline-carboxylic acid
+    ## 39                                                       3-Methylhistamine
     ## 40                                                     Alpha-amino-adipate
     ## 41                                             Alpha-D-Glucose-1-phosphate
     ## 42                                                   D-Mannose 6-phosphate
@@ -2441,30 +2465,30 @@ per_cpd
     ## 60                            N(E),N(E),N(E)-Trimethyllysine hydrochloride
     ## 61                                                          Phosphocholine
     ## 62                                                            Pyridoxamine
-    ## 63                                                                Thiamine
-    ## 64                                                       1-Naphthylamine_2
-    ## 65                                         3-Amino-4-hydroxybenzoic acid_2
-    ## 66                                                   3,5-Diiodo-L-Tyrosine
-    ## 67                                                    4-Guanidinobutanoate
-    ## 68                                                                Caffeate
-    ## 69                                            Cytidine 5'-diphosphocholine
-    ## 70                                                     D-(+)-Galactosamine
-    ## 71                                                 D-Glucosamine-6-sulfate
-    ## 72                                                           D-Mannosamine
-    ## 73                                                              D-Sorbitol
-    ## 74                                                   Dimethylbenzimidazole
-    ## 75                                                              Galactitol
-    ## 76                                                              Homoserine
-    ## 77                                                        L-Allo-Threonine
-    ## 78                                                        Lauroylcarnitine
-    ## 79                                                     N-Acetylneuraminate
-    ## 80                                                      N-Acetylputrescine
-    ## 81                                                    N-Methyl-L-Glutamate
-    ## 82                                                         Rosmarinic acid
-    ## 83                                        S-(5'-Adenosyl)-L-Homocysteine_2
-    ## 84                                                                 Sucrose
-    ## 85                                                      Taurolitho cholate
-    ## 86                                                          Theophylline_1
+    ## 63                                                       1-Naphthylamine_2
+    ## 64                                         3-Amino-4-hydroxybenzoic acid_2
+    ## 65                                                   3,5-Diiodo-L-Tyrosine
+    ## 66                                                    4-Guanidinobutanoate
+    ## 67                                                                Caffeate
+    ## 68                                            Cytidine 5'-diphosphocholine
+    ## 69                                                     D-(+)-Galactosamine
+    ## 70                                                 D-Glucosamine-6-sulfate
+    ## 71                                                           D-Mannosamine
+    ## 72                                                              D-Sorbitol
+    ## 73                                                   Dimethylbenzimidazole
+    ## 74                                                              Galactitol
+    ## 75                                                              Homoserine
+    ## 76                                                        L-Allo-Threonine
+    ## 77                                                        Lauroylcarnitine
+    ## 78                                                     N-Acetylneuraminate
+    ## 79                                                      N-Acetylputrescine
+    ## 80                                                    N-Methyl-L-Glutamate
+    ## 81                                                         Rosmarinic acid
+    ## 82                                        S-(5'-Adenosyl)-L-Homocysteine_2
+    ## 83                                                                 Sucrose
+    ## 84                                                      Taurolitho cholate
+    ## 85                                                          Theophylline_1
+    ## 86                                                                Thiamine
     ## 87                                                  Thiamine pyrophosphate
     ## 88                                                              Tyramine_2
     ## 89                              Uridine 5'-Diphospho-N-acetylgalactosamine
@@ -2478,239 +2502,239 @@ per_cpd
     ## 97                                                      4-Aminobutanoate_2
     ## 98                                                             Adenosine_2
     ## 99                                                                     CMP
-    ## 100                                                         Corticosterone
-    ## 101                                                               Creatine
-    ## 102                                                               Cytidine
-    ## 103                                                        D-(+)-Trehalose
-    ## 104                                                         Deoxycarnitine
-    ## 105                                                    DL-5-hydroxy-Lysine
-    ## 106                                             Formyl-L-Methionyl Peptide
-    ## 107                                                   Glycerol 2-phosphate
-    ## 108                                                              Inosine_2
-    ## 109                                                           L-Asparagine
-    ## 110                                                          L-Aspartate_2
-    ## 111                                               L-Methionine sulfoximine
-    ## 112                                                            L-Threonine
-    ## 113                                                              Melibiose
-    ## 114                                            N-Acetyl-DL-Glutamic acid_2
-    ## 115                                                     N-Acetyl-L-Alanine
-    ## 116                                               N-Acetyl-L-Aspartic acid
-    ## 117                                            N-Alpha-acetyl-L-Asparagine
-    ## 118                                               N-Methyl-D-Aspartic acid
-    ## 119                                                                    NAD
-    ## 120                                                      O-Acetyl-L-Serine
-    ## 121                                                             Palatinose
-    ## 122                                                         Paraxanthine_1
-    ## 123                                               Reichstein`S Substance S
-    ## 124                                                           Riboflavin_2
-    ## 125                                       S-(5'-Adenosyl)-L-Homocysteine_1
-    ## 126                                            SN-glycero-3-phosphocholine
-    ## 127                                                SN-glycerol 3-phosphate
-    ## 128                                                          Sphinganine_1
-    ## 129                                                          Sphinganine_2
-    ## 130                                               Thiopurine S-methylether
-    ## 131                1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_1
-    ## 132                                                      1-Naphthylamine_1
-    ## 133                                                  1-Oleoyl-rac-glycerol
-    ## 134                             1;2-Didecanoyl-SN-glycero-3-phosphocholine
-    ## 135                                                    2'-Deoxyadenosine_2
-    ## 136                                                    2'-Deoxyadenosine_3
-    ## 137                                                    2'-Deoxyadenosine_4
-    ## 138                                      2'-Deoxycytidine 5'-monophosphate
-    ## 139                                     2'-Deoxyguanosine 5'-monophosphate
-    ## 140                                         2';4'-Dihydroxy-acetophenone_1
-    ## 141                                           2-Hydroxyphenylacetic acid_1
-    ## 142                                                                 3'-CMP
-    ## 143                                        3-Amino-5-hydroxybenzoic acid_1
-    ## 144                                        3-Amino-5-hydroxybenzoic acid_2
-    ## 145                                                 3-Hydroxy-Kynurenine_2
-    ## 146                                                   3-Methoxy-tyramine_1
-    ## 147                                                   3-Methoxy-tyramine_2
-    ## 148                                                     3-Nitro-L-Tyrosine
-    ## 149                                                    3-Ureido-propionate
-    ## 150                                                      4-Aminobenzoate_2
-    ## 151                                  4-Hydroxy-2-quinoline carboxylic acid
-    ## 152                                                    4-Hydroxy-L-Proline
-    ## 153                                              4-Imidazole-acetic acid_3
-    ## 154                                                    5'-Deoxyadenosine_2
-    ## 155                                                    5'-Deoxyadenosine_3
-    ## 156                                                  5-Aminolevulinic acid
-    ## 157                                                    5-Aminopentanoate_1
-    ## 158                                               5-Hydroxy-indole-acetate
-    ## 159                                               5-Hydroxy-L-Tryptophan_2
-    ## 160                                                      5-Oxo-L-Proline_2
-    ## 161                                                          Acetylcholine
-    ## 162                                                              Adenine_5
-    ## 163                                 Adenosine 2';3'-Cyclic monophosphate_1
-    ## 164                                 Adenosine 3';5'-Cyclic monophosphate_1
-    ## 165                                             Adenosine 5'-monophosphate
-    ## 166                                                            Adenosine_1
-    ## 167                                                               Caffeine
-    ## 168                                                Cis-4-hydroxy-D-Proline
-    ## 169                                                             Creatinine
-    ## 170                                                             Cytosine_3
-    ## 171                                                          D-Aspartate_2
-    ## 172                                                            D-Ornithine
-    ## 173                                                                 DAMP_1
-    ## 174                                                           Deoxyuridine
-    ## 175                                                         Diethanolamine
-    ## 176                                                            Epinephrine
-    ## 177                                                  Ethyl 3-Indoleacetate
-    ## 178                                             Guanosine 5'-monophosphate
-    ## 179                                                              Histamine
-    ## 180                                             Inosine 5'-monophosphate_2
-    ## 181                                                 Inosine 5'-phosphate_2
-    ## 182                                                            L-Carnitine
-    ## 183                                                        L-Glutamic acid
-    ## 184                                                            L-Glutamine
-    ## 185                                                           L-Methionine
-    ## 186                                                            L-Ornithine
-    ## 187                                                        L-Phenylalanine
-    ## 188                                                       L-Pipecolic acid
-    ## 189                                           LL-2;6-Diaminoheptane-dioate
-    ## 190                                                             Lumichrome
-    ## 191                                                     N-Acetyl-DL-Serine
-    ## 192                                                      N1-Acetylspermine
-    ## 193                                                     O-Phospho-L-Serine
-    ## 194                                                   Phenylethanolamine_2
-    ## 195                                                       Picolinic acid_2
-    ## 196                                                             Pipecolate
-    ## 197                                                           Pyridoxine_1
-    ## 198                                                    S-Hexyl-Glutathione
-    ## 199                                                         Salicylamide_2
-    ## 200                                                            Serotonin_2
-    ## 201                                                              Thymidine
-    ## 202                                                 Trans-4-hydroxyproline
-    ## 203                                                             Tyramine_3
-    ## 204                                                    2'-Deoxyadenosine_1
-    ## 205                                                      2'-Deoxyguanosine
-    ## 206                                         2';4'-Dihydroxy-acetophenone_2
-    ## 207                                           2-Amino-2-methylpropanoate_2
-    ## 208                                      2-Aminoethyl dihydrogen phosphate
-    ## 209                                                        2-Aminophenol_2
-    ## 210                                           2-Hydroxyphenylacetic acid_2
-    ## 211                                                2;3-Dihydroxybenzoate_1
-    ## 212                                                2;3-Dihydroxybenzoate_2
-    ## 213                                                2;5-Dihydroxybenozate_1
-    ## 214                                                2;5-Dihydroxybenozate_2
-    ## 215                                                     3';5'-Cyclic AMP_1
-    ## 216                                                     3';5'-Cyclic AMP_2
-    ## 217                                                 3-Amino-isobutanoate_2
-    ## 218                                                      3-Hydroxybenzoate
-    ## 219                                                 3-Methoxy-L-Tyrosine_2
-    ## 220                                                    3-Sulfino-L-Alanine
-    ## 221                                               3,3',5'-Triiodothyronine
-    ## 222                                        3,4-Dihydroxy-L-phenylalanine_1
-    ## 223                                                3;4-Dihydroxybenzoate_1
-    ## 224                                                3;4-Dihydroxybenzoate_2
-    ## 225                                                3;5-Di-iodo-L-Thyronine
-    ## 226                                                            4-Coumarate
-    ## 227                                                      4-Hydroxybenzoate
-    ## 228                                               4-Hydroxyphenylacetate_1
-    ## 229                                               4-Hydroxyphenylacetate_2
-    ## 230                                                         4-Pyridoxate_1
+    ## 100                                                               Creatine
+    ## 101                                                               Cytidine
+    ## 102                                                        D-(+)-Trehalose
+    ## 103                                                         Deoxycarnitine
+    ## 104                                                    DL-5-hydroxy-Lysine
+    ## 105                                             Formyl-L-Methionyl Peptide
+    ## 106                                                   Glycerol 2-phosphate
+    ## 107                                                              Inosine_2
+    ## 108                                                          L-Aspartate_2
+    ## 109                                               L-Methionine sulfoximine
+    ## 110                                                            L-Threonine
+    ## 111                                                              Melibiose
+    ## 112                                            N-Acetyl-DL-Glutamic acid_2
+    ## 113                                                     N-Acetyl-L-Alanine
+    ## 114                                               N-Acetyl-L-Aspartic acid
+    ## 115                                            N-Alpha-acetyl-L-Asparagine
+    ## 116                                               N-Methyl-D-Aspartic acid
+    ## 117                                                                    NAD
+    ## 118                                                      O-Acetyl-L-Serine
+    ## 119                                                             Palatinose
+    ## 120                                                         Paraxanthine_1
+    ## 121                                                           Riboflavin_2
+    ## 122                                       S-(5'-Adenosyl)-L-Homocysteine_1
+    ## 123                                            SN-glycero-3-phosphocholine
+    ## 124                                                SN-glycerol 3-phosphate
+    ## 125                                                          Sphinganine_1
+    ## 126                                                          Sphinganine_2
+    ## 127                                               Thiopurine S-methylether
+    ## 128                1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_1
+    ## 129                                                      1-Naphthylamine_1
+    ## 130                                                  1-Oleoyl-rac-glycerol
+    ## 131                             1;2-Didecanoyl-SN-glycero-3-phosphocholine
+    ## 132                                           2-Hydroxyphenylacetic acid_1
+    ## 133                                                    2'-Deoxyadenosine_2
+    ## 134                                                    2'-Deoxyadenosine_3
+    ## 135                                                    2'-Deoxyadenosine_4
+    ## 136                                      2'-Deoxycytidine 5'-monophosphate
+    ## 137                                     2'-Deoxyguanosine 5'-monophosphate
+    ## 138                                         2';4'-Dihydroxy-acetophenone_1
+    ## 139                                        3-Amino-5-hydroxybenzoic acid_1
+    ## 140                                        3-Amino-5-hydroxybenzoic acid_2
+    ## 141                                                 3-Hydroxy-Kynurenine_2
+    ## 142                                                   3-Methoxy-tyramine_1
+    ## 143                                                   3-Methoxy-tyramine_2
+    ## 144                                                     3-Nitro-L-Tyrosine
+    ## 145                                                                 3'-CMP
+    ## 146                                                      4-Aminobenzoate_2
+    ## 147                                  4-Hydroxy-2-quinoline carboxylic acid
+    ## 148                                                    4-Hydroxy-L-Proline
+    ## 149                                              4-Imidazole-acetic acid_3
+    ## 150                                                  5-Aminolevulinic acid
+    ## 151                                                    5-Aminopentanoate_1
+    ## 152                                               5-Hydroxy-indole-acetate
+    ## 153                                               5-Hydroxy-L-Tryptophan_2
+    ## 154                                                      5-Oxo-L-Proline_2
+    ## 155                                                    5'-Deoxyadenosine_2
+    ## 156                                                    5'-Deoxyadenosine_3
+    ## 157                                                          Acetylcholine
+    ## 158                                                              Adenine_5
+    ## 159                                 Adenosine 2';3'-Cyclic monophosphate_1
+    ## 160                                 Adenosine 3';5'-Cyclic monophosphate_1
+    ## 161                                             Adenosine 5'-monophosphate
+    ## 162                                                            Adenosine_1
+    ## 163                                                               Caffeine
+    ## 164                                                Cis-4-hydroxy-D-Proline
+    ## 165                                                         Corticosterone
+    ## 166                                                             Creatinine
+    ## 167                                                             Cytosine_3
+    ## 168                                                          D-Aspartate_2
+    ## 169                                                            D-Ornithine
+    ## 170                                                                 DAMP_1
+    ## 171                                                           Deoxyuridine
+    ## 172                                                         Diethanolamine
+    ## 173                                                            Epinephrine
+    ## 174                                                  Ethyl 3-Indoleacetate
+    ## 175                                             Guanosine 5'-monophosphate
+    ## 176                                                              Histamine
+    ## 177                                             Inosine 5'-monophosphate_2
+    ## 178                                                 Inosine 5'-phosphate_2
+    ## 179                                                           L-Asparagine
+    ## 180                                                            L-Carnitine
+    ## 181                                                        L-Glutamic acid
+    ## 182                                                            L-Glutamine
+    ## 183                                                           L-Methionine
+    ## 184                                                            L-Ornithine
+    ## 185                                                        L-Phenylalanine
+    ## 186                                           LL-2;6-Diaminoheptane-dioate
+    ## 187                                                             Lumichrome
+    ## 188                                                     N-Acetyl-DL-Serine
+    ## 189                                                      N1-Acetylspermine
+    ## 190                                                     O-Phospho-L-Serine
+    ## 191                                                   Phenylethanolamine_2
+    ## 192                                                       Picolinic acid_2
+    ## 193                                                           Pyridoxine_1
+    ## 194                                               Reichstein`S Substance S
+    ## 195                                                    S-Hexyl-Glutathione
+    ## 196                                                              Thymidine
+    ## 197                                                 Trans-4-hydroxyproline
+    ## 198                                                             Tyramine_3
+    ## 199                                           2-Amino-2-methylpropanoate_2
+    ## 200                                      2-Aminoethyl dihydrogen phosphate
+    ## 201                                                        2-Aminophenol_2
+    ## 202                                           2-Hydroxyphenylacetic acid_2
+    ## 203                                                2;3-Dihydroxybenzoate_1
+    ## 204                                                2;3-Dihydroxybenzoate_2
+    ## 205                                                2;5-Dihydroxybenozate_1
+    ## 206                                                2;5-Dihydroxybenozate_2
+    ## 207                                                    2'-Deoxyadenosine_1
+    ## 208                                                      2'-Deoxyguanosine
+    ## 209                                         2';4'-Dihydroxy-acetophenone_2
+    ## 210                                                 3-Amino-isobutanoate_2
+    ## 211                                                      3-Hydroxybenzoate
+    ## 212                                                 3-Methoxy-L-Tyrosine_2
+    ## 213                                                    3-Sulfino-L-Alanine
+    ## 214                                                    3-Ureido-propionate
+    ## 215                                               3,3',5'-Triiodothyronine
+    ## 216                                        3,4-Dihydroxy-L-phenylalanine_1
+    ## 217                                                3;4-Dihydroxybenzoate_1
+    ## 218                                                3;4-Dihydroxybenzoate_2
+    ## 219                                                3;5-Di-iodo-L-Thyronine
+    ## 220                                                     3';5'-Cyclic AMP_1
+    ## 221                                                     3';5'-Cyclic AMP_2
+    ## 222                                                            4-Coumarate
+    ## 223                                                      4-Hydroxybenzoate
+    ## 224                                               4-Hydroxyphenylacetate_1
+    ## 225                                               4-Hydroxyphenylacetate_2
+    ## 226                                                         4-Pyridoxate_1
+    ## 227 5-Aminoimidazole-4-carboxamide-1-beta-D-Ribofuranosyl 5'-monophosphate
+    ## 228                                               5-Hydroxy-L-Tryptophan_1
+    ## 229                                                      5-Oxo-D-Proline_2
+    ## 230                                                      5-Oxo-L-Proline_1
     ## 231                                                    5'-Deoxyadenosine_1
-    ## 232 5-Aminoimidazole-4-carboxamide-1-beta-D-Ribofuranosyl 5'-monophosphate
-    ## 233                                               5-Hydroxy-L-Tryptophan_1
-    ## 234                                                      5-Oxo-D-Proline_2
-    ## 235                                                      5-Oxo-L-Proline_1
-    ## 236                                 Adenosine 2';3'-Cyclic monophosphate_2
-    ## 237                                 Adenosine 3';5'-Cyclic monophosphate_2
-    ## 238                                                       Agmatine sulfate
-    ## 239                                                              Allantoin
-    ## 240                                                         Anthranilate_2
-    ## 241                                                           Beta-Alanine
-    ## 242                                                              Betaine_1
-    ## 243                                                                Choline
-    ## 244                                                            Citrullline
-    ## 245                                                   D-Pantothenic acid_1
-    ## 246                                                     DL-normetanephrine
-    ## 247                                                             Dopamine_1
-    ## 248                                                             Dopamine_2
-    ## 249                                                 Ethanolamine phosphate
-    ## 250                                                            Guanosine_1
-    ## 251                                                            Hypotaurine
-    ## 252                                                         Hypoxanthine_2
-    ## 253                                                         Hypoxanthine_4
-    ## 254                                                     Indole-3-ethanol_3
-    ## 255                                                              Inosine_1
-    ## 256                                                               L-Cystin
-    ## 257                                             L-Homocysteine thiolactone
-    ## 258                                                           L-Isoleucine
-    ## 259                                                          L-Norvaline_1
-    ## 260                                                           L-Tyrosine_1
-    ## 261                                                             L-Valine_1
-    ## 262                                                             L-Valine_2
-    ## 263                                                                Leucine
-    ## 264                                                Mono-methyl-Glutarate_1
-    ## 265                                            N-Acetyl-DL-Glutamic acid_1
-    ## 266                                                        N-Acetylglycine
-    ## 267                                           Nicotinamide mono-nucleotide
-    ## 268                                                         Nicotinamide_2
-    ## 269                                                           Nicotinate_2
-    ## 270                                                             Norleucine
-    ## 271                                                    O-Phospho-DL-Serine
-    ## 272                                                       Ophtalmic acid_2
-    ## 273                                                   Phenylethanolamine_1
-    ## 274                                                                 Pterin
-    ## 275                                             Pyridine-2;3-Dicarboxylate
-    ## 276                                                                Quinate
-    ## 277                                               Resorcinol monoacetate_1
-    ## 278                                               Resorcinol monoacetate_2
-    ## 279                                                            Serotonin_1
-    ## 280                                                          Theobromine_1
-    ## 281                                                              Thymine_3
-    ## 282                                        Thyrotropin releasing hormone_1
-    ## 283                                        Thyrotropin releasing hormone_2
-    ## 284                                                             Tyramine_1
-    ## 285                                                Uridine-5-monophosphate
-    ## 286                                                              Uridine_1
-    ## 287                                                              Uridine_2
-    ## 288                                                              Urocanate
-    ## 289                                                           Xanthosine_1
-    ## 290                                                    (S)-Dihydro-orotate
-    ## 291                                                           (S)-Nicotine
-    ## 292                                      1-Aminocyclopropane-1-carboxylate
-    ## 293                                                  10-Hydroxydecanoate_1
-    ## 294                                           2-Amino-2-methylpropanoate_1
-    ## 295                                                        2-Aminophenol_1
-    ## 296                                           2-Hydroxyphenylacetic acid_3
-    ## 297                                                2;3-Dihydroxybenzoate_3
-    ## 298                                               2;4-Dihydroxypteridine_1
-    ## 299                                               2;4-Dihydroxypteridine_2
-    ## 300                                                2;5-Dihydroxybenozate_3
-    ## 301                                            3-(4-Hydroxyphenyl)pyruvate
-    ## 302                                                 3-Amino-isobutanoate_1
-    ## 303                                                 3-Hydroxy-Kynurenine_1
-    ## 304                                                3-Hydroxybenzaldehyde_1
-    ## 305                                                3-Hydroxybenzaldehyde_2
-    ## 306                                                3-Hydroxybenzaldehyde_3
-    ## 307                                                 3-Methoxy-L-Tyrosine_1
-    ## 308                                                        3-Methyladenine
-    ## 309                                                3;4-Dihydroxybenzoate_3
-    ## 310                                                 4-Acetamidobutanoate_1
-    ## 311                                                      4-Aminobenzoate_1
-    ## 312                                                     4-Aminobutanoate_1
-    ## 313                                              4-Hydroxy-L-phenylglycine
-    ## 314                                                4-Hydroxybenzaldehyde_1
-    ## 315                                                4-Hydroxybenzaldehyde_2
-    ## 316                                                4-Hydroxybenzaldehyde_3
-    ## 317                                              4-Imidazole-acetic acid_1
-    ## 318                                              4-Imidazole-acetic acid_2
-    ## 319                                                         4-Pyridoxate_2
-    ## 320                                             4-Quinolinecarboxylic acid
-    ## 321                                                    5-Aminopentanoate_2
-    ## 322                                          5-Methylcytosine hydrocloride
-    ## 323                                                      5-Oxo-D-Proline_1
-    ## 324                                                        5-Valerolactone
-    ## 325                                                     5;6-Dihydro-Uracil
-    ## 326                                                   6-Hydroxy-Nicotinate
-    ## 327                                                              Adenine_1
-    ## 328                                                              Adenine_2
-    ## 329                                                              Adenine_3
-    ## 330                                                              Adenine_4
-    ## 331                                                Aniline-2-sulfonic acid
-    ## 332                                                         Anthranilate_1
+    ## 232                                 Adenosine 2';3'-Cyclic monophosphate_2
+    ## 233                                 Adenosine 3';5'-Cyclic monophosphate_2
+    ## 234                                                       Agmatine sulfate
+    ## 235                                                              Allantoin
+    ## 236                                                           Beta-Alanine
+    ## 237                                                              Betaine_1
+    ## 238                                                                Choline
+    ## 239                                                            Citrullline
+    ## 240                                                   D-Pantothenic acid_1
+    ## 241                                                     DL-normetanephrine
+    ## 242                                                             Dopamine_1
+    ## 243                                                             Dopamine_2
+    ## 244                                                 Ethanolamine phosphate
+    ## 245                                                      Guanidino-acetate
+    ## 246                                                            Guanosine_1
+    ## 247                                                            Hypotaurine
+    ## 248                                                         Hypoxanthine_2
+    ## 249                                                         Hypoxanthine_4
+    ## 250                                                     Indole-3-ethanol_3
+    ## 251                                                              Inosine_1
+    ## 252                                                               L-Cystin
+    ## 253                                                           L-Isoleucine
+    ## 254                                                          L-Norvaline_1
+    ## 255                                                       L-Pipecolic acid
+    ## 256                                                           L-Tyrosine_1
+    ## 257                                                             L-Valine_1
+    ## 258                                                             L-Valine_2
+    ## 259                                                                Leucine
+    ## 260                                                Mono-methyl-Glutarate_1
+    ## 261                                            N-Acetyl-DL-Glutamic acid_1
+    ## 262                                                        N-Acetylglycine
+    ## 263                                           Nicotinamide mono-nucleotide
+    ## 264                                                         Nicotinamide_2
+    ## 265                                                           Nicotinate_2
+    ## 266                                                             Norleucine
+    ## 267                                                    O-Phospho-DL-Serine
+    ## 268                                                       Ophtalmic acid_2
+    ## 269                                                   Phenylethanolamine_1
+    ## 270                                                             Pipecolate
+    ## 271                                                                 Pterin
+    ## 272                                             Pyridine-2;3-Dicarboxylate
+    ## 273                                                                Quinate
+    ## 274                                               Resorcinol monoacetate_1
+    ## 275                                               Resorcinol monoacetate_2
+    ## 276                                                         Salicylamide_2
+    ## 277                                                            Serotonin_1
+    ## 278                                                            Serotonin_2
+    ## 279                                                          Theobromine_1
+    ## 280                                                              Thymine_3
+    ## 281                                        Thyrotropin releasing hormone_1
+    ## 282                                        Thyrotropin releasing hormone_2
+    ## 283                                                             Tyramine_1
+    ## 284                                                              Uridine_1
+    ## 285                                                              Uridine_2
+    ## 286                                                Uridine-5-monophosphate
+    ## 287                                                              Urocanate
+    ## 288                                                           Xanthosine_1
+    ## 289                                                    (S)-Dihydro-orotate
+    ## 290                                                           (S)-Nicotine
+    ## 291                                      1-Aminocyclopropane-1-carboxylate
+    ## 292                                                  10-Hydroxydecanoate_1
+    ## 293                                           2-Amino-2-methylpropanoate_1
+    ## 294                                                        2-Aminophenol_1
+    ## 295                                           2-Hydroxyphenylacetic acid_3
+    ## 296                                                2;3-Dihydroxybenzoate_3
+    ## 297                                               2;4-Dihydroxypteridine_1
+    ## 298                                               2;4-Dihydroxypteridine_2
+    ## 299                                                2;5-Dihydroxybenozate_3
+    ## 300                                            3-(4-Hydroxyphenyl)pyruvate
+    ## 301                                                 3-Amino-isobutanoate_1
+    ## 302                                                 3-Hydroxy-Kynurenine_1
+    ## 303                                                3-Hydroxybenzaldehyde_1
+    ## 304                                                3-Hydroxybenzaldehyde_2
+    ## 305                                                3-Hydroxybenzaldehyde_3
+    ## 306                                                 3-Methoxy-L-Tyrosine_1
+    ## 307                                                        3-Methyladenine
+    ## 308                                                3;4-Dihydroxybenzoate_3
+    ## 309                                                 4-Acetamidobutanoate_1
+    ## 310                                                      4-Aminobenzoate_1
+    ## 311                                                     4-Aminobutanoate_1
+    ## 312                                              4-Hydroxy-L-phenylglycine
+    ## 313                                                4-Hydroxybenzaldehyde_1
+    ## 314                                                4-Hydroxybenzaldehyde_2
+    ## 315                                                4-Hydroxybenzaldehyde_3
+    ## 316                                              4-Imidazole-acetic acid_1
+    ## 317                                              4-Imidazole-acetic acid_2
+    ## 318                                                         4-Pyridoxate_2
+    ## 319                                             4-Quinolinecarboxylic acid
+    ## 320                                                    5-Aminopentanoate_2
+    ## 321                                          5-Methylcytosine hydrocloride
+    ## 322                                                      5-Oxo-D-Proline_1
+    ## 323                                                        5-Valerolactone
+    ## 324                                                     5;6-Dihydro-Uracil
+    ## 325                                                   6-Hydroxy-Nicotinate
+    ## 326                                                              Adenine_1
+    ## 327                                                              Adenine_2
+    ## 328                                                              Adenine_3
+    ## 329                                                              Adenine_4
+    ## 330                                                Aniline-2-sulfonic acid
+    ## 331                                                         Anthranilate_1
+    ## 332                                                         Anthranilate_2
     ## 333                                                             Benzoate_1
     ## 334                                                             Benzoate_2
     ## 335                                                           Benzoic acid
@@ -2725,22 +2749,22 @@ per_cpd
     ## 344                                                             Folic acid
     ## 345                                                                 Glycin
     ## 346                                                               Guaiacol
-    ## 347                                                      Guanidino-acetate
-    ## 348                                                              Guanine_1
-    ## 349                                                              Guanine_2
-    ## 350                                                              Guanine_3
-    ## 351                                 Guanosine 3';5'-Cyclic monophosphate_1
-    ## 352                                 Guanosine 3';5'-Cyclic monophosphate_2
-    ## 353                                                            Guanosine_2
-    ## 354                                                         Hypoxanthine_1
-    ## 355                                                         Hypoxanthine_3
-    ## 356                                                  Indole-3-acetaldehyde
-    ## 357                                                     Indole-3-ethanol_2
-    ## 358                                             Inosine 5'-monophosphate_1
-    ## 359                                                 Inosine 5'-phosphate_1
-    ## 360                                                               L-Alanin
-    ## 361                                                          L-Aspartate_1
-    ## 362                                                         L-Cysteic acid
+    ## 347                                                              Guanine_1
+    ## 348                                                              Guanine_2
+    ## 349                                                              Guanine_3
+    ## 350                                 Guanosine 3';5'-Cyclic monophosphate_1
+    ## 351                                 Guanosine 3';5'-Cyclic monophosphate_2
+    ## 352                                                            Guanosine_2
+    ## 353                                                         Hypoxanthine_1
+    ## 354                                                         Hypoxanthine_3
+    ## 355                                                  Indole-3-acetaldehyde
+    ## 356                                                     Indole-3-ethanol_2
+    ## 357                                             Inosine 5'-monophosphate_1
+    ## 358                                                 Inosine 5'-phosphate_1
+    ## 359                                                               L-Alanin
+    ## 360                                                          L-Aspartate_1
+    ## 361                                                         L-Cysteic acid
+    ## 362                                             L-Homocysteine thiolactone
     ## 363                                                               L-Lysine
     ## 364                                                          L-Norvaline_2
     ## 365                                                              L-Proline
@@ -2800,8 +2824,8 @@ per_cpd
     ## 15       12        1        4            7        0             0             0
     ## 16       11        8        1            0        1             0             1
     ## 17       11        6        4            0        0             0             1
-    ## 18       11        2        1            0        4             4             0
-    ## 19       10        4        4            2        0             0             0
+    ## 18       10        4        4            2        0             0             0
+    ## 19       10        2        1            0        3             4             0
     ## 20       10        3        1            0        2             3             1
     ## 21       10        6        2            0        1             0             1
     ## 22        9        3        5            0        0             1             0
@@ -2811,17 +2835,17 @@ per_cpd
     ## 26        9        2        2            5        0             0             0
     ## 27        9        4        4            0        0             1             0
     ## 28        8        7        1            0        0             0             0
-    ## 29        8        2        1            2        0             3             0
-    ## 30        8        2        0            0        4             2             0
-    ## 31        8        3        1            0        2             2             0
-    ## 32        8        2        3            3        0             0             0
-    ## 33        8        4        1            3        0             0             0
-    ## 34        8        3        1            4        0             0             0
-    ## 35        8        3        1            0        1             3             0
-    ## 36        8        1        4            3        0             0             0
-    ## 37        8        2        0            0        1             5             0
-    ## 38        8        2        3            3        0             0             0
-    ## 39        7        3        3            1        0             0             0
+    ## 29        8        2        0            0        4             2             0
+    ## 30        8        3        1            0        2             2             0
+    ## 31        8        2        3            3        0             0             0
+    ## 32        8        4        1            3        0             0             0
+    ## 33        8        3        1            4        0             0             0
+    ## 34        8        3        1            0        1             3             0
+    ## 35        8        1        4            3        0             0             0
+    ## 36        8        2        0            0        1             5             0
+    ## 37        8        2        3            3        0             0             0
+    ## 38        7        3        3            1        0             0             0
+    ## 39        7        2        1            2        0             2             0
     ## 40        7        3        1            1        2             0             0
     ## 41        7        2        0            0        3             2             0
     ## 42        7        2        0            0        2             3             0
@@ -2845,30 +2869,30 @@ per_cpd
     ## 60        6        1        1            0        0             4             0
     ## 61        6        1        1            0        1             2             1
     ## 62        6        4        0            0        0             2             0
-    ## 63        6        3        1            1        0             1             0
-    ## 64        5        1        1            3        0             0             0
-    ## 65        5        1        1            0        3             0             0
-    ## 66        5        3        2            0        0             0             0
-    ## 67        5        1        2            0        0             2             0
-    ## 68        5        3        2            0        0             0             0
-    ## 69        5        2        1            0        0             2             0
-    ## 70        5        4        0            1        0             0             0
-    ## 71        5        2        0            0        1             2             0
-    ## 72        5        3        0            1        0             1             0
-    ## 73        5        4        0            0        1             0             0
-    ## 74        5        1        2            2        0             0             0
-    ## 75        5        4        0            0        1             0             0
+    ## 63        5        1        1            3        0             0             0
+    ## 64        5        1        1            0        3             0             0
+    ## 65        5        3        2            0        0             0             0
+    ## 66        5        1        2            0        0             2             0
+    ## 67        5        3        2            0        0             0             0
+    ## 68        5        2        1            0        0             2             0
+    ## 69        5        4        0            1        0             0             0
+    ## 70        5        2        0            0        1             2             0
+    ## 71        5        3        0            1        0             1             0
+    ## 72        5        4        0            0        1             0             0
+    ## 73        5        1        2            2        0             0             0
+    ## 74        5        4        0            0        1             0             0
+    ## 75        5        2        1            0        1             1             0
     ## 76        5        2        1            0        1             1             0
-    ## 77        5        2        1            0        1             1             0
-    ## 78        5        2        2            1        0             0             0
-    ## 79        5        4        1            0        0             0             0
-    ## 80        5        2        2            0        0             1             0
-    ## 81        5        2        1            1        1             0             0
-    ## 82        5        3        1            0        0             1             0
-    ## 83        5        2        2            0        0             1             0
-    ## 84        5        3        0            0        2             0             0
-    ## 85        5        4        1            0        0             0             0
-    ## 86        5        2        2            1        0             0             0
+    ## 77        5        2        2            1        0             0             0
+    ## 78        5        4        1            0        0             0             0
+    ## 79        5        2        2            0        0             1             0
+    ## 80        5        2        1            1        1             0             0
+    ## 81        5        3        1            0        0             1             0
+    ## 82        5        2        2            0        0             1             0
+    ## 83        5        3        0            0        2             0             0
+    ## 84        5        4        1            0        0             0             0
+    ## 85        5        2        2            1        0             0             0
+    ## 86        5        3        1            1        0             0             0
     ## 87        5        2        0            0        1             2             0
     ## 88        5        2        2            1        0             0             0
     ## 89        5        1        1            0        2             1             0
@@ -2882,196 +2906,196 @@ per_cpd
     ## 97        4        3        0            0        0             1             0
     ## 98        4        1        1            1        0             1             0
     ## 99        4        1        1            0        1             1             0
-    ## 100       4        3        0            0        0             0             1
-    ## 101       4        2        1            1        0             0             0
-    ## 102       4        1        2            0        1             0             0
-    ## 103       4        3        0            0        1             0             0
-    ## 104       4        1        1            1        1             0             0
-    ## 105       4        2        0            0        1             1             0
-    ## 106       4        3        0            1        0             0             0
-    ## 107       4        1        0            0        0             3             0
-    ## 108       4        2        1            1        0             0             0
-    ## 109       4        1        0            0        1             1             1
-    ## 110       4        2        0            0        1             1             0
-    ## 111       4        1        0            1        0             2             0
-    ## 112       4        2        2            0        0             0             0
-    ## 113       4        3        0            0        1             0             0
-    ## 114       4        4        0            0        0             0             0
-    ## 115       4        2        0            1        0             0             1
-    ## 116       4        3        0            1        0             0             0
-    ## 117       4        3        0            0        0             1             0
+    ## 100       4        2        1            1        0             0             0
+    ## 101       4        1        2            0        1             0             0
+    ## 102       4        3        0            0        1             0             0
+    ## 103       4        1        1            1        1             0             0
+    ## 104       4        2        0            0        1             1             0
+    ## 105       4        3        0            1        0             0             0
+    ## 106       4        1        0            0        0             3             0
+    ## 107       4        2        1            1        0             0             0
+    ## 108       4        2        0            0        1             1             0
+    ## 109       4        1        0            1        0             2             0
+    ## 110       4        2        2            0        0             0             0
+    ## 111       4        3        0            0        1             0             0
+    ## 112       4        4        0            0        0             0             0
+    ## 113       4        2        0            1        0             0             1
+    ## 114       4        3        0            1        0             0             0
+    ## 115       4        3        0            0        0             1             0
+    ## 116       4        2        1            1        0             0             0
+    ## 117       4        2        0            0        0             2             0
     ## 118       4        2        1            1        0             0             0
-    ## 119       4        2        0            0        0             2             0
-    ## 120       4        2        1            1        0             0             0
-    ## 121       4        2        0            0        1             1             0
-    ## 122       4        1        2            1        0             0             0
-    ## 123       4        2        1            0        0             0             1
-    ## 124       4        2        2            0        0             0             0
-    ## 125       4        2        0            0        0             2             0
-    ## 126       4        1        0            0        1             2             0
-    ## 127       4        1        0            0        0             3             0
-    ## 128       4        3        1            0        0             0             0
-    ## 129       4        2        2            0        0             0             0
-    ## 130       4        1        1            1        0             0             1
-    ## 131       3        2        1            0        0             0             0
-    ## 132       3        1        1            0        0             1             0
-    ## 133       3        2        0            0        0             1             0
-    ## 134       3        1        2            0        0             0             0
+    ## 119       4        2        0            0        1             1             0
+    ## 120       4        1        2            1        0             0             0
+    ## 121       4        2        2            0        0             0             0
+    ## 122       4        2        0            0        0             2             0
+    ## 123       4        1        0            0        1             2             0
+    ## 124       4        1        0            0        0             3             0
+    ## 125       4        3        1            0        0             0             0
+    ## 126       4        2        2            0        0             0             0
+    ## 127       4        1        1            1        0             0             1
+    ## 128       3        2        1            0        0             0             0
+    ## 129       3        1        1            0        0             1             0
+    ## 130       3        2        0            0        0             1             0
+    ## 131       3        1        2            0        0             0             0
+    ## 132       3        3        0            0        0             0             0
+    ## 133       3        1        1            1        0             0             0
+    ## 134       3        1        1            1        0             0             0
     ## 135       3        1        1            1        0             0             0
-    ## 136       3        1        1            1        0             0             0
-    ## 137       3        1        1            1        0             0             0
-    ## 138       3        1        1            0        0             1             0
-    ## 139       3        1        1            0        0             1             0
-    ## 140       3        3        0            0        0             0             0
-    ## 141       3        3        0            0        0             0             0
-    ## 142       3        1        1            0        0             1             0
-    ## 143       3        1        1            0        1             0             0
-    ## 144       3        1        1            0        1             0             0
-    ## 145       3        2        0            1        0             0             0
+    ## 136       3        1        1            0        0             1             0
+    ## 137       3        1        1            0        0             1             0
+    ## 138       3        3        0            0        0             0             0
+    ## 139       3        1        1            0        1             0             0
+    ## 140       3        1        1            0        1             0             0
+    ## 141       3        2        0            1        0             0             0
+    ## 142       3        2        1            0        0             0             0
+    ## 143       3        2        1            0        0             0             0
+    ## 144       3        2        1            0        0             0             0
+    ## 145       3        1        1            0        0             1             0
     ## 146       3        2        1            0        0             0             0
-    ## 147       3        2        1            0        0             0             0
-    ## 148       3        2        1            0        0             0             0
-    ## 149       3        1        0            0        1             0             1
-    ## 150       3        2        1            0        0             0             0
-    ## 151       3        1        1            1        0             0             0
-    ## 152       3        3        0            0        0             0             0
-    ## 153       3        1        2            0        0             0             0
-    ## 154       3        1        1            1        0             0             0
+    ## 147       3        1        1            1        0             0             0
+    ## 148       3        3        0            0        0             0             0
+    ## 149       3        1        2            0        0             0             0
+    ## 150       3        3        0            0        0             0             0
+    ## 151       3        2        1            0        0             0             0
+    ## 152       3        2        1            0        0             0             0
+    ## 153       3        2        0            0        1             0             0
+    ## 154       3        2        0            0        0             1             0
     ## 155       3        1        1            1        0             0             0
-    ## 156       3        3        0            0        0             0             0
-    ## 157       3        2        1            0        0             0             0
-    ## 158       3        2        1            0        0             0             0
-    ## 159       3        2        0            0        1             0             0
-    ## 160       3        2        0            0        0             1             0
-    ## 161       3        1        1            1        0             0             0
-    ## 162       3        2        0            0        0             0             1
+    ## 156       3        1        1            1        0             0             0
+    ## 157       3        1        1            1        0             0             0
+    ## 158       3        2        0            0        0             0             1
+    ## 159       3        1        1            1        0             0             0
+    ## 160       3        1        1            1        0             0             0
+    ## 161       3        1        1            0        0             1             0
+    ## 162       3        1        1            1        0             0             0
     ## 163       3        1        1            1        0             0             0
-    ## 164       3        1        1            1        0             0             0
-    ## 165       3        1        1            0        0             1             0
-    ## 166       3        1        1            1        0             0             0
-    ## 167       3        1        1            1        0             0             0
+    ## 164       3        2        0            0        0             1             0
+    ## 165       3        3        0            0        0             0             0
+    ## 166       3        1        1            0        0             1             0
+    ## 167       3        2        1            0        0             0             0
     ## 168       3        2        0            0        0             1             0
-    ## 169       3        1        1            0        0             1             0
-    ## 170       3        2        1            0        0             0             0
-    ## 171       3        2        0            0        0             1             0
-    ## 172       3        3        0            0        0             0             0
+    ## 169       3        3        0            0        0             0             0
+    ## 170       3        1        0            0        1             1             0
+    ## 171       3        2        0            1        0             0             0
+    ## 172       3        2        1            0        0             0             0
     ## 173       3        1        0            0        1             1             0
     ## 174       3        2        0            1        0             0             0
-    ## 175       3        2        1            0        0             0             0
-    ## 176       3        1        0            0        1             1             0
-    ## 177       3        2        0            1        0             0             0
+    ## 175       3        1        0            0        0             2             0
+    ## 176       3        2        0            0        0             1             0
+    ## 177       3        1        0            0        0             2             0
     ## 178       3        1        0            0        0             2             0
-    ## 179       3        2        0            0        0             1             0
-    ## 180       3        1        0            0        0             2             0
-    ## 181       3        1        0            0        0             2             0
-    ## 182       3        1        1            1        0             0             0
-    ## 183       3        2        1            0        0             0             0
-    ## 184       3        1        0            0        1             1             0
-    ## 185       3        3        0            0        0             0             0
-    ## 186       3        3        0            0        0             0             0
+    ## 179       3        1        0            0        1             1             0
+    ## 180       3        1        1            1        0             0             0
+    ## 181       3        2        1            0        0             0             0
+    ## 182       3        1        0            0        1             1             0
+    ## 183       3        3        0            0        0             0             0
+    ## 184       3        3        0            0        0             0             0
+    ## 185       3        2        1            0        0             0             0
+    ## 186       3        2        0            0        1             0             0
     ## 187       3        2        1            0        0             0             0
-    ## 188       3        2        0            0        0             0             1
-    ## 189       3        2        0            0        1             0             0
-    ## 190       3        2        1            0        0             0             0
-    ## 191       3        2        1            0        0             0             0
+    ## 188       3        2        1            0        0             0             0
+    ## 189       3        1        1            1        0             0             0
+    ## 190       3        1        0            0        1             1             0
+    ## 191       3        1        1            1        0             0             0
     ## 192       3        1        1            1        0             0             0
-    ## 193       3        1        0            0        1             1             0
-    ## 194       3        1        1            1        0             0             0
-    ## 195       3        1        1            1        0             0             0
-    ## 196       3        2        0            0        0             0             1
-    ## 197       3        2        1            0        0             0             0
-    ## 198       3        1        2            0        0             0             0
-    ## 199       3        2        0            0        0             0             1
-    ## 200       3        2        0            1        0             0             0
-    ## 201       3        2        0            1        0             0             0
-    ## 202       3        2        0            0        0             1             0
-    ## 203       3        2        1            0        0             0             0
-    ## 204       2        1        0            1        0             0             0
-    ## 205       2        1        1            0        0             0             0
-    ## 206       2        1        1            0        0             0             0
-    ## 207       2        2        0            0        0             0             0
-    ## 208       2        1        0            0        0             1             0
+    ## 193       3        2        1            0        0             0             0
+    ## 194       3        2        1            0        0             0             0
+    ## 195       3        1        2            0        0             0             0
+    ## 196       3        2        0            1        0             0             0
+    ## 197       3        2        0            0        0             1             0
+    ## 198       3        2        1            0        0             0             0
+    ## 199       2        2        0            0        0             0             0
+    ## 200       2        1        0            0        0             1             0
+    ## 201       2        1        1            0        0             0             0
+    ## 202       2        2        0            0        0             0             0
+    ## 203       2        2        0            0        0             0             0
+    ## 204       2        2        0            0        0             0             0
+    ## 205       2        2        0            0        0             0             0
+    ## 206       2        2        0            0        0             0             0
+    ## 207       2        1        0            1        0             0             0
+    ## 208       2        1        1            0        0             0             0
     ## 209       2        1        1            0        0             0             0
     ## 210       2        2        0            0        0             0             0
     ## 211       2        2        0            0        0             0             0
     ## 212       2        2        0            0        0             0             0
-    ## 213       2        2        0            0        0             0             0
-    ## 214       2        2        0            0        0             0             0
+    ## 213       2        1        0            0        0             1             0
+    ## 214       2        1        0            0        1             0             0
     ## 215       2        1        1            0        0             0             0
-    ## 216       2        1        1            0        0             0             0
+    ## 216       2        1        0            0        1             0             0
     ## 217       2        2        0            0        0             0             0
     ## 218       2        2        0            0        0             0             0
-    ## 219       2        2        0            0        0             0             0
-    ## 220       2        1        0            0        0             1             0
+    ## 219       2        1        1            0        0             0             0
+    ## 220       2        1        1            0        0             0             0
     ## 221       2        1        1            0        0             0             0
-    ## 222       2        1        0            0        1             0             0
+    ## 222       2        2        0            0        0             0             0
     ## 223       2        2        0            0        0             0             0
     ## 224       2        2        0            0        0             0             0
-    ## 225       2        1        1            0        0             0             0
-    ## 226       2        2        0            0        0             0             0
-    ## 227       2        2        0            0        0             0             0
+    ## 225       2        2        0            0        0             0             0
+    ## 226       2        1        0            0        1             0             0
+    ## 227       2        1        0            0        0             1             0
     ## 228       2        2        0            0        0             0             0
     ## 229       2        2        0            0        0             0             0
-    ## 230       2        1        0            0        1             0             0
+    ## 230       2        1        0            0        0             1             0
     ## 231       2        1        0            1        0             0             0
-    ## 232       2        1        0            0        0             1             0
-    ## 233       2        2        0            0        0             0             0
+    ## 232       2        1        1            0        0             0             0
+    ## 233       2        1        1            0        0             0             0
     ## 234       2        2        0            0        0             0             0
-    ## 235       2        1        0            0        0             1             0
-    ## 236       2        1        1            0        0             0             0
+    ## 235       2        1        0            0        1             0             0
+    ## 236       2        1        0            0        0             0             1
     ## 237       2        1        1            0        0             0             0
-    ## 238       2        2        0            0        0             0             0
-    ## 239       2        1        0            0        1             0             0
-    ## 240       2        1        0            0        0             0             1
-    ## 241       2        1        0            0        0             0             1
-    ## 242       2        1        1            0        0             0             0
-    ## 243       2        1        1            0        0             0             0
-    ## 244       2        2        0            0        0             0             0
-    ## 245       2        2        0            0        0             0             0
-    ## 246       2        1        0            0        1             0             0
-    ## 247       2        2        0            0        0             0             0
-    ## 248       2        1        0            0        0             1             0
-    ## 249       2        1        0            0        0             1             0
-    ## 250       2        1        0            1        0             0             0
-    ## 251       2        1        0            0        0             1             0
+    ## 238       2        1        1            0        0             0             0
+    ## 239       2        2        0            0        0             0             0
+    ## 240       2        2        0            0        0             0             0
+    ## 241       2        1        0            0        1             0             0
+    ## 242       2        2        0            0        0             0             0
+    ## 243       2        1        0            0        0             1             0
+    ## 244       2        1        0            0        0             1             0
+    ## 245       2        1        0            0        0             0             1
+    ## 246       2        1        0            1        0             0             0
+    ## 247       2        1        0            0        0             1             0
+    ## 248       2        1        1            0        0             0             0
+    ## 249       2        2        0            0        0             0             0
+    ## 250       2        1        1            0        0             0             0
+    ## 251       2        1        0            1        0             0             0
     ## 252       2        1        1            0        0             0             0
     ## 253       2        2        0            0        0             0             0
     ## 254       2        1        1            0        0             0             0
-    ## 255       2        1        0            1        0             0             0
-    ## 256       2        1        1            0        0             0             0
-    ## 257       2        1        0            0        0             0             1
-    ## 258       2        2        0            0        0             0             0
-    ## 259       2        1        1            0        0             0             0
+    ## 255       2        2        0            0        0             0             0
+    ## 256       2        2        0            0        0             0             0
+    ## 257       2        1        1            0        0             0             0
+    ## 258       2        1        0            0        0             0             1
+    ## 259       2        2        0            0        0             0             0
     ## 260       2        2        0            0        0             0             0
-    ## 261       2        1        1            0        0             0             0
-    ## 262       2        1        0            0        0             0             1
-    ## 263       2        2        0            0        0             0             0
-    ## 264       2        2        0            0        0             0             0
-    ## 265       2        2        0            0        0             0             0
-    ## 266       2        1        0            0        0             1             0
-    ## 267       2        1        1            0        0             0             0
+    ## 261       2        2        0            0        0             0             0
+    ## 262       2        1        0            0        0             1             0
+    ## 263       2        1        1            0        0             0             0
+    ## 264       2        1        1            0        0             0             0
+    ## 265       2        1        1            0        0             0             0
+    ## 266       2        2        0            0        0             0             0
+    ## 267       2        1        0            0        1             0             0
     ## 268       2        1        1            0        0             0             0
-    ## 269       2        1        1            0        0             0             0
+    ## 269       2        1        0            1        0             0             0
     ## 270       2        2        0            0        0             0             0
-    ## 271       2        1        0            0        1             0             0
-    ## 272       2        1        1            0        0             0             0
-    ## 273       2        1        0            1        0             0             0
-    ## 274       2        1        0            0        0             1             0
-    ## 275       2        1        0            0        0             1             0
+    ## 271       2        1        0            0        0             1             0
+    ## 272       2        1        0            0        0             1             0
+    ## 273       2        2        0            0        0             0             0
+    ## 274       2        2        0            0        0             0             0
+    ## 275       2        1        1            0        0             0             0
     ## 276       2        2        0            0        0             0             0
     ## 277       2        2        0            0        0             0             0
-    ## 278       2        1        1            0        0             0             0
-    ## 279       2        2        0            0        0             0             0
+    ## 278       2        2        0            0        0             0             0
+    ## 279       2        1        1            0        0             0             0
     ## 280       2        1        1            0        0             0             0
     ## 281       2        1        1            0        0             0             0
     ## 282       2        1        1            0        0             0             0
-    ## 283       2        1        1            0        0             0             0
-    ## 284       2        1        0            1        0             0             0
-    ## 285       2        1        0            0        0             1             0
-    ## 286       2        1        0            0        1             0             0
-    ## 287       2        1        0            0        1             0             0
-    ## 288       2        2        0            0        0             0             0
-    ## 289       2        1        0            1        0             0             0
+    ## 283       2        1        0            1        0             0             0
+    ## 284       2        1        0            0        1             0             0
+    ## 285       2        1        0            0        1             0             0
+    ## 286       2        1        0            0        0             1             0
+    ## 287       2        2        0            0        0             0             0
+    ## 288       2        1        0            1        0             0             0
+    ## 289       1        1        0            0        0             0             0
     ## 290       1        1        0            0        0             0             0
     ## 291       1        1        0            0        0             0             0
     ## 292       1        1        0            0        0             0             0
@@ -3082,8 +3106,8 @@ per_cpd
     ## 297       1        1        0            0        0             0             0
     ## 298       1        1        0            0        0             0             0
     ## 299       1        1        0            0        0             0             0
-    ## 300       1        1        0            0        0             0             0
-    ## 301       1        0        0            0        1             0             0
+    ## 300       1        0        0            0        1             0             0
+    ## 301       1        1        0            0        0             0             0
     ## 302       1        1        0            0        0             0             0
     ## 303       1        1        0            0        0             0             0
     ## 304       1        1        0            0        0             0             0
@@ -3204,8 +3228,8 @@ per_cpd
     ## 15         8.3       33.3           58.3        0.0             0.0
     ## 16        72.7        9.1            0.0        9.1             0.0
     ## 17        54.5       36.4            0.0        0.0             0.0
-    ## 18        18.2        9.1            0.0       36.4            36.4
-    ## 19        40.0       40.0           20.0        0.0             0.0
+    ## 18        40.0       40.0           20.0        0.0             0.0
+    ## 19        20.0       10.0            0.0       30.0            40.0
     ## 20        30.0       10.0            0.0       20.0            30.0
     ## 21        60.0       20.0            0.0       10.0             0.0
     ## 22        33.3       55.6            0.0        0.0            11.1
@@ -3215,17 +3239,17 @@ per_cpd
     ## 26        22.2       22.2           55.6        0.0             0.0
     ## 27        44.4       44.4            0.0        0.0            11.1
     ## 28        87.5       12.5            0.0        0.0             0.0
-    ## 29        25.0       12.5           25.0        0.0            37.5
-    ## 30        25.0        0.0            0.0       50.0            25.0
-    ## 31        37.5       12.5            0.0       25.0            25.0
-    ## 32        25.0       37.5           37.5        0.0             0.0
-    ## 33        50.0       12.5           37.5        0.0             0.0
-    ## 34        37.5       12.5           50.0        0.0             0.0
-    ## 35        37.5       12.5            0.0       12.5            37.5
-    ## 36        12.5       50.0           37.5        0.0             0.0
-    ## 37        25.0        0.0            0.0       12.5            62.5
-    ## 38        25.0       37.5           37.5        0.0             0.0
-    ## 39        42.9       42.9           14.3        0.0             0.0
+    ## 29        25.0        0.0            0.0       50.0            25.0
+    ## 30        37.5       12.5            0.0       25.0            25.0
+    ## 31        25.0       37.5           37.5        0.0             0.0
+    ## 32        50.0       12.5           37.5        0.0             0.0
+    ## 33        37.5       12.5           50.0        0.0             0.0
+    ## 34        37.5       12.5            0.0       12.5            37.5
+    ## 35        12.5       50.0           37.5        0.0             0.0
+    ## 36        25.0        0.0            0.0       12.5            62.5
+    ## 37        25.0       37.5           37.5        0.0             0.0
+    ## 38        42.9       42.9           14.3        0.0             0.0
+    ## 39        28.6       14.3           28.6        0.0            28.6
     ## 40        42.9       14.3           14.3       28.6             0.0
     ## 41        28.6        0.0            0.0       42.9            28.6
     ## 42        28.6        0.0            0.0       28.6            42.9
@@ -3249,30 +3273,30 @@ per_cpd
     ## 60        16.7       16.7            0.0        0.0            66.7
     ## 61        16.7       16.7            0.0       16.7            33.3
     ## 62        66.7        0.0            0.0        0.0            33.3
-    ## 63        50.0       16.7           16.7        0.0            16.7
-    ## 64        20.0       20.0           60.0        0.0             0.0
-    ## 65        20.0       20.0            0.0       60.0             0.0
-    ## 66        60.0       40.0            0.0        0.0             0.0
-    ## 67        20.0       40.0            0.0        0.0            40.0
-    ## 68        60.0       40.0            0.0        0.0             0.0
-    ## 69        40.0       20.0            0.0        0.0            40.0
-    ## 70        80.0        0.0           20.0        0.0             0.0
-    ## 71        40.0        0.0            0.0       20.0            40.0
-    ## 72        60.0        0.0           20.0        0.0            20.0
-    ## 73        80.0        0.0            0.0       20.0             0.0
-    ## 74        20.0       40.0           40.0        0.0             0.0
-    ## 75        80.0        0.0            0.0       20.0             0.0
+    ## 63        20.0       20.0           60.0        0.0             0.0
+    ## 64        20.0       20.0            0.0       60.0             0.0
+    ## 65        60.0       40.0            0.0        0.0             0.0
+    ## 66        20.0       40.0            0.0        0.0            40.0
+    ## 67        60.0       40.0            0.0        0.0             0.0
+    ## 68        40.0       20.0            0.0        0.0            40.0
+    ## 69        80.0        0.0           20.0        0.0             0.0
+    ## 70        40.0        0.0            0.0       20.0            40.0
+    ## 71        60.0        0.0           20.0        0.0            20.0
+    ## 72        80.0        0.0            0.0       20.0             0.0
+    ## 73        20.0       40.0           40.0        0.0             0.0
+    ## 74        80.0        0.0            0.0       20.0             0.0
+    ## 75        40.0       20.0            0.0       20.0            20.0
     ## 76        40.0       20.0            0.0       20.0            20.0
-    ## 77        40.0       20.0            0.0       20.0            20.0
-    ## 78        40.0       40.0           20.0        0.0             0.0
-    ## 79        80.0       20.0            0.0        0.0             0.0
-    ## 80        40.0       40.0            0.0        0.0            20.0
-    ## 81        40.0       20.0           20.0       20.0             0.0
-    ## 82        60.0       20.0            0.0        0.0            20.0
-    ## 83        40.0       40.0            0.0        0.0            20.0
-    ## 84        60.0        0.0            0.0       40.0             0.0
-    ## 85        80.0       20.0            0.0        0.0             0.0
-    ## 86        40.0       40.0           20.0        0.0             0.0
+    ## 77        40.0       40.0           20.0        0.0             0.0
+    ## 78        80.0       20.0            0.0        0.0             0.0
+    ## 79        40.0       40.0            0.0        0.0            20.0
+    ## 80        40.0       20.0           20.0       20.0             0.0
+    ## 81        60.0       20.0            0.0        0.0            20.0
+    ## 82        40.0       40.0            0.0        0.0            20.0
+    ## 83        60.0        0.0            0.0       40.0             0.0
+    ## 84        80.0       20.0            0.0        0.0             0.0
+    ## 85        40.0       40.0           20.0        0.0             0.0
+    ## 86        60.0       20.0           20.0        0.0             0.0
     ## 87        40.0        0.0            0.0       20.0            40.0
     ## 88        40.0       40.0           20.0        0.0             0.0
     ## 89        20.0       20.0            0.0       40.0            20.0
@@ -3286,196 +3310,196 @@ per_cpd
     ## 97        75.0        0.0            0.0        0.0            25.0
     ## 98        25.0       25.0           25.0        0.0            25.0
     ## 99        25.0       25.0            0.0       25.0            25.0
-    ## 100       75.0        0.0            0.0        0.0             0.0
-    ## 101       50.0       25.0           25.0        0.0             0.0
-    ## 102       25.0       50.0            0.0       25.0             0.0
-    ## 103       75.0        0.0            0.0       25.0             0.0
-    ## 104       25.0       25.0           25.0       25.0             0.0
-    ## 105       50.0        0.0            0.0       25.0            25.0
-    ## 106       75.0        0.0           25.0        0.0             0.0
-    ## 107       25.0        0.0            0.0        0.0            75.0
-    ## 108       50.0       25.0           25.0        0.0             0.0
-    ## 109       25.0        0.0            0.0       25.0            25.0
-    ## 110       50.0        0.0            0.0       25.0            25.0
-    ## 111       25.0        0.0           25.0        0.0            50.0
-    ## 112       50.0       50.0            0.0        0.0             0.0
-    ## 113       75.0        0.0            0.0       25.0             0.0
-    ## 114      100.0        0.0            0.0        0.0             0.0
-    ## 115       50.0        0.0           25.0        0.0             0.0
-    ## 116       75.0        0.0           25.0        0.0             0.0
-    ## 117       75.0        0.0            0.0        0.0            25.0
+    ## 100       50.0       25.0           25.0        0.0             0.0
+    ## 101       25.0       50.0            0.0       25.0             0.0
+    ## 102       75.0        0.0            0.0       25.0             0.0
+    ## 103       25.0       25.0           25.0       25.0             0.0
+    ## 104       50.0        0.0            0.0       25.0            25.0
+    ## 105       75.0        0.0           25.0        0.0             0.0
+    ## 106       25.0        0.0            0.0        0.0            75.0
+    ## 107       50.0       25.0           25.0        0.0             0.0
+    ## 108       50.0        0.0            0.0       25.0            25.0
+    ## 109       25.0        0.0           25.0        0.0            50.0
+    ## 110       50.0       50.0            0.0        0.0             0.0
+    ## 111       75.0        0.0            0.0       25.0             0.0
+    ## 112      100.0        0.0            0.0        0.0             0.0
+    ## 113       50.0        0.0           25.0        0.0             0.0
+    ## 114       75.0        0.0           25.0        0.0             0.0
+    ## 115       75.0        0.0            0.0        0.0            25.0
+    ## 116       50.0       25.0           25.0        0.0             0.0
+    ## 117       50.0        0.0            0.0        0.0            50.0
     ## 118       50.0       25.0           25.0        0.0             0.0
-    ## 119       50.0        0.0            0.0        0.0            50.0
-    ## 120       50.0       25.0           25.0        0.0             0.0
-    ## 121       50.0        0.0            0.0       25.0            25.0
-    ## 122       25.0       50.0           25.0        0.0             0.0
-    ## 123       50.0       25.0            0.0        0.0             0.0
-    ## 124       50.0       50.0            0.0        0.0             0.0
-    ## 125       50.0        0.0            0.0        0.0            50.0
-    ## 126       25.0        0.0            0.0       25.0            50.0
-    ## 127       25.0        0.0            0.0        0.0            75.0
-    ## 128       75.0       25.0            0.0        0.0             0.0
-    ## 129       50.0       50.0            0.0        0.0             0.0
-    ## 130       25.0       25.0           25.0        0.0             0.0
-    ## 131       66.7       33.3            0.0        0.0             0.0
-    ## 132       33.3       33.3            0.0        0.0            33.3
-    ## 133       66.7        0.0            0.0        0.0            33.3
-    ## 134       33.3       66.7            0.0        0.0             0.0
+    ## 119       50.0        0.0            0.0       25.0            25.0
+    ## 120       25.0       50.0           25.0        0.0             0.0
+    ## 121       50.0       50.0            0.0        0.0             0.0
+    ## 122       50.0        0.0            0.0        0.0            50.0
+    ## 123       25.0        0.0            0.0       25.0            50.0
+    ## 124       25.0        0.0            0.0        0.0            75.0
+    ## 125       75.0       25.0            0.0        0.0             0.0
+    ## 126       50.0       50.0            0.0        0.0             0.0
+    ## 127       25.0       25.0           25.0        0.0             0.0
+    ## 128       66.7       33.3            0.0        0.0             0.0
+    ## 129       33.3       33.3            0.0        0.0            33.3
+    ## 130       66.7        0.0            0.0        0.0            33.3
+    ## 131       33.3       66.7            0.0        0.0             0.0
+    ## 132      100.0        0.0            0.0        0.0             0.0
+    ## 133       33.3       33.3           33.3        0.0             0.0
+    ## 134       33.3       33.3           33.3        0.0             0.0
     ## 135       33.3       33.3           33.3        0.0             0.0
-    ## 136       33.3       33.3           33.3        0.0             0.0
-    ## 137       33.3       33.3           33.3        0.0             0.0
-    ## 138       33.3       33.3            0.0        0.0            33.3
-    ## 139       33.3       33.3            0.0        0.0            33.3
-    ## 140      100.0        0.0            0.0        0.0             0.0
-    ## 141      100.0        0.0            0.0        0.0             0.0
-    ## 142       33.3       33.3            0.0        0.0            33.3
-    ## 143       33.3       33.3            0.0       33.3             0.0
-    ## 144       33.3       33.3            0.0       33.3             0.0
-    ## 145       66.7        0.0           33.3        0.0             0.0
+    ## 136       33.3       33.3            0.0        0.0            33.3
+    ## 137       33.3       33.3            0.0        0.0            33.3
+    ## 138      100.0        0.0            0.0        0.0             0.0
+    ## 139       33.3       33.3            0.0       33.3             0.0
+    ## 140       33.3       33.3            0.0       33.3             0.0
+    ## 141       66.7        0.0           33.3        0.0             0.0
+    ## 142       66.7       33.3            0.0        0.0             0.0
+    ## 143       66.7       33.3            0.0        0.0             0.0
+    ## 144       66.7       33.3            0.0        0.0             0.0
+    ## 145       33.3       33.3            0.0        0.0            33.3
     ## 146       66.7       33.3            0.0        0.0             0.0
-    ## 147       66.7       33.3            0.0        0.0             0.0
-    ## 148       66.7       33.3            0.0        0.0             0.0
-    ## 149       33.3        0.0            0.0       33.3             0.0
-    ## 150       66.7       33.3            0.0        0.0             0.0
-    ## 151       33.3       33.3           33.3        0.0             0.0
-    ## 152      100.0        0.0            0.0        0.0             0.0
-    ## 153       33.3       66.7            0.0        0.0             0.0
-    ## 154       33.3       33.3           33.3        0.0             0.0
+    ## 147       33.3       33.3           33.3        0.0             0.0
+    ## 148      100.0        0.0            0.0        0.0             0.0
+    ## 149       33.3       66.7            0.0        0.0             0.0
+    ## 150      100.0        0.0            0.0        0.0             0.0
+    ## 151       66.7       33.3            0.0        0.0             0.0
+    ## 152       66.7       33.3            0.0        0.0             0.0
+    ## 153       66.7        0.0            0.0       33.3             0.0
+    ## 154       66.7        0.0            0.0        0.0            33.3
     ## 155       33.3       33.3           33.3        0.0             0.0
-    ## 156      100.0        0.0            0.0        0.0             0.0
-    ## 157       66.7       33.3            0.0        0.0             0.0
-    ## 158       66.7       33.3            0.0        0.0             0.0
-    ## 159       66.7        0.0            0.0       33.3             0.0
-    ## 160       66.7        0.0            0.0        0.0            33.3
-    ## 161       33.3       33.3           33.3        0.0             0.0
-    ## 162       66.7        0.0            0.0        0.0             0.0
+    ## 156       33.3       33.3           33.3        0.0             0.0
+    ## 157       33.3       33.3           33.3        0.0             0.0
+    ## 158       66.7        0.0            0.0        0.0             0.0
+    ## 159       33.3       33.3           33.3        0.0             0.0
+    ## 160       33.3       33.3           33.3        0.0             0.0
+    ## 161       33.3       33.3            0.0        0.0            33.3
+    ## 162       33.3       33.3           33.3        0.0             0.0
     ## 163       33.3       33.3           33.3        0.0             0.0
-    ## 164       33.3       33.3           33.3        0.0             0.0
-    ## 165       33.3       33.3            0.0        0.0            33.3
-    ## 166       33.3       33.3           33.3        0.0             0.0
-    ## 167       33.3       33.3           33.3        0.0             0.0
+    ## 164       66.7        0.0            0.0        0.0            33.3
+    ## 165      100.0        0.0            0.0        0.0             0.0
+    ## 166       33.3       33.3            0.0        0.0            33.3
+    ## 167       66.7       33.3            0.0        0.0             0.0
     ## 168       66.7        0.0            0.0        0.0            33.3
-    ## 169       33.3       33.3            0.0        0.0            33.3
-    ## 170       66.7       33.3            0.0        0.0             0.0
-    ## 171       66.7        0.0            0.0        0.0            33.3
-    ## 172      100.0        0.0            0.0        0.0             0.0
+    ## 169      100.0        0.0            0.0        0.0             0.0
+    ## 170       33.3        0.0            0.0       33.3            33.3
+    ## 171       66.7        0.0           33.3        0.0             0.0
+    ## 172       66.7       33.3            0.0        0.0             0.0
     ## 173       33.3        0.0            0.0       33.3            33.3
     ## 174       66.7        0.0           33.3        0.0             0.0
-    ## 175       66.7       33.3            0.0        0.0             0.0
-    ## 176       33.3        0.0            0.0       33.3            33.3
-    ## 177       66.7        0.0           33.3        0.0             0.0
+    ## 175       33.3        0.0            0.0        0.0            66.7
+    ## 176       66.7        0.0            0.0        0.0            33.3
+    ## 177       33.3        0.0            0.0        0.0            66.7
     ## 178       33.3        0.0            0.0        0.0            66.7
-    ## 179       66.7        0.0            0.0        0.0            33.3
-    ## 180       33.3        0.0            0.0        0.0            66.7
-    ## 181       33.3        0.0            0.0        0.0            66.7
-    ## 182       33.3       33.3           33.3        0.0             0.0
-    ## 183       66.7       33.3            0.0        0.0             0.0
-    ## 184       33.3        0.0            0.0       33.3            33.3
-    ## 185      100.0        0.0            0.0        0.0             0.0
-    ## 186      100.0        0.0            0.0        0.0             0.0
+    ## 179       33.3        0.0            0.0       33.3            33.3
+    ## 180       33.3       33.3           33.3        0.0             0.0
+    ## 181       66.7       33.3            0.0        0.0             0.0
+    ## 182       33.3        0.0            0.0       33.3            33.3
+    ## 183      100.0        0.0            0.0        0.0             0.0
+    ## 184      100.0        0.0            0.0        0.0             0.0
+    ## 185       66.7       33.3            0.0        0.0             0.0
+    ## 186       66.7        0.0            0.0       33.3             0.0
     ## 187       66.7       33.3            0.0        0.0             0.0
-    ## 188       66.7        0.0            0.0        0.0             0.0
-    ## 189       66.7        0.0            0.0       33.3             0.0
-    ## 190       66.7       33.3            0.0        0.0             0.0
-    ## 191       66.7       33.3            0.0        0.0             0.0
+    ## 188       66.7       33.3            0.0        0.0             0.0
+    ## 189       33.3       33.3           33.3        0.0             0.0
+    ## 190       33.3        0.0            0.0       33.3            33.3
+    ## 191       33.3       33.3           33.3        0.0             0.0
     ## 192       33.3       33.3           33.3        0.0             0.0
-    ## 193       33.3        0.0            0.0       33.3            33.3
-    ## 194       33.3       33.3           33.3        0.0             0.0
-    ## 195       33.3       33.3           33.3        0.0             0.0
-    ## 196       66.7        0.0            0.0        0.0             0.0
-    ## 197       66.7       33.3            0.0        0.0             0.0
-    ## 198       33.3       66.7            0.0        0.0             0.0
-    ## 199       66.7        0.0            0.0        0.0             0.0
-    ## 200       66.7        0.0           33.3        0.0             0.0
-    ## 201       66.7        0.0           33.3        0.0             0.0
-    ## 202       66.7        0.0            0.0        0.0            33.3
-    ## 203       66.7       33.3            0.0        0.0             0.0
-    ## 204       50.0        0.0           50.0        0.0             0.0
-    ## 205       50.0       50.0            0.0        0.0             0.0
-    ## 206       50.0       50.0            0.0        0.0             0.0
-    ## 207      100.0        0.0            0.0        0.0             0.0
-    ## 208       50.0        0.0            0.0        0.0            50.0
+    ## 193       66.7       33.3            0.0        0.0             0.0
+    ## 194       66.7       33.3            0.0        0.0             0.0
+    ## 195       33.3       66.7            0.0        0.0             0.0
+    ## 196       66.7        0.0           33.3        0.0             0.0
+    ## 197       66.7        0.0            0.0        0.0            33.3
+    ## 198       66.7       33.3            0.0        0.0             0.0
+    ## 199      100.0        0.0            0.0        0.0             0.0
+    ## 200       50.0        0.0            0.0        0.0            50.0
+    ## 201       50.0       50.0            0.0        0.0             0.0
+    ## 202      100.0        0.0            0.0        0.0             0.0
+    ## 203      100.0        0.0            0.0        0.0             0.0
+    ## 204      100.0        0.0            0.0        0.0             0.0
+    ## 205      100.0        0.0            0.0        0.0             0.0
+    ## 206      100.0        0.0            0.0        0.0             0.0
+    ## 207       50.0        0.0           50.0        0.0             0.0
+    ## 208       50.0       50.0            0.0        0.0             0.0
     ## 209       50.0       50.0            0.0        0.0             0.0
     ## 210      100.0        0.0            0.0        0.0             0.0
     ## 211      100.0        0.0            0.0        0.0             0.0
     ## 212      100.0        0.0            0.0        0.0             0.0
-    ## 213      100.0        0.0            0.0        0.0             0.0
-    ## 214      100.0        0.0            0.0        0.0             0.0
+    ## 213       50.0        0.0            0.0        0.0            50.0
+    ## 214       50.0        0.0            0.0       50.0             0.0
     ## 215       50.0       50.0            0.0        0.0             0.0
-    ## 216       50.0       50.0            0.0        0.0             0.0
+    ## 216       50.0        0.0            0.0       50.0             0.0
     ## 217      100.0        0.0            0.0        0.0             0.0
     ## 218      100.0        0.0            0.0        0.0             0.0
-    ## 219      100.0        0.0            0.0        0.0             0.0
-    ## 220       50.0        0.0            0.0        0.0            50.0
+    ## 219       50.0       50.0            0.0        0.0             0.0
+    ## 220       50.0       50.0            0.0        0.0             0.0
     ## 221       50.0       50.0            0.0        0.0             0.0
-    ## 222       50.0        0.0            0.0       50.0             0.0
+    ## 222      100.0        0.0            0.0        0.0             0.0
     ## 223      100.0        0.0            0.0        0.0             0.0
     ## 224      100.0        0.0            0.0        0.0             0.0
-    ## 225       50.0       50.0            0.0        0.0             0.0
-    ## 226      100.0        0.0            0.0        0.0             0.0
-    ## 227      100.0        0.0            0.0        0.0             0.0
+    ## 225      100.0        0.0            0.0        0.0             0.0
+    ## 226       50.0        0.0            0.0       50.0             0.0
+    ## 227       50.0        0.0            0.0        0.0            50.0
     ## 228      100.0        0.0            0.0        0.0             0.0
     ## 229      100.0        0.0            0.0        0.0             0.0
-    ## 230       50.0        0.0            0.0       50.0             0.0
+    ## 230       50.0        0.0            0.0        0.0            50.0
     ## 231       50.0        0.0           50.0        0.0             0.0
-    ## 232       50.0        0.0            0.0        0.0            50.0
-    ## 233      100.0        0.0            0.0        0.0             0.0
+    ## 232       50.0       50.0            0.0        0.0             0.0
+    ## 233       50.0       50.0            0.0        0.0             0.0
     ## 234      100.0        0.0            0.0        0.0             0.0
-    ## 235       50.0        0.0            0.0        0.0            50.0
-    ## 236       50.0       50.0            0.0        0.0             0.0
+    ## 235       50.0        0.0            0.0       50.0             0.0
+    ## 236       50.0        0.0            0.0        0.0             0.0
     ## 237       50.0       50.0            0.0        0.0             0.0
-    ## 238      100.0        0.0            0.0        0.0             0.0
-    ## 239       50.0        0.0            0.0       50.0             0.0
-    ## 240       50.0        0.0            0.0        0.0             0.0
-    ## 241       50.0        0.0            0.0        0.0             0.0
-    ## 242       50.0       50.0            0.0        0.0             0.0
-    ## 243       50.0       50.0            0.0        0.0             0.0
-    ## 244      100.0        0.0            0.0        0.0             0.0
-    ## 245      100.0        0.0            0.0        0.0             0.0
-    ## 246       50.0        0.0            0.0       50.0             0.0
-    ## 247      100.0        0.0            0.0        0.0             0.0
-    ## 248       50.0        0.0            0.0        0.0            50.0
-    ## 249       50.0        0.0            0.0        0.0            50.0
-    ## 250       50.0        0.0           50.0        0.0             0.0
-    ## 251       50.0        0.0            0.0        0.0            50.0
+    ## 238       50.0       50.0            0.0        0.0             0.0
+    ## 239      100.0        0.0            0.0        0.0             0.0
+    ## 240      100.0        0.0            0.0        0.0             0.0
+    ## 241       50.0        0.0            0.0       50.0             0.0
+    ## 242      100.0        0.0            0.0        0.0             0.0
+    ## 243       50.0        0.0            0.0        0.0            50.0
+    ## 244       50.0        0.0            0.0        0.0            50.0
+    ## 245       50.0        0.0            0.0        0.0             0.0
+    ## 246       50.0        0.0           50.0        0.0             0.0
+    ## 247       50.0        0.0            0.0        0.0            50.0
+    ## 248       50.0       50.0            0.0        0.0             0.0
+    ## 249      100.0        0.0            0.0        0.0             0.0
+    ## 250       50.0       50.0            0.0        0.0             0.0
+    ## 251       50.0        0.0           50.0        0.0             0.0
     ## 252       50.0       50.0            0.0        0.0             0.0
     ## 253      100.0        0.0            0.0        0.0             0.0
     ## 254       50.0       50.0            0.0        0.0             0.0
-    ## 255       50.0        0.0           50.0        0.0             0.0
-    ## 256       50.0       50.0            0.0        0.0             0.0
-    ## 257       50.0        0.0            0.0        0.0             0.0
-    ## 258      100.0        0.0            0.0        0.0             0.0
-    ## 259       50.0       50.0            0.0        0.0             0.0
+    ## 255      100.0        0.0            0.0        0.0             0.0
+    ## 256      100.0        0.0            0.0        0.0             0.0
+    ## 257       50.0       50.0            0.0        0.0             0.0
+    ## 258       50.0        0.0            0.0        0.0             0.0
+    ## 259      100.0        0.0            0.0        0.0             0.0
     ## 260      100.0        0.0            0.0        0.0             0.0
-    ## 261       50.0       50.0            0.0        0.0             0.0
-    ## 262       50.0        0.0            0.0        0.0             0.0
-    ## 263      100.0        0.0            0.0        0.0             0.0
-    ## 264      100.0        0.0            0.0        0.0             0.0
-    ## 265      100.0        0.0            0.0        0.0             0.0
-    ## 266       50.0        0.0            0.0        0.0            50.0
-    ## 267       50.0       50.0            0.0        0.0             0.0
+    ## 261      100.0        0.0            0.0        0.0             0.0
+    ## 262       50.0        0.0            0.0        0.0            50.0
+    ## 263       50.0       50.0            0.0        0.0             0.0
+    ## 264       50.0       50.0            0.0        0.0             0.0
+    ## 265       50.0       50.0            0.0        0.0             0.0
+    ## 266      100.0        0.0            0.0        0.0             0.0
+    ## 267       50.0        0.0            0.0       50.0             0.0
     ## 268       50.0       50.0            0.0        0.0             0.0
-    ## 269       50.0       50.0            0.0        0.0             0.0
+    ## 269       50.0        0.0           50.0        0.0             0.0
     ## 270      100.0        0.0            0.0        0.0             0.0
-    ## 271       50.0        0.0            0.0       50.0             0.0
-    ## 272       50.0       50.0            0.0        0.0             0.0
-    ## 273       50.0        0.0           50.0        0.0             0.0
-    ## 274       50.0        0.0            0.0        0.0            50.0
-    ## 275       50.0        0.0            0.0        0.0            50.0
+    ## 271       50.0        0.0            0.0        0.0            50.0
+    ## 272       50.0        0.0            0.0        0.0            50.0
+    ## 273      100.0        0.0            0.0        0.0             0.0
+    ## 274      100.0        0.0            0.0        0.0             0.0
+    ## 275       50.0       50.0            0.0        0.0             0.0
     ## 276      100.0        0.0            0.0        0.0             0.0
     ## 277      100.0        0.0            0.0        0.0             0.0
-    ## 278       50.0       50.0            0.0        0.0             0.0
-    ## 279      100.0        0.0            0.0        0.0             0.0
+    ## 278      100.0        0.0            0.0        0.0             0.0
+    ## 279       50.0       50.0            0.0        0.0             0.0
     ## 280       50.0       50.0            0.0        0.0             0.0
     ## 281       50.0       50.0            0.0        0.0             0.0
     ## 282       50.0       50.0            0.0        0.0             0.0
-    ## 283       50.0       50.0            0.0        0.0             0.0
-    ## 284       50.0        0.0           50.0        0.0             0.0
-    ## 285       50.0        0.0            0.0        0.0            50.0
-    ## 286       50.0        0.0            0.0       50.0             0.0
-    ## 287       50.0        0.0            0.0       50.0             0.0
-    ## 288      100.0        0.0            0.0        0.0             0.0
-    ## 289       50.0        0.0           50.0        0.0             0.0
+    ## 283       50.0        0.0           50.0        0.0             0.0
+    ## 284       50.0        0.0            0.0       50.0             0.0
+    ## 285       50.0        0.0            0.0       50.0             0.0
+    ## 286       50.0        0.0            0.0        0.0            50.0
+    ## 287      100.0        0.0            0.0        0.0             0.0
+    ## 288       50.0        0.0           50.0        0.0             0.0
+    ## 289      100.0        0.0            0.0        0.0             0.0
     ## 290      100.0        0.0            0.0        0.0             0.0
     ## 291      100.0        0.0            0.0        0.0             0.0
     ## 292      100.0        0.0            0.0        0.0             0.0
@@ -3486,8 +3510,8 @@ per_cpd
     ## 297      100.0        0.0            0.0        0.0             0.0
     ## 298      100.0        0.0            0.0        0.0             0.0
     ## 299      100.0        0.0            0.0        0.0             0.0
-    ## 300      100.0        0.0            0.0        0.0             0.0
-    ## 301        0.0        0.0            0.0      100.0             0.0
+    ## 300        0.0        0.0            0.0      100.0             0.0
+    ## 301      100.0        0.0            0.0        0.0             0.0
     ## 302      100.0        0.0            0.0        0.0             0.0
     ## 303      100.0        0.0            0.0        0.0             0.0
     ## 304      100.0        0.0            0.0        0.0             0.0
@@ -3690,7 +3714,7 @@ per_cpd
     ## 97              0.0
     ## 98              0.0
     ## 99              0.0
-    ## 100            25.0
+    ## 100             0.0
     ## 101             0.0
     ## 102             0.0
     ## 103             0.0
@@ -3699,13 +3723,13 @@ per_cpd
     ## 106             0.0
     ## 107             0.0
     ## 108             0.0
-    ## 109            25.0
+    ## 109             0.0
     ## 110             0.0
     ## 111             0.0
     ## 112             0.0
-    ## 113             0.0
+    ## 113            25.0
     ## 114             0.0
-    ## 115            25.0
+    ## 115             0.0
     ## 116             0.0
     ## 117             0.0
     ## 118             0.0
@@ -3713,14 +3737,14 @@ per_cpd
     ## 120             0.0
     ## 121             0.0
     ## 122             0.0
-    ## 123            25.0
+    ## 123             0.0
     ## 124             0.0
     ## 125             0.0
     ## 126             0.0
-    ## 127             0.0
+    ## 127            25.0
     ## 128             0.0
     ## 129             0.0
-    ## 130            25.0
+    ## 130             0.0
     ## 131             0.0
     ## 132             0.0
     ## 133             0.0
@@ -3739,7 +3763,7 @@ per_cpd
     ## 146             0.0
     ## 147             0.0
     ## 148             0.0
-    ## 149            33.3
+    ## 149             0.0
     ## 150             0.0
     ## 151             0.0
     ## 152             0.0
@@ -3748,11 +3772,11 @@ per_cpd
     ## 155             0.0
     ## 156             0.0
     ## 157             0.0
-    ## 158             0.0
+    ## 158            33.3
     ## 159             0.0
     ## 160             0.0
     ## 161             0.0
-    ## 162            33.3
+    ## 162             0.0
     ## 163             0.0
     ## 164             0.0
     ## 165             0.0
@@ -3778,7 +3802,7 @@ per_cpd
     ## 185             0.0
     ## 186             0.0
     ## 187             0.0
-    ## 188            33.3
+    ## 188             0.0
     ## 189             0.0
     ## 190             0.0
     ## 191             0.0
@@ -3786,10 +3810,10 @@ per_cpd
     ## 193             0.0
     ## 194             0.0
     ## 195             0.0
-    ## 196            33.3
+    ## 196             0.0
     ## 197             0.0
     ## 198             0.0
-    ## 199            33.3
+    ## 199             0.0
     ## 200             0.0
     ## 201             0.0
     ## 202             0.0
@@ -3826,16 +3850,16 @@ per_cpd
     ## 233             0.0
     ## 234             0.0
     ## 235             0.0
-    ## 236             0.0
+    ## 236            50.0
     ## 237             0.0
     ## 238             0.0
     ## 239             0.0
-    ## 240            50.0
-    ## 241            50.0
+    ## 240             0.0
+    ## 241             0.0
     ## 242             0.0
     ## 243             0.0
     ## 244             0.0
-    ## 245             0.0
+    ## 245            50.0
     ## 246             0.0
     ## 247             0.0
     ## 248             0.0
@@ -3847,12 +3871,12 @@ per_cpd
     ## 254             0.0
     ## 255             0.0
     ## 256             0.0
-    ## 257            50.0
-    ## 258             0.0
+    ## 257             0.0
+    ## 258            50.0
     ## 259             0.0
     ## 260             0.0
     ## 261             0.0
-    ## 262            50.0
+    ## 262             0.0
     ## 263             0.0
     ## 264             0.0
     ## 265             0.0
@@ -4012,119 +4036,127 @@ per_cpd_p2
     ## 9                               Deoxycorticosterone acetate       5
     ## 10                                                 Ferulate       5
     ## 11                                                Lipoamide       5
-    ## 12                                   N-Acetyl-D-Mannosamine       5
-    ## 13                                 N-Acetyl-D-Galactosamine       4
+    ## 12                                 N-Acetyl-D-Galactosamine       5
+    ## 13                                   N-Acetyl-D-Mannosamine       5
     ## 14                                 N-Acetyl-L-phenylalanine       4
     ## 15                         N6-(Delta-2-isopentenyl)-Adenine       4
     ## 16               1;2-Didecanoyl-SN-glycero-3-phosphocholine       3
-    ## 17                                    3,5-Diiodo-L-Tyrosine       3
-    ## 18                                                Cortisone       3
-    ## 19                                       Indole-3-acetamide       3
-    ## 20                                   N-Acetyl-D-Tryptophane       3
-    ## 21                                       N-Acetyl-L-Leucine       3
-    ## 22                                             Pyridoxamine       3
-    ## 23                                            Sphinganine_1       3
-    ## 24                                       Taurolitho cholate       3
-    ## 25               Uridine 5'-Diphospho-N-acetylgalactosamine       3
-    ## 26                 Uridine 5'-Diphospho-N-acetylglucosamine       3
-    ## 27                                    10-Hydroxydecanoate_1       2
-    ## 28                                    2-MethylGlutaric acid       2
-    ## 29                                   3-Hydroxy-Kynurenine_2       2
-    ## 30                                        3-Methylhistamine       2
-    ## 31                                  5'-Methylthio-adenosine       2
-    ## 32                                      5-Aminopentanoate_1       2
-    ## 33                                              Adipic acid       2
-    ## 34                            Alpha-D-Galactose 1-phosphate       2
-    ## 35                              Alpha-D-Glucose-1-phosphate       2
+    ## 17                                        3-Methylhistamine       3
+    ## 18                                    3,5-Diiodo-L-Tyrosine       3
+    ## 19                                                Cortisone       3
+    ## 20                                       Indole-3-acetamide       3
+    ## 21                                               L-Anserine       3
+    ## 22                                   N-Acetyl-D-Tryptophane       3
+    ## 23                                       N-Acetyl-L-Leucine       3
+    ## 24                                             Pyridoxamine       3
+    ## 25                                            Sphinganine_1       3
+    ## 26                                       Taurolitho cholate       3
+    ## 27               Uridine 5'-Diphospho-N-acetylgalactosamine       3
+    ## 28                 Uridine 5'-Diphospho-N-acetylglucosamine       3
+    ## 29                                    10-Hydroxydecanoate_1       2
+    ## 30                        2-Aminoethyl dihydrogen phosphate       2
+    ## 31                                    2-MethylGlutaric acid       2
+    ## 32                                   3-Hydroxy-Kynurenine_2       2
+    ## 33                                      5-Aminopentanoate_1       2
+    ## 34                                  5'-Methylthio-adenosine       2
+    ## 35                                              Adipic acid       2
     ## 36                                             Beta-Alanine       2
     ## 37                                      D-(+)-Galactosamine       2
-    ## 38                                   Ethanolamine phosphate       2
-    ## 39                                                Hippurate       2
-    ## 40                                               L-Anserine       2
-    ## 41                                              L-Histidine       2
-    ## 42                                             L-Histidinol       2
-    ## 43                                             L-Methionine       2
-    ## 44                                               L-Valine_1       2
-    ## 45                                                Melibiose       2
-    ## 46                                 N(Pi)-methyl-L-Histidine       2
-    ## 47                                               Palatinose       2
-    ## 48                                     Phenylethanolamine_1       2
-    ## 49                                                Retinoate       2
-    ## 50                                             Riboflavin_1       2
-    ## 51                                          Rosmarinic acid       2
-    ## 52                                                  Sucrose       2
-    ## 53                                 Thiopurine S-methylether       2
-    ## 54  1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_1       1
-    ## 55                                      2'-Deoxyadenosine_1       1
-    ## 56                           2';4'-Dihydroxy-acetophenone_2       1
-    ## 57                             2-Hydroxyphenylacetic acid_2       1
-    ## 58                             2-Hydroxyphenylacetic acid_3       1
-    ## 59                              2-Quinoline-carboxylic acid       1
-    ## 60                              3-(4-Hydroxyphenyl)pyruvate       1
-    ## 61                              3-Hydroxy-3-methylglutarate       1
-    ## 62                                      3-Methyl-2-oxindole       1
-    ## 63                                          3-Methyladenine       1
+    ## 38                                                Hippurate       2
+    ## 39                                              L-Histidine       2
+    ## 40                                             L-Histidinol       2
+    ## 41                                             L-Methionine       2
+    ## 42                                         L-Pipecolic acid       2
+    ## 43                                               L-Valine_1       2
+    ## 44                                   N-Acetyl-D-Glucosamine       2
+    ## 45                                 N(Pi)-methyl-L-Histidine       2
+    ## 46                                     Phenylethanolamine_1       2
+    ## 47                                                Retinoate       2
+    ## 48                                             Riboflavin_1       2
+    ## 49                                          Rosmarinic acid       2
+    ## 50                                              Serotonin_1       2
+    ## 51                                 Thiopurine S-methylether       2
+    ## 52  1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_1       1
+    ## 53  1-Methyl-6;7-dihydroxy-1;2;3;4-tetrahydroisoquinoline_2       1
+    ## 54                             2-Hydroxyphenylacetic acid_2       1
+    ## 55                             2-Hydroxyphenylacetic acid_3       1
+    ## 56                              2-Quinoline-carboxylic acid       1
+    ## 57                                      2'-Deoxyadenosine_1       1
+    ## 58                           2';4'-Dihydroxy-acetophenone_2       1
+    ## 59                              3-(4-Hydroxyphenyl)pyruvate       1
+    ## 60                                  3-Hydroxybenzaldehyde_1       1
+    ## 61                                      3-Methyl-2-oxindole       1
+    ## 62                                          3-Methyladenine       1
+    ## 63                                      3-Ureido-propionate       1
     ## 64                                   4-Acetamidobutanoate_1       1
-    ## 65                                  4-Hydroxybenzaldehyde_1       1
-    ## 66                                 4-Hydroxyphenylacetate_2       1
-    ## 67                                           4-Pyridoxate_1       1
-    ## 68                                           4-Pyridoxate_2       1
-    ## 69                                      5'-Deoxyadenosine_1       1
-    ## 70                                 5-Hydroxy-indole-acetate       1
-    ## 71                                        5-Oxo-D-Proline_1       1
-    ## 72                                        5-Oxo-L-Proline_1       1
-    ## 73                                          5-Valerolactone       1
-    ## 74                                     6-Hydroxy-Nicotinate       1
-    ## 75                                            Acetylcholine       1
-    ## 76                                                Adenine_3       1
-    ## 77                   Adenosine 2';3'-Cyclic monophosphate_1       1
-    ## 78                   Adenosine 3';5'-Cyclic monophosphate_1       1
-    ## 79                                                 Caffeate       1
-    ## 80                                                Carnosine       1
-    ## 81                                                  Choline       1
-    ## 82                                        D-(+)-Glucosamine       1
-    ## 83                                          D-(+)-Trehalose       1
-    ## 84                                            D-Mannosamine       1
-    ## 85                                    D-Mannose 6-phosphate       1
-    ## 86                                             D-Tryptophan       1
-    ## 87                                           Deoxycarnitine       1
-    ## 88                                            Deoxycytidine       1
-    ## 89                                    Dimethylbenzimidazole       1
-    ## 90                                      DL-5-hydroxy-Lysine       1
-    ## 91                                        Guanidino-acetate       1
-    ## 92                                                Guanine_1       1
-    ## 93                                           Hypoxanthine_1       1
-    ## 94                                         Indole-3-acetate       1
-    ## 95                                                 L-Alanin       1
-    ## 96                                               L-Arginine       1
-    ## 97                                              L-Ornithine       1
-    ## 98                                          L-Phenylalanine       1
-    ## 99                                             L-Tryptophan       1
-    ## 100                                       L-Tryptophanamide       1
-    ## 101                            LL-2;6-Diaminoheptane-dioate       1
-    ## 102                                              Lumichrome       1
-    ## 103                                 Methyl Indole-3-acetate       1
-    ## 104                                        Methyl Vanillate       1
-    ## 105                                 Mono-methyl-Glutarate_1       1
-    ## 106                                 Mono-methyl-Glutarate_2       1
-    ## 107                                  N-Acetyl-D-Glucosamine       1
-    ## 108                                  N-Acetyl-DL-Methionine       1
-    ## 109                                      N-Acetyl-L-Alanine       1
-    ## 110                                N-Acetyl-L-Aspartic acid       1
-    ## 111                                         N-Acetylglycine       1
-    ## 112                                         Noradrenaline_2       1
-    ## 113                                     O-Phospho-DL-Serine       1
-    ## 114                                      O-Phospho-L-Serine       1
-    ## 115                                              Pipecolate       1
-    ## 116                                            Pyridoxine_2       1
-    ## 117                                                 Quinate       1
-    ## 118                                Rac-glycerol 1-myristate       1
-    ## 119                                Resorcinol monoacetate_2       1
-    ## 120                                     S-Hexyl-Glutathione       1
-    ## 121                                             Serotonin_1       1
-    ## 122                                           Sphinganine_2       1
-    ## 123                                            Suberic acid       1
-    ## 124                                              Tyramine_1       1
+    ## 65                                 4-Hydroxyphenylacetate_2       1
+    ## 66                                           4-Pyridoxate_1       1
+    ## 67                                           4-Pyridoxate_2       1
+    ## 68                                 5-Hydroxy-indole-acetate       1
+    ## 69                                        5-Oxo-D-Proline_1       1
+    ## 70                                        5-Oxo-L-Proline_1       1
+    ## 71                                          5-Valerolactone       1
+    ## 72                                      5'-Deoxyadenosine_1       1
+    ## 73                                     6-Hydroxy-Nicotinate       1
+    ## 74                                            Acetylcholine       1
+    ## 75                                                Adenine_3       1
+    ## 76                   Adenosine 2';3'-Cyclic monophosphate_1       1
+    ## 77                   Adenosine 3';5'-Cyclic monophosphate_1       1
+    ## 78                            Alpha-D-Galactose 1-phosphate       1
+    ## 79                              Alpha-D-Glucose-1-phosphate       1
+    ## 80                                           Anthranilate_1       1
+    ## 81                                                 Caffeate       1
+    ## 82                                                Carnosine       1
+    ## 83                                                  Choline       1
+    ## 84                                           Corticosterone       1
+    ## 85                                        D-(+)-Glucosamine       1
+    ## 86                                            D-Mannosamine       1
+    ## 87                                    D-Mannose 6-phosphate       1
+    ## 88                                               D-Sorbitol       1
+    ## 89                                             D-Tryptophan       1
+    ## 90                                           Deoxycarnitine       1
+    ## 91                                            Deoxycytidine       1
+    ## 92                                    Dimethylbenzimidazole       1
+    ## 93                                      DL-5-hydroxy-Lysine       1
+    ## 94                                                Guanine_1       1
+    ## 95                                           Hypoxanthine_1       1
+    ## 96                                         Indole-3-acetate       1
+    ## 97                                               L-Arginine       1
+    ## 98                                             L-Asparagine       1
+    ## 99                               L-Homocysteine thiolactone       1
+    ## 100                                             L-Ornithine       1
+    ## 101                                         L-Phenylalanine       1
+    ## 102                                            L-Tryptophan       1
+    ## 103                                       L-Tryptophanamide       1
+    ## 104                            LL-2;6-Diaminoheptane-dioate       1
+    ## 105                                              Lumichrome       1
+    ## 106                                               Melibiose       1
+    ## 107                                 Methyl Indole-3-acetate       1
+    ## 108                                        Methyl Vanillate       1
+    ## 109                                 Mono-methyl-Glutarate_1       1
+    ## 110                                 Mono-methyl-Glutarate_2       1
+    ## 111                                  N-Acetyl-DL-Methionine       1
+    ## 112                                      N-Acetyl-L-Alanine       1
+    ## 113                                N-Acetyl-L-Aspartic acid       1
+    ## 114                                         N-Acetylglycine       1
+    ## 115                                         Noradrenaline_2       1
+    ## 116                                     O-Phospho-DL-Serine       1
+    ## 117                                      O-Phospho-L-Serine       1
+    ## 118                                              Palatinose       1
+    ## 119                                              Pipecolate       1
+    ## 120                                            Pyridoxine_2       1
+    ## 121                                                 Quinate       1
+    ## 122                                Rac-glycerol 1-myristate       1
+    ## 123                                Reichstein`S Substance S       1
+    ## 124                                Resorcinol monoacetate_2       1
+    ## 125                                     S-Hexyl-Glutathione       1
+    ## 126                                          Salicylamide_1       1
+    ## 127                                               Sarcosine       1
+    ## 128                                           Sphinganine_2       1
+    ## 129                                            Suberic acid       1
+    ## 130                                                 Sucrose       1
+    ## 131                                                Thiamine       1
+    ## 132                                              Tyramine_1       1
     ##     n_Tier1a_exp n_Tier1b_exp n_Tier1c_MS2_exp n_Tier1d_exp pct_Tier1a_exp
     ## 1              4            4                2            0           40.0
     ## 2              2            5                2            0           22.2
@@ -4138,118 +4170,126 @@ per_cpd_p2
     ## 10             3            2                0            0           60.0
     ## 11             3            1                1            0           60.0
     ## 12             1            1                3            0           20.0
-    ## 13             1            0                3            0           25.0
+    ## 13             1            1                3            0           20.0
     ## 14             3            1                0            0           75.0
     ## 15             2            0                2            0           50.0
     ## 16             1            2                0            0           33.3
-    ## 17             2            1                0            0           66.7
-    ## 18             0            3                0            0            0.0
-    ## 19             3            0                0            0          100.0
-    ## 20             2            0                1            0           66.7
-    ## 21             2            1                0            0           66.7
-    ## 22             0            3                0            0            0.0
+    ## 17             0            3                0            0            0.0
+    ## 18             2            1                0            0           66.7
+    ## 19             0            3                0            0            0.0
+    ## 20             3            0                0            0          100.0
+    ## 21             1            1                1            0           33.3
+    ## 22             2            0                1            0           66.7
     ## 23             2            1                0            0           66.7
-    ## 24             0            0                3            0            0.0
-    ## 25             0            0                3            0            0.0
+    ## 24             0            3                0            0            0.0
+    ## 25             2            1                0            0           66.7
     ## 26             0            0                3            0            0.0
-    ## 27             2            0                0            0          100.0
-    ## 28             1            0                1            0           50.0
-    ## 29             0            0                2            0            0.0
-    ## 30             0            2                0            0            0.0
+    ## 27             0            0                3            0            0.0
+    ## 28             0            0                3            0            0.0
+    ## 29             2            0                0            0          100.0
+    ## 30             2            0                0            0          100.0
     ## 31             1            0                1            0           50.0
-    ## 32             2            0                0            0          100.0
-    ## 33             1            0                1            0           50.0
+    ## 32             0            0                2            0            0.0
+    ## 33             2            0                0            0          100.0
     ## 34             1            0                1            0           50.0
     ## 35             1            0                1            0           50.0
     ## 36             2            0                0            0          100.0
     ## 37             0            1                1            0            0.0
     ## 38             2            0                0            0          100.0
     ## 39             2            0                0            0          100.0
-    ## 40             1            0                1            0           50.0
-    ## 41             2            0                0            0          100.0
-    ## 42             0            2                0            0            0.0
-    ## 43             0            1                1            0            0.0
-    ## 44             2            0                0            0          100.0
+    ## 40             0            2                0            0            0.0
+    ## 41             0            1                1            0            0.0
+    ## 42             1            1                0            0           50.0
+    ## 43             2            0                0            0          100.0
+    ## 44             1            1                0            0           50.0
     ## 45             1            0                1            0           50.0
-    ## 46             1            0                1            0           50.0
-    ## 47             1            0                1            0           50.0
+    ## 46             1            1                0            0           50.0
+    ## 47             2            0                0            0          100.0
     ## 48             1            1                0            0           50.0
-    ## 49             2            0                0            0          100.0
-    ## 50             1            1                0            0           50.0
-    ## 51             1            1                0            0           50.0
-    ## 52             1            0                1            0           50.0
-    ## 53             1            0                1            0           50.0
-    ## 54             0            1                0            0            0.0
+    ## 49             1            1                0            0           50.0
+    ## 50             0            1                1            0            0.0
+    ## 51             1            0                1            0           50.0
+    ## 52             0            1                0            0            0.0
+    ## 53             0            0                1            0            0.0
+    ## 54             0            0                1            0            0.0
     ## 55             0            0                1            0            0.0
-    ## 56             0            0                1            0            0.0
+    ## 56             1            0                0            0          100.0
     ## 57             0            0                1            0            0.0
     ## 58             0            0                1            0            0.0
     ## 59             1            0                0            0          100.0
     ## 60             1            0                0            0          100.0
-    ## 61             0            0                1            0            0.0
-    ## 62             1            0                0            0          100.0
-    ## 63             0            0                1            0            0.0
+    ## 61             1            0                0            0          100.0
+    ## 62             0            0                1            0            0.0
+    ## 63             0            1                0            0            0.0
     ## 64             0            0                1            0            0.0
-    ## 65             1            0                0            0          100.0
+    ## 65             0            0                1            0            0.0
     ## 66             0            0                1            0            0.0
     ## 67             0            0                1            0            0.0
-    ## 68             0            0                1            0            0.0
-    ## 69             0            0                1            0            0.0
+    ## 68             1            0                0            0          100.0
+    ## 69             1            0                0            0          100.0
     ## 70             1            0                0            0          100.0
     ## 71             1            0                0            0          100.0
-    ## 72             1            0                0            0          100.0
-    ## 73             1            0                0            0          100.0
-    ## 74             0            0                1            0            0.0
-    ## 75             0            1                0            0            0.0
+    ## 72             0            0                1            0            0.0
+    ## 73             0            0                1            0            0.0
+    ## 74             0            1                0            0            0.0
+    ## 75             0            0                1            0            0.0
     ## 76             0            0                1            0            0.0
     ## 77             0            0                1            0            0.0
-    ## 78             0            0                1            0            0.0
+    ## 78             1            0                0            0          100.0
     ## 79             1            0                0            0          100.0
     ## 80             0            1                0            0            0.0
     ## 81             1            0                0            0          100.0
-    ## 82             0            0                1            0            0.0
-    ## 83             0            0                1            0            0.0
-    ## 84             0            0                1            0            0.0
-    ## 85             1            0                0            0          100.0
-    ## 86             1            0                0            0          100.0
-    ## 87             0            1                0            0            0.0
-    ## 88             1            0                0            0          100.0
+    ## 82             0            1                0            0            0.0
+    ## 83             1            0                0            0          100.0
+    ## 84             0            1                0            0            0.0
+    ## 85             0            0                1            0            0.0
+    ## 86             0            0                1            0            0.0
+    ## 87             1            0                0            0          100.0
+    ## 88             0            1                0            0            0.0
     ## 89             1            0                0            0          100.0
     ## 90             0            1                0            0            0.0
-    ## 91             0            1                0            0            0.0
+    ## 91             1            0                0            0          100.0
     ## 92             1            0                0            0          100.0
     ## 93             0            1                0            0            0.0
     ## 94             1            0                0            0          100.0
-    ## 95             1            0                0            0          100.0
+    ## 95             0            1                0            0            0.0
     ## 96             1            0                0            0          100.0
     ## 97             1            0                0            0          100.0
-    ## 98             0            0                1            0            0.0
-    ## 99             1            0                0            0          100.0
+    ## 98             0            1                0            0            0.0
+    ## 99             0            1                0            0            0.0
     ## 100            1            0                0            0          100.0
-    ## 101            1            0                0            0          100.0
-    ## 102            0            0                1            0            0.0
+    ## 101            0            0                1            0            0.0
+    ## 102            1            0                0            0          100.0
     ## 103            1            0                0            0          100.0
     ## 104            1            0                0            0          100.0
-    ## 105            1            0                0            0          100.0
-    ## 106            0            0                1            0            0.0
+    ## 105            0            0                1            0            0.0
+    ## 106            1            0                0            0          100.0
     ## 107            1            0                0            0          100.0
     ## 108            1            0                0            0          100.0
-    ## 109            0            1                0            0            0.0
-    ## 110            0            1                0            0            0.0
-    ## 111            0            1                0            0            0.0
-    ## 112            0            0                1            0            0.0
-    ## 113            1            0                0            0          100.0
-    ## 114            1            0                0            0          100.0
-    ## 115            1            0                0            0          100.0
-    ## 116            0            0                1            0            0.0
-    ## 117            0            1                0            0            0.0
+    ## 109            1            0                0            0          100.0
+    ## 110            0            0                1            0            0.0
+    ## 111            1            0                0            0          100.0
+    ## 112            0            1                0            0            0.0
+    ## 113            0            1                0            0            0.0
+    ## 114            0            1                0            0            0.0
+    ## 115            0            0                1            0            0.0
+    ## 116            1            0                0            0          100.0
+    ## 117            1            0                0            0          100.0
     ## 118            1            0                0            0          100.0
-    ## 119            0            0                1            0            0.0
-    ## 120            1            0                0            0          100.0
-    ## 121            0            0                1            0            0.0
-    ## 122            0            0                1            0            0.0
-    ## 123            1            0                0            0          100.0
+    ## 119            0            1                0            0            0.0
+    ## 120            0            0                1            0            0.0
+    ## 121            0            1                0            0            0.0
+    ## 122            1            0                0            0          100.0
+    ## 123            0            1                0            0            0.0
     ## 124            0            0                1            0            0.0
+    ## 125            1            0                0            0          100.0
+    ## 126            0            1                0            0            0.0
+    ## 127            1            0                0            0          100.0
+    ## 128            0            0                1            0            0.0
+    ## 129            1            0                0            0          100.0
+    ## 130            1            0                0            0          100.0
+    ## 131            0            1                0            0            0.0
+    ## 132            0            0                1            0            0.0
     ##     pct_Tier1b_exp pct_Tier1c_MS2_exp pct_Tier1d_exp
     ## 1             40.0               20.0              0
     ## 2             55.6               22.2              0
@@ -4263,118 +4303,126 @@ per_cpd_p2
     ## 10            40.0                0.0              0
     ## 11            20.0               20.0              0
     ## 12            20.0               60.0              0
-    ## 13             0.0               75.0              0
+    ## 13            20.0               60.0              0
     ## 14            25.0                0.0              0
     ## 15             0.0               50.0              0
     ## 16            66.7                0.0              0
-    ## 17            33.3                0.0              0
-    ## 18           100.0                0.0              0
-    ## 19             0.0                0.0              0
-    ## 20             0.0               33.3              0
-    ## 21            33.3                0.0              0
-    ## 22           100.0                0.0              0
+    ## 17           100.0                0.0              0
+    ## 18            33.3                0.0              0
+    ## 19           100.0                0.0              0
+    ## 20             0.0                0.0              0
+    ## 21            33.3               33.3              0
+    ## 22             0.0               33.3              0
     ## 23            33.3                0.0              0
-    ## 24             0.0              100.0              0
-    ## 25             0.0              100.0              0
+    ## 24           100.0                0.0              0
+    ## 25            33.3                0.0              0
     ## 26             0.0              100.0              0
-    ## 27             0.0                0.0              0
-    ## 28             0.0               50.0              0
-    ## 29             0.0              100.0              0
-    ## 30           100.0                0.0              0
+    ## 27             0.0              100.0              0
+    ## 28             0.0              100.0              0
+    ## 29             0.0                0.0              0
+    ## 30             0.0                0.0              0
     ## 31             0.0               50.0              0
-    ## 32             0.0                0.0              0
-    ## 33             0.0               50.0              0
+    ## 32             0.0              100.0              0
+    ## 33             0.0                0.0              0
     ## 34             0.0               50.0              0
     ## 35             0.0               50.0              0
     ## 36             0.0                0.0              0
     ## 37            50.0               50.0              0
     ## 38             0.0                0.0              0
     ## 39             0.0                0.0              0
-    ## 40             0.0               50.0              0
-    ## 41             0.0                0.0              0
-    ## 42           100.0                0.0              0
-    ## 43            50.0               50.0              0
-    ## 44             0.0                0.0              0
+    ## 40           100.0                0.0              0
+    ## 41            50.0               50.0              0
+    ## 42            50.0                0.0              0
+    ## 43             0.0                0.0              0
+    ## 44            50.0                0.0              0
     ## 45             0.0               50.0              0
-    ## 46             0.0               50.0              0
-    ## 47             0.0               50.0              0
+    ## 46            50.0                0.0              0
+    ## 47             0.0                0.0              0
     ## 48            50.0                0.0              0
-    ## 49             0.0                0.0              0
-    ## 50            50.0                0.0              0
-    ## 51            50.0                0.0              0
-    ## 52             0.0               50.0              0
-    ## 53             0.0               50.0              0
-    ## 54           100.0                0.0              0
+    ## 49            50.0                0.0              0
+    ## 50            50.0               50.0              0
+    ## 51             0.0               50.0              0
+    ## 52           100.0                0.0              0
+    ## 53             0.0              100.0              0
+    ## 54             0.0              100.0              0
     ## 55             0.0              100.0              0
-    ## 56             0.0              100.0              0
+    ## 56             0.0                0.0              0
     ## 57             0.0              100.0              0
     ## 58             0.0              100.0              0
     ## 59             0.0                0.0              0
     ## 60             0.0                0.0              0
-    ## 61             0.0              100.0              0
-    ## 62             0.0                0.0              0
-    ## 63             0.0              100.0              0
+    ## 61             0.0                0.0              0
+    ## 62             0.0              100.0              0
+    ## 63           100.0                0.0              0
     ## 64             0.0              100.0              0
-    ## 65             0.0                0.0              0
+    ## 65             0.0              100.0              0
     ## 66             0.0              100.0              0
     ## 67             0.0              100.0              0
-    ## 68             0.0              100.0              0
-    ## 69             0.0              100.0              0
+    ## 68             0.0                0.0              0
+    ## 69             0.0                0.0              0
     ## 70             0.0                0.0              0
     ## 71             0.0                0.0              0
-    ## 72             0.0                0.0              0
-    ## 73             0.0                0.0              0
-    ## 74             0.0              100.0              0
-    ## 75           100.0                0.0              0
+    ## 72             0.0              100.0              0
+    ## 73             0.0              100.0              0
+    ## 74           100.0                0.0              0
+    ## 75             0.0              100.0              0
     ## 76             0.0              100.0              0
     ## 77             0.0              100.0              0
-    ## 78             0.0              100.0              0
+    ## 78             0.0                0.0              0
     ## 79             0.0                0.0              0
     ## 80           100.0                0.0              0
     ## 81             0.0                0.0              0
-    ## 82             0.0              100.0              0
-    ## 83             0.0              100.0              0
-    ## 84             0.0              100.0              0
-    ## 85             0.0                0.0              0
-    ## 86             0.0                0.0              0
-    ## 87           100.0                0.0              0
-    ## 88             0.0                0.0              0
+    ## 82           100.0                0.0              0
+    ## 83             0.0                0.0              0
+    ## 84           100.0                0.0              0
+    ## 85             0.0              100.0              0
+    ## 86             0.0              100.0              0
+    ## 87             0.0                0.0              0
+    ## 88           100.0                0.0              0
     ## 89             0.0                0.0              0
     ## 90           100.0                0.0              0
-    ## 91           100.0                0.0              0
+    ## 91             0.0                0.0              0
     ## 92             0.0                0.0              0
     ## 93           100.0                0.0              0
     ## 94             0.0                0.0              0
-    ## 95             0.0                0.0              0
+    ## 95           100.0                0.0              0
     ## 96             0.0                0.0              0
     ## 97             0.0                0.0              0
-    ## 98             0.0              100.0              0
-    ## 99             0.0                0.0              0
+    ## 98           100.0                0.0              0
+    ## 99           100.0                0.0              0
     ## 100            0.0                0.0              0
-    ## 101            0.0                0.0              0
-    ## 102            0.0              100.0              0
+    ## 101            0.0              100.0              0
+    ## 102            0.0                0.0              0
     ## 103            0.0                0.0              0
     ## 104            0.0                0.0              0
-    ## 105            0.0                0.0              0
-    ## 106            0.0              100.0              0
+    ## 105            0.0              100.0              0
+    ## 106            0.0                0.0              0
     ## 107            0.0                0.0              0
     ## 108            0.0                0.0              0
-    ## 109          100.0                0.0              0
-    ## 110          100.0                0.0              0
-    ## 111          100.0                0.0              0
-    ## 112            0.0              100.0              0
-    ## 113            0.0                0.0              0
-    ## 114            0.0                0.0              0
-    ## 115            0.0                0.0              0
-    ## 116            0.0              100.0              0
-    ## 117          100.0                0.0              0
+    ## 109            0.0                0.0              0
+    ## 110            0.0              100.0              0
+    ## 111            0.0                0.0              0
+    ## 112          100.0                0.0              0
+    ## 113          100.0                0.0              0
+    ## 114          100.0                0.0              0
+    ## 115            0.0              100.0              0
+    ## 116            0.0                0.0              0
+    ## 117            0.0                0.0              0
     ## 118            0.0                0.0              0
-    ## 119            0.0              100.0              0
-    ## 120            0.0                0.0              0
-    ## 121            0.0              100.0              0
-    ## 122            0.0              100.0              0
-    ## 123            0.0                0.0              0
+    ## 119          100.0                0.0              0
+    ## 120            0.0              100.0              0
+    ## 121          100.0                0.0              0
+    ## 122            0.0                0.0              0
+    ## 123          100.0                0.0              0
     ## 124            0.0              100.0              0
+    ## 125            0.0                0.0              0
+    ## 126          100.0                0.0              0
+    ## 127            0.0                0.0              0
+    ## 128            0.0              100.0              0
+    ## 129            0.0                0.0              0
+    ## 130            0.0                0.0              0
+    ## 131          100.0                0.0              0
+    ## 132            0.0              100.0              0
 
 ------------------------------------------------------------------------
 
@@ -4385,19 +4433,16 @@ per_cpd_p2
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24 ucrt)
-    ## Platform: x86_64-w64-mingw32/x64
-    ## Running under: Windows 11 x64 (build 26100)
+    ## R version 4.6.1 (2026-06-24)
+    ## Platform: aarch64-apple-darwin23
+    ## Running under: macOS Tahoe 26.6
     ## 
     ## Matrix products: default
-    ##   LAPACK version 3.12.1
+    ## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+    ## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
     ## 
     ## locale:
-    ## [1] LC_COLLATE=English_United States.utf8 
-    ## [2] LC_CTYPE=English_United States.utf8   
-    ## [3] LC_MONETARY=English_United States.utf8
-    ## [4] LC_NUMERIC=C                          
-    ## [5] LC_TIME=English_United States.utf8    
+    ## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
     ## 
     ## time zone: Europe/Berlin
     ## tzcode source: internal
@@ -4407,7 +4452,7 @@ sessionInfo()
     ## [8] base     
     ## 
     ## other attached packages:
-    ##  [1] RColorBrewer_1.1-3  ggplot2_4.0.3       MS1Match_0.0.0.9000
+    ##  [1] RColorBrewer_1.1-3  ggplot2_4.0.3       MS1Match_1.0.0     
     ##  [4] dplyr_1.2.1         MsBackendMgf_1.20.1 Spectra_1.22.2     
     ##  [7] S4Vectors_0.50.3    BiocGenerics_0.58.1 generics_0.1.4     
     ## [10] MsExperiment_1.14.0 ProtGenerics_1.44.0 xcms_4.10.1        
@@ -4418,7 +4463,7 @@ sessionInfo()
     ##   [3] magrittr_2.0.5              clue_0.3-68                
     ##   [5] MassSpecWavelet_1.78.2      otel_0.2.0                 
     ##   [7] matrixStats_1.5.0           compiler_4.6.1             
-    ##   [9] PTMods_1.0.0                systemfonts_1.3.2          
+    ##   [9] PTMods_1.0.0                systemfonts_1.3.5          
     ##  [11] vctrs_0.7.3                 reshape2_1.4.5             
     ##  [13] stringr_1.6.0               crayon_1.5.3               
     ##  [15] pkgconfig_2.0.3             MetaboCoreUtils_1.20.1     
@@ -4447,7 +4492,7 @@ sessionInfo()
     ##  [61] desc_1.4.3                  pillar_1.11.1              
     ##  [63] affyio_1.82.0               BiocManager_1.30.27        
     ##  [65] MatrixGenerics_1.24.0       foreach_1.5.2              
-    ##  [67] MSnbase_2.38.1              MALDIquant_1.22.3          
+    ##  [67] MSnbase_2.38.0              MALDIquant_1.22.3          
     ##  [69] ncdf4_1.24                  hms_1.1.4                  
     ##  [71] scales_1.4.0                glue_1.8.1                 
     ##  [73] MsFeatures_1.20.0           lazyeval_0.2.3             
@@ -4459,7 +4504,7 @@ sessionInfo()
     ##  [85] impute_1.86.0               tidyr_1.3.2                
     ##  [87] MsCoreUtils_1.24.0          patchwork_1.3.2            
     ##  [89] PSMatch_1.16.0              cli_3.6.6                  
-    ##  [91] textshaping_1.0.5           S4Arrays_1.12.1            
+    ##  [91] textshaping_1.1.0           S4Arrays_1.12.1            
     ##  [93] AnnotationFilter_1.36.0     pcaMethods_2.4.0           
     ##  [95] gtable_0.3.6                sass_0.4.10                
     ##  [97] digest_0.6.39               progressr_1.1.0            

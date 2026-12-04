@@ -92,24 +92,24 @@ import_msp(
 
   `"name_adduct_mode_energy"`
 
-  :   (default) One entry per Name + Adduct + IonMode + CollisionEnergy.
-      Preserves fragmentation diversity across energies — recommended
-      for MoNA MS2.
+  : (default) One entry per Name + Adduct + IonMode + CollisionEnergy.
+    Preserves fragmentation diversity across energies — recommended for
+    MoNA MS2.
 
   `"name_adduct_mode"`
 
-  :   One entry per Name + Adduct + IonMode.
+  : One entry per Name + Adduct + IonMode.
 
   `"name_only"`
 
-  :   One entry per compound name — recommended for CSU-PMF and other
-      MS1 libraries where collision energy variants are not meaningful.
-      Keeps the entry with the most peaks.
+  : One entry per compound name — recommended for CSU-PMF and other MS1
+    libraries where collision energy variants are not meaningful. Keeps
+    the entry with the most peaks.
 
   `"none"`
 
-  :   No deduplication — keep all entries. Recommended for small
-      in-house libraries.
+  : No deduplication — keep all entries. Recommended for small in-house
+    libraries.
 
 - require_formula:
 

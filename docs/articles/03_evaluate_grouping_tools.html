@@ -46,7 +46,7 @@
 
 
 
-<script src="03_evaluate_grouping_tools_files/kePrint-0.0.1/kePrint.js"></script><link href="03_evaluate_grouping_tools_files/lightable-0.0.1/lightable.css" rel="stylesheet">
+
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
 
@@ -57,7 +57,7 @@ set</h3>
                         <h4 data-toc-skip class="author">Ruibing
 Shi</h4>
             
-            <h4 data-toc-skip class="date">2026-11-23</h4>
+            <h4 data-toc-skip class="date">2026-12-04</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/RuibingS/MS1Match_Rpackage/blob/HEAD/vignettes/03_evaluate_grouping_tools.Rmd" class="external-link"><code>vignettes/03_evaluate_grouping_tools.Rmd</code></a></small>
       <div class="d-none name"><code>03_evaluate_grouping_tools.Rmd</code></div>
@@ -95,45 +95,34 @@ circular.</p>
 and RAMClustR as example tools. The last section collects the calls for
 your own data.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va">MS1Match</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://ruibings.github.io/MS1Match_Rpackage">MS1Match</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://dplyr.tidyverse.org" class="external-link">dplyr</a></span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="what-you-need">What you need<a class="anchor" aria-label="anchor" href="#what-you-need"></a>
 </h2>
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<thead><tr>
-<th style="text-align:left;">
-Input
-</th>
-<th style="text-align:left;">
-Where it comes from
-</th>
+<table class="table">
+<colgroup>
+<col width="20%">
+<col width="79%">
+</colgroup>
+<thead><tr class="header">
+<th align="left">Input</th>
+<th align="left">Where it comes from</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Feature table
-</td>
-<td style="text-align:left;">
-The feature table MS1Match was run on
-</td>
+<tr class="odd">
+<td align="left">Feature table</td>
+<td align="left">The feature table MS1Match was run on</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-MS1Match result
-</td>
-<td style="text-align:left;">
-anno_result from join_annotation_results() (vignette 2a or 2c)
-</td>
+<tr class="even">
+<td align="left">MS1Match result</td>
+<td align="left">anno_result from join_annotation_results() (vignette 2a
+or 2c)</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Grouping result
-</td>
-<td style="text-align:left;">
-Your grouping tool, run on the same feature table
-</td>
+<tr class="odd">
+<td align="left">Grouping result</td>
+<td align="left">Your grouping tool, run on the same feature table</td>
 </tr>
 </tbody>
 </table>
@@ -183,47 +172,28 @@ Tier 1a <code>[M+H]+</code> anchor.</li>
 <h2 id="step-2-convert-the-grouping-result-into-a-standard-table">Step 2 — Convert the grouping result into a standard table<a class="anchor" aria-label="anchor" href="#step-2-convert-the-grouping-result-into-a-standard-table"></a>
 </h2>
 <p>Every tool is reduced to one row per feature with these columns:</p>
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<thead><tr>
-<th style="text-align:left;">
-Column
-</th>
-<th style="text-align:left;">
-Meaning
-</th>
+<table class="table">
+<thead><tr class="header">
+<th align="left">Column</th>
+<th align="left">Meaning</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-feature_name
-</td>
-<td style="text-align:left;">
-feature id, as in the MS1Match feature table
-</td>
+<tr class="odd">
+<td align="left">feature_name</td>
+<td align="left">feature id, as in the MS1Match feature table</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-group
-</td>
-<td style="text-align:left;">
-group / cluster id; NA = feature not grouped
-</td>
+<tr class="even">
+<td align="left">group</td>
+<td align="left">group / cluster id; NA = feature not grouped</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-mz
-</td>
-<td style="text-align:left;">
-m/z of the feature, used to verify the feature table
-</td>
+<tr class="odd">
+<td align="left">mz</td>
+<td align="left">m/z of the feature, used to verify the feature
+table</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-rt
-</td>
-<td style="text-align:left;">
-retention time in seconds (optional)
-</td>
+<tr class="even">
+<td align="left">rt</td>
+<td align="left">retention time in seconds (optional)</td>
 </tr>
 </tbody>
 </table>
@@ -234,7 +204,7 @@ processed, including the ones it did not group
 <div class="section level3">
 <h3 id="camera">CAMERA<a class="anchor" aria-label="anchor" href="#camera"></a>
 </h3>
-<p>Use the peak list from <code><a href="https://rdrr.io/pkg/CAMERA/man/getPeaklist-methods.html" class="external-link">CAMERA::getPeaklist()</a></code>. If it has
+<p>Use the peak list from <code>CAMERA::getPeaklist()</code>. If it has
 no <code>feature_name</code> column, <code><a href="../reference/camera_to_grouping.html">camera_to_grouping()</a></code>
 creates xcms-style ids from the row order. To be explicit, pass
 <code>feature_names = rownames(featureDefinitions(xdata))</code>.</p>
@@ -254,7 +224,7 @@ creates xcms-style ids from the row order. To be explicit, pass
 <div class="section level3">
 <h3 id="ramclustr">RAMClustR<a class="anchor" aria-label="anchor" href="#ramclustr"></a>
 </h3>
-<p>Pass the object returned by <code><a href="https://rdrr.io/pkg/RAMClustR/man/ramclustR.html" class="external-link">RAMClustR::ramclustR()</a></code>.
+<p>Pass the object returned by <code>RAMClustR::ramclustR()</code>.
 Features RAMClustR did not cluster (<code>featclus = 0</code>) get
 <code>group = NA</code>.</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
@@ -479,41 +449,30 @@ and the name change. Put the grouping tables in a named list:</p>
 <h2 id="step-5-results">Step 5 — Results<a class="anchor" aria-label="anchor" href="#step-5-results"></a>
 </h2>
 <p>Each evaluation contains three tables:</p>
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<thead><tr>
-<th style="text-align:left;">
-Table
-</th>
-<th style="text-align:left;">
-Content
-</th>
+<table class="table">
+<colgroup>
+<col width="13%">
+<col width="86%">
+</colgroup>
+<thead><tr class="header">
+<th align="left">Table</th>
+<th align="left">Content</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-benchmark
-</td>
-<td style="text-align:left;">
-One row per tier: counts and % of reference features per status
-</td>
+<tr class="odd">
+<td align="left">benchmark</td>
+<td align="left">One row per tier: counts and % of reference features
+per status</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-status_counts
-</td>
-<td style="text-align:left;">
-Status counts over all features, including those outside the reference
-set
-</td>
+<tr class="even">
+<td align="left">status_counts</td>
+<td align="left">Status counts over all features, including those
+outside the reference set</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;font-family: monospace;color: black !important;">
-full_table
-</td>
-<td style="text-align:left;">
-One row per reference feature × compound, plus one row per feature
-outside the reference set
-</td>
+<tr class="odd">
+<td align="left">full_table</td>
+<td align="left">One row per reference feature × compound, plus one row
+per feature outside the reference set</td>
 </tr>
 </tbody>
 </table>
@@ -524,425 +483,176 @@ outside the reference set
 <code class="sourceCode R"><span><span class="fu">show_table</span><span class="op">(</span><span class="va">eval_camera</span><span class="op">$</span><span class="va">benchmark</span>,</span>
 <span>           caption <span class="op">=</span> <span class="st">"CAMERA: tier-stratified benchmark (StM14)"</span>,</span>
 <span>           highlight_last <span class="op">=</span> <span class="cn">TRUE</span>, scroll <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span>   <span class="co"># last row = Total</span></span></code></pre></div>
-<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<caption>
-CAMERA: tier-stratified benchmark (StM14)
-</caption>
-<thead><tr>
-<th>
-Tier
-</th>
-<th>
-n_ref
-</th>
-<th>
-n_grouped
-</th>
-<th>
-pct_grouped
-</th>
-<th>
-n_confirmed
-</th>
-<th>
-pct_confirmed
-</th>
-<th>
-n_conflicting
-</th>
-<th>
-pct_conflicting
-</th>
-<th>
-n_unassigned
-</th>
-<th>
-pct_unassigned
-</th>
-<th>
-n_no_anchor
-</th>
-<th>
-pct_no_anchor
-</th>
-<th>
-n_not_evaluable
-</th>
+<table style="width:100%;" class="table">
+<caption>CAMERA: tier-stratified benchmark (StM14)</caption>
+<colgroup>
+<col width="6%">
+<col width="3%">
+<col width="6%">
+<col width="7%">
+<col width="7%">
+<col width="8%">
+<col width="8%">
+<col width="9%">
+<col width="7%">
+<col width="8%">
+<col width="7%">
+<col width="8%">
+<col width="9%">
+</colgroup>
+<thead><tr class="header">
+<th>Tier</th>
+<th>n_ref</th>
+<th>n_grouped</th>
+<th>pct_grouped</th>
+<th>n_confirmed</th>
+<th>pct_confirmed</th>
+<th>n_conflicting</th>
+<th>pct_conflicting</th>
+<th>n_unassigned</th>
+<th>pct_unassigned</th>
+<th>n_no_anchor</th>
+<th>pct_no_anchor</th>
+<th>n_not_evaluable</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="font-weight: bold;">
-Tier1a
-</td>
-<td>
-129
-</td>
-<td>
-129
-</td>
-<td>
-100
-</td>
-<td>
-123
-</td>
-<td>
-95.3
-</td>
-<td>
-6
-</td>
-<td>
-4.7
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Tier1a</td>
+<td>129</td>
+<td>129</td>
+<td>100</td>
+<td>123</td>
+<td>95.3</td>
+<td>6</td>
+<td>4.7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1a_exp
-</td>
-<td>
-9
-</td>
-<td>
-9
-</td>
-<td>
-100
-</td>
-<td>
-6
-</td>
-<td>
-66.7
-</td>
-<td>
-3
-</td>
-<td>
-33.3
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Tier1a_exp</td>
+<td>9</td>
+<td>9</td>
+<td>100</td>
+<td>6</td>
+<td>66.7</td>
+<td>3</td>
+<td>33.3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1b
-</td>
-<td>
-169
-</td>
-<td>
-169
-</td>
-<td>
-100
-</td>
-<td>
-156
-</td>
-<td>
-92.3
-</td>
-<td>
-13
-</td>
-<td>
-7.7
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Tier1b</td>
+<td>169</td>
+<td>169</td>
+<td>100</td>
+<td>156</td>
+<td>92.3</td>
+<td>13</td>
+<td>7.7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1b_exp
-</td>
-<td>
-113
-</td>
-<td>
-113
-</td>
-<td>
-100
-</td>
-<td>
-108
-</td>
-<td>
-95.6
-</td>
-<td>
-5
-</td>
-<td>
-4.4
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Tier1b_exp</td>
+<td>113</td>
+<td>113</td>
+<td>100</td>
+<td>108</td>
+<td>95.6</td>
+<td>5</td>
+<td>4.4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1c
-</td>
-<td>
-61
-</td>
-<td>
-61
-</td>
-<td>
-100
-</td>
-<td>
-60
-</td>
-<td>
-98.4
-</td>
-<td>
-1
-</td>
-<td>
-1.6
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Tier1c</td>
+<td>61</td>
+<td>61</td>
+<td>100</td>
+<td>60</td>
+<td>98.4</td>
+<td>1</td>
+<td>1.6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1c_exp
-</td>
-<td>
-5
-</td>
-<td>
-5
-</td>
-<td>
-100
-</td>
-<td>
-4
-</td>
-<td>
-80.0
-</td>
-<td>
-1
-</td>
-<td>
-20.0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Tier1c_exp</td>
+<td>5</td>
+<td>5</td>
+<td>100</td>
+<td>4</td>
+<td>80.0</td>
+<td>1</td>
+<td>20.0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1d
-</td>
-<td>
-49
-</td>
-<td>
-49
-</td>
-<td>
-100
-</td>
-<td>
-45
-</td>
-<td>
-91.8
-</td>
-<td>
-4
-</td>
-<td>
-8.2
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Tier1d</td>
+<td>49</td>
+<td>49</td>
+<td>100</td>
+<td>45</td>
+<td>91.8</td>
+<td>4</td>
+<td>8.2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier2
-</td>
-<td>
-151
-</td>
-<td>
-151
-</td>
-<td>
-100
-</td>
-<td>
-125
-</td>
-<td>
-82.8
-</td>
-<td>
-26
-</td>
-<td>
-17.2
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Tier2</td>
+<td>151</td>
+<td>151</td>
+<td>100</td>
+<td>125</td>
+<td>82.8</td>
+<td>26</td>
+<td>17.2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-Total
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-686
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-686
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-100
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-627
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-91.4
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-59
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-8.6
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
+<tr class="odd">
+<td>Total</td>
+<td>686</td>
+<td>686</td>
+<td>100</td>
+<td>627</td>
+<td>91.4</td>
+<td>59</td>
+<td>8.6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
-</div>
 </div>
 <div class="section level3">
 <h3 id="status-over-all-features">Status over all features<a class="anchor" aria-label="anchor" href="#status-over-all-features"></a>
@@ -950,98 +660,48 @@ Total
 <div class="sourceCode" id="cb18"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">show_table</span><span class="op">(</span><span class="va">eval_camera</span><span class="op">$</span><span class="va">status_counts</span>,</span>
 <span>           caption <span class="op">=</span> <span class="st">"CAMERA: reference-relative status of all features"</span><span class="op">)</span></span></code></pre></div>
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<caption>
-CAMERA: reference-relative status of all features
-</caption>
-<thead><tr>
-<th>
-ref_status
-</th>
-<th>
-n
-</th>
-<th>
-pct
-</th>
+<table class="table">
+<caption>CAMERA: reference-relative status of all features</caption>
+<thead><tr class="header">
+<th>ref_status</th>
+<th>n</th>
+<th>pct</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="font-weight: bold;">
-Ref-unassigned (no-anchor)
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
+<tr class="odd">
+<td>Ref-unassigned (no-anchor)</td>
+<td>0</td>
+<td>0.0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Ref-unassigned
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
+<tr class="even">
+<td>Ref-unassigned</td>
+<td>0</td>
+<td>0.0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Ref-confirmed
-</td>
-<td>
-627
-</td>
-<td>
-24.9
-</td>
+<tr class="odd">
+<td>Ref-confirmed</td>
+<td>627</td>
+<td>24.9</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Ref-conflicting
-</td>
-<td>
-59
-</td>
-<td>
-2.3
-</td>
+<tr class="even">
+<td>Ref-conflicting</td>
+<td>59</td>
+<td>2.3</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Not evaluable
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
+<tr class="odd">
+<td>Not evaluable</td>
+<td>0</td>
+<td>0.0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Ref-unmatched, co-grouped
-</td>
-<td>
-118
-</td>
-<td>
-4.7
-</td>
+<tr class="even">
+<td>Ref-unmatched, co-grouped</td>
+<td>118</td>
+<td>4.7</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Ref-unmatched, unrelated
-</td>
-<td>
-1715
-</td>
-<td>
-68.1
-</td>
+<tr class="odd">
+<td>Ref-unmatched, unrelated</td>
+<td>1715</td>
+<td>68.1</td>
 </tr>
 </tbody>
 </table>
@@ -1053,335 +713,143 @@ Ref-unmatched, unrelated
 <code class="sourceCode R"><span><span class="fu">show_table</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/pkg/BiocGenerics/man/do.call.html" class="external-link">do.call</a></span><span class="op">(</span><span class="va">compare_grouping</span>, <span class="fu"><a href="https://rdrr.io/pkg/S4Vectors/man/Vector-class.html" class="external-link">unname</a></span><span class="op">(</span><span class="va">evals</span><span class="op">)</span><span class="op">)</span>,</span>
 <span>           caption <span class="op">=</span> <span class="st">"Status (%) per tier and tool"</span>,</span>
 <span>           highlight_last <span class="op">=</span> <span class="cn">TRUE</span>, scroll <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
-<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<caption>
-Status (%) per tier and tool
-</caption>
-<thead><tr>
-<th>
-Tier
-</th>
-<th>
-n_ref
-</th>
-<th>
-CAMERA_pct_no_anchor
-</th>
-<th>
-CAMERA_pct_unassigned
-</th>
-<th>
-CAMERA_pct_confirmed
-</th>
-<th>
-CAMERA_pct_conflicting
-</th>
-<th>
-RAMClustR_pct_no_anchor
-</th>
-<th>
-RAMClustR_pct_unassigned
-</th>
-<th>
-RAMClustR_pct_confirmed
-</th>
-<th>
-RAMClustR_pct_conflicting
-</th>
+<table class="table">
+<caption>Status (%) per tier and tool</caption>
+<colgroup>
+<col width="5%">
+<col width="3%">
+<col width="10%">
+<col width="10%">
+<col width="10%">
+<col width="11%">
+<col width="11%">
+<col width="12%">
+<col width="11%">
+<col width="12%">
+</colgroup>
+<thead><tr class="header">
+<th>Tier</th>
+<th>n_ref</th>
+<th>CAMERA_pct_no_anchor</th>
+<th>CAMERA_pct_unassigned</th>
+<th>CAMERA_pct_confirmed</th>
+<th>CAMERA_pct_conflicting</th>
+<th>RAMClustR_pct_no_anchor</th>
+<th>RAMClustR_pct_unassigned</th>
+<th>RAMClustR_pct_confirmed</th>
+<th>RAMClustR_pct_conflicting</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="font-weight: bold;">
-Tier1a
-</td>
-<td>
-129
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-95.3
-</td>
-<td>
-4.7
-</td>
-<td>
-0
-</td>
-<td>
-0.8
-</td>
-<td>
-63.6
-</td>
-<td>
-35.7
-</td>
+<tr class="odd">
+<td>Tier1a</td>
+<td>129</td>
+<td>0</td>
+<td>0</td>
+<td>95.3</td>
+<td>4.7</td>
+<td>0</td>
+<td>0.8</td>
+<td>63.6</td>
+<td>35.7</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1a_exp
-</td>
-<td>
-9
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-66.7
-</td>
-<td>
-33.3
-</td>
-<td>
-0
-</td>
-<td>
-11.1
-</td>
-<td>
-44.4
-</td>
-<td>
-44.4
-</td>
+<tr class="even">
+<td>Tier1a_exp</td>
+<td>9</td>
+<td>0</td>
+<td>0</td>
+<td>66.7</td>
+<td>33.3</td>
+<td>0</td>
+<td>11.1</td>
+<td>44.4</td>
+<td>44.4</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1b
-</td>
-<td>
-169
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-92.3
-</td>
-<td>
-7.7
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
-<td>
-73.4
-</td>
-<td>
-26.6
-</td>
+<tr class="odd">
+<td>Tier1b</td>
+<td>169</td>
+<td>0</td>
+<td>0</td>
+<td>92.3</td>
+<td>7.7</td>
+<td>0</td>
+<td>0.0</td>
+<td>73.4</td>
+<td>26.6</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1b_exp
-</td>
-<td>
-113
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-95.6
-</td>
-<td>
-4.4
-</td>
-<td>
-0
-</td>
-<td>
-0.9
-</td>
-<td>
-69.0
-</td>
-<td>
-30.1
-</td>
+<tr class="even">
+<td>Tier1b_exp</td>
+<td>113</td>
+<td>0</td>
+<td>0</td>
+<td>95.6</td>
+<td>4.4</td>
+<td>0</td>
+<td>0.9</td>
+<td>69.0</td>
+<td>30.1</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1c
-</td>
-<td>
-61
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-98.4
-</td>
-<td>
-1.6
-</td>
-<td>
-0
-</td>
-<td>
-1.6
-</td>
-<td>
-86.9
-</td>
-<td>
-11.5
-</td>
+<tr class="odd">
+<td>Tier1c</td>
+<td>61</td>
+<td>0</td>
+<td>0</td>
+<td>98.4</td>
+<td>1.6</td>
+<td>0</td>
+<td>1.6</td>
+<td>86.9</td>
+<td>11.5</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1c_exp
-</td>
-<td>
-5
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-80.0
-</td>
-<td>
-20.0
-</td>
-<td>
-0
-</td>
-<td>
-20.0
-</td>
-<td>
-40.0
-</td>
-<td>
-40.0
-</td>
+<tr class="even">
+<td>Tier1c_exp</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>80.0</td>
+<td>20.0</td>
+<td>0</td>
+<td>20.0</td>
+<td>40.0</td>
+<td>40.0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier1d
-</td>
-<td>
-49
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-91.8
-</td>
-<td>
-8.2
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
-<td>
-65.3
-</td>
-<td>
-34.7
-</td>
+<tr class="odd">
+<td>Tier1d</td>
+<td>49</td>
+<td>0</td>
+<td>0</td>
+<td>91.8</td>
+<td>8.2</td>
+<td>0</td>
+<td>0.0</td>
+<td>65.3</td>
+<td>34.7</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Tier2
-</td>
-<td>
-151
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-82.8
-</td>
-<td>
-17.2
-</td>
-<td>
-0
-</td>
-<td>
-0.0
-</td>
-<td>
-52.3
-</td>
-<td>
-47.7
-</td>
+<tr class="even">
+<td>Tier2</td>
+<td>151</td>
+<td>0</td>
+<td>0</td>
+<td>82.8</td>
+<td>17.2</td>
+<td>0</td>
+<td>0.0</td>
+<td>52.3</td>
+<td>47.7</td>
 </tr>
-<tr>
-<td style="font-weight: bold;font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-Total
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-686
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-91.4
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-8.6
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-0.7
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-66.2
-</td>
-<td style="font-weight: bold;background-color: rgba(240, 247, 255, 1) !important;">
-33.1
-</td>
+<tr class="odd">
+<td>Total</td>
+<td>686</td>
+<td>0</td>
+<td>0</td>
+<td>91.4</td>
+<td>8.6</td>
+<td>0</td>
+<td>0.7</td>
+<td>66.2</td>
+<td>33.1</td>
 </tr>
 </tbody>
 </table>
-</div>
 </div>
 <div class="section level3">
 <h3 id="single-compounds">Single compounds<a class="anchor" aria-label="anchor" href="#single-compounds"></a>
@@ -1633,405 +1101,172 @@ with the anchor, split from it, or left ungrouped.</p>
 <span><span class="fu">show_table</span><span class="op">(</span><span class="va">per_standard</span>,</span>
 <span>           caption <span class="op">=</span> <span class="st">"Reference features per standard and their status per tool"</span>,</span>
 <span>           scroll <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
-<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<caption>
-Reference features per standard and their status per tool
-</caption>
-<thead><tr>
-<th>
-Compound_name
-</th>
-<th>
-n_features
-</th>
-<th>
-CAMERA_confirmed
-</th>
-<th>
-CAMERA_conflicting
-</th>
-<th>
-CAMERA_unassigned
-</th>
-<th>
-RAMClustR_confirmed
-</th>
-<th>
-RAMClustR_conflicting
-</th>
-<th>
-RAMClustR_unassigned
-</th>
+<table class="table">
+<caption>Reference features per standard and their status per
+tool</caption>
+<colgroup>
+<col width="16%">
+<col width="7%">
+<col width="11%">
+<col width="12%">
+<col width="11%">
+<col width="13%">
+<col width="14%">
+<col width="13%">
+</colgroup>
+<thead><tr class="header">
+<th>Compound_name</th>
+<th>n_features</th>
+<th>CAMERA_confirmed</th>
+<th>CAMERA_conflicting</th>
+<th>CAMERA_unassigned</th>
+<th>RAMClustR_confirmed</th>
+<th>RAMClustR_conflicting</th>
+<th>RAMClustR_unassigned</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="font-weight: bold;">
-Naproxen
-</td>
-<td>
-113
-</td>
-<td>
-107
-</td>
-<td>
-6
-</td>
-<td>
-0
-</td>
-<td>
-102
-</td>
-<td>
-10
-</td>
-<td>
-1
-</td>
+<tr class="odd">
+<td>Naproxen</td>
+<td>113</td>
+<td>107</td>
+<td>6</td>
+<td>0</td>
+<td>102</td>
+<td>10</td>
+<td>1</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Indole-3-acetyl-L-valine
-</td>
-<td>
-86
-</td>
-<td>
-82
-</td>
-<td>
-4
-</td>
-<td>
-0
-</td>
-<td>
-56
-</td>
-<td>
-30
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Indole-3-acetyl-L-valine</td>
+<td>86</td>
+<td>82</td>
+<td>4</td>
+<td>0</td>
+<td>56</td>
+<td>30</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Trans-Ferulic acid
-</td>
-<td>
-75
-</td>
-<td>
-71
-</td>
-<td>
-4
-</td>
-<td>
-0
-</td>
-<td>
-14
-</td>
-<td>
-61
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Trans-Ferulic acid</td>
+<td>75</td>
+<td>71</td>
+<td>4</td>
+<td>0</td>
+<td>14</td>
+<td>61</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-2-Methoxybenzoic acid
-</td>
-<td>
-70
-</td>
-<td>
-70
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-40
-</td>
-<td>
-29
-</td>
-<td>
-1
-</td>
+<tr class="even">
+<td>2-Methoxybenzoic acid</td>
+<td>70</td>
+<td>70</td>
+<td>0</td>
+<td>0</td>
+<td>40</td>
+<td>29</td>
+<td>1</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-p-Coumaric acid
-</td>
-<td>
-59
-</td>
-<td>
-56
-</td>
-<td>
-3
-</td>
-<td>
-0
-</td>
-<td>
-57
-</td>
-<td>
-0
-</td>
-<td>
-2
-</td>
+<tr class="odd">
+<td>p-Coumaric acid</td>
+<td>59</td>
+<td>56</td>
+<td>3</td>
+<td>0</td>
+<td>57</td>
+<td>0</td>
+<td>2</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Phlorizin
-</td>
-<td>
-56
-</td>
-<td>
-38
-</td>
-<td>
-18
-</td>
-<td>
-0
-</td>
-<td>
-36
-</td>
-<td>
-20
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Phlorizin</td>
+<td>56</td>
+<td>38</td>
+<td>18</td>
+<td>0</td>
+<td>36</td>
+<td>20</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Indole-3-carboxaldehyde
-</td>
-<td>
-45
-</td>
-<td>
-45
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-43
-</td>
-<td>
-2
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Indole-3-carboxaldehyde</td>
+<td>45</td>
+<td>45</td>
+<td>0</td>
+<td>0</td>
+<td>43</td>
+<td>2</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Nortriptylin
-</td>
-<td>
-45
-</td>
-<td>
-45
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-40
-</td>
-<td>
-5
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Nortriptylin</td>
+<td>45</td>
+<td>45</td>
+<td>0</td>
+<td>0</td>
+<td>40</td>
+<td>5</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Rutin
-</td>
-<td>
-44
-</td>
-<td>
-21
-</td>
-<td>
-23
-</td>
-<td>
-0
-</td>
-<td>
-14
-</td>
-<td>
-29
-</td>
-<td>
-1
-</td>
+<tr class="odd">
+<td>Rutin</td>
+<td>44</td>
+<td>21</td>
+<td>23</td>
+<td>0</td>
+<td>14</td>
+<td>29</td>
+<td>1</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Novobiocin
-</td>
-<td>
-39
-</td>
-<td>
-38
-</td>
-<td>
-1
-</td>
-<td>
-0
-</td>
-<td>
-21
-</td>
-<td>
-18
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Novobiocin</td>
+<td>39</td>
+<td>38</td>
+<td>1</td>
+<td>0</td>
+<td>21</td>
+<td>18</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-3-Indoleacetonitrile
-</td>
-<td>
-24
-</td>
-<td>
-24
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-10
-</td>
-<td>
-14
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>3-Indoleacetonitrile</td>
+<td>24</td>
+<td>24</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>14</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Biochanin A
-</td>
-<td>
-18
-</td>
-<td>
-18
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-9
-</td>
-<td>
-9
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Biochanin A</td>
+<td>18</td>
+<td>18</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+<td>9</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Trimetoprim
-</td>
-<td>
-7
-</td>
-<td>
-7
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-7
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="odd">
+<td>Trimetoprim</td>
+<td>7</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
 </tr>
-<tr>
-<td style="font-weight: bold;">
-Kinetin
-</td>
-<td>
-5
-</td>
-<td>
-5
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
-<td>
-5
-</td>
-<td>
-0
-</td>
-<td>
-0
-</td>
+<tr class="even">
+<td>Kinetin</td>
+<td>5</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
 </tr>
 </tbody>
 </table>
-</div>
 <div class="sourceCode" id="cb25"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/write.table.html" class="external-link">write.csv</a></span><span class="op">(</span><span class="va">feature_overview</span>, <span class="st">"StM14_feature_overview.csv"</span>, row.names <span class="op">=</span> <span class="cn">FALSE</span>, na <span class="op">=</span> <span class="st">""</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/write.table.html" class="external-link">write.csv</a></span><span class="op">(</span><span class="va">per_standard</span>,     <span class="st">"StM14_per_standard.csv"</span>,     row.names <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
@@ -2045,66 +1280,42 @@ Kinetin
 compound’s expected group. Every reference compound has an anchor by
 construction. Each reference feature gets the first status that applies,
 in this order:</p>
-<table class="table table table-striped table-hover table-condensed" style="width: auto !important; ">
-<thead><tr>
-<th style="text-align:left;">
-Status
-</th>
-<th style="text-align:left;">
-Meaning
-</th>
+<table class="table">
+<colgroup>
+<col width="22%">
+<col width="77%">
+</colgroup>
+<thead><tr class="header">
+<th align="left">Status</th>
+<th align="left">Meaning</th>
 </tr></thead>
 <tbody>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-unassigned (no-anchor)
-</td>
-<td style="text-align:left;">
-The tool did not group the compound’s anchor; none of its features can
-be evaluated
-</td>
+<tr class="odd">
+<td align="left">Ref-unassigned (no-anchor)</td>
+<td align="left">The tool did not group the compound’s anchor; none of
+its features can be evaluated</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-unassigned
-</td>
-<td style="text-align:left;">
-The anchor is grouped, this feature is not
-</td>
+<tr class="even">
+<td align="left">Ref-unassigned</td>
+<td align="left">The anchor is grouped, this feature is not</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-confirmed
-</td>
-<td style="text-align:left;">
-Same group as its compound’s anchor
-</td>
+<tr class="odd">
+<td align="left">Ref-confirmed</td>
+<td align="left">Same group as its compound’s anchor</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-conflicting
-</td>
-<td style="text-align:left;">
-Different group than its compound’s anchor
-</td>
+<tr class="even">
+<td align="left">Ref-conflicting</td>
+<td align="left">Different group than its compound’s anchor</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-unmatched, co-grouped
-</td>
-<td style="text-align:left;">
-Feature outside the reference set, in a group with a compound anchor
-(possible over-grouping)
-</td>
+<tr class="odd">
+<td align="left">Ref-unmatched, co-grouped</td>
+<td align="left">Feature outside the reference set, in a group with a
+compound anchor (possible over-grouping)</td>
 </tr>
-<tr>
-<td style="text-align:left;font-weight: bold;">
-Ref-unmatched, unrelated
-</td>
-<td style="text-align:left;">
-Feature outside the reference set, in a group without an anchor, or in
-no group
-</td>
+<tr class="even">
+<td align="left">Ref-unmatched, unrelated</td>
+<td align="left">Feature outside the reference set, in a group without
+an anchor, or in no group</td>
 </tr>
 </tbody>
 </table>
@@ -2180,19 +1391,16 @@ GitHub repository.</p>
 </h2>
 <div class="sourceCode" id="cb29"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/sessionInfo.html" class="external-link">sessionInfo</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## R version 4.6.1 (2026-06-24 ucrt)</span></span>
-<span><span class="co">## Platform: x86_64-w64-mingw32/x64</span></span>
-<span><span class="co">## Running under: Windows 11 x64 (build 26100)</span></span>
+<pre><code><span><span class="co">## R version 4.6.1 (2026-06-24)</span></span>
+<span><span class="co">## Platform: aarch64-apple-darwin23</span></span>
+<span><span class="co">## Running under: macOS Tahoe 26.6</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## Matrix products: default</span></span>
-<span><span class="co">##   LAPACK version 3.12.1</span></span>
+<span><span class="co">## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib </span></span>
+<span><span class="co">## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## locale:</span></span>
-<span><span class="co">## [1] LC_COLLATE=English_United States.utf8 </span></span>
-<span><span class="co">## [2] LC_CTYPE=English_United States.utf8   </span></span>
-<span><span class="co">## [3] LC_MONETARY=English_United States.utf8</span></span>
-<span><span class="co">## [4] LC_NUMERIC=C                          </span></span>
-<span><span class="co">## [5] LC_TIME=English_United States.utf8    </span></span>
+<span><span class="co">## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## time zone: Europe/Berlin</span></span>
 <span><span class="co">## tzcode source: internal</span></span>
@@ -2201,14 +1409,14 @@ GitHub repository.</p>
 <span><span class="co">## [1] stats     graphics  grDevices utils     datasets  methods   base     </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## other attached packages:</span></span>
-<span><span class="co">## [1] dplyr_1.2.1         MS1Match_0.0.0.9000</span></span>
+<span><span class="co">## [1] dplyr_1.2.1    MS1Match_1.0.0</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## loaded via a namespace (and not attached):</span></span>
 <span><span class="co">##   [1] DBI_1.3.0                   rlang_1.3.0                </span></span>
 <span><span class="co">##   [3] magrittr_2.0.5              clue_0.3-68                </span></span>
 <span><span class="co">##   [5] MassSpecWavelet_1.78.2      otel_0.2.0                 </span></span>
 <span><span class="co">##   [7] matrixStats_1.5.0           compiler_4.6.1             </span></span>
-<span><span class="co">##   [9] PTMods_1.0.0                systemfonts_1.3.2          </span></span>
+<span><span class="co">##   [9] PTMods_1.0.0                systemfonts_1.3.5          </span></span>
 <span><span class="co">##  [11] vctrs_0.7.3                 reshape2_1.4.5             </span></span>
 <span><span class="co">##  [13] stringr_1.6.0               ProtGenerics_1.44.0        </span></span>
 <span><span class="co">##  [15] crayon_1.5.3                pkgconfig_2.0.3            </span></span>
@@ -2237,34 +1445,32 @@ GitHub repository.</p>
 <span><span class="co">##  [61] withr_3.0.3                 Biobase_2.72.0             </span></span>
 <span><span class="co">##  [63] S7_0.2.2                    evaluate_1.0.5             </span></span>
 <span><span class="co">##  [65] desc_1.4.3                  Spectra_1.22.2             </span></span>
-<span><span class="co">##  [67] xml2_1.5.2                  pillar_1.11.1              </span></span>
-<span><span class="co">##  [69] affyio_1.82.0               BiocManager_1.30.27        </span></span>
-<span><span class="co">##  [71] MatrixGenerics_1.24.0       foreach_1.5.2              </span></span>
-<span><span class="co">##  [73] stats4_4.6.1                MSnbase_2.38.1             </span></span>
-<span><span class="co">##  [75] MALDIquant_1.22.3           ncdf4_1.24                 </span></span>
-<span><span class="co">##  [77] generics_0.1.4              hms_1.1.4                  </span></span>
-<span><span class="co">##  [79] S4Vectors_0.50.3            ggplot2_4.0.3              </span></span>
-<span><span class="co">##  [81] scales_1.4.0                MsExperiment_1.14.0        </span></span>
-<span><span class="co">##  [83] glue_1.8.1                  MsFeatures_1.20.0          </span></span>
-<span><span class="co">##  [85] lazyeval_0.2.3              tools_4.6.1                </span></span>
-<span><span class="co">##  [87] mzID_1.50.0                 data.table_1.18.6.1        </span></span>
-<span><span class="co">##  [89] QFeatures_1.22.0            vsn_3.80.0                 </span></span>
-<span><span class="co">##  [91] mzR_2.46.0                  enviPat_2.8                </span></span>
-<span><span class="co">##  [93] fs_2.1.0                    XML_3.99-0.25              </span></span>
-<span><span class="co">##  [95] grid_4.6.1                  impute_1.86.0              </span></span>
-<span><span class="co">##  [97] tidyr_1.3.2                 MsCoreUtils_1.24.0         </span></span>
-<span><span class="co">##  [99] patchwork_1.3.2             PSMatch_1.16.0             </span></span>
-<span><span class="co">## [101] cli_3.6.6                   kableExtra_1.4.1           </span></span>
-<span><span class="co">## [103] textshaping_1.0.5           viridisLite_0.4.3          </span></span>
-<span><span class="co">## [105] S4Arrays_1.12.1             svglite_2.2.2              </span></span>
-<span><span class="co">## [107] AnnotationFilter_1.36.0     pcaMethods_2.4.0           </span></span>
-<span><span class="co">## [109] gtable_0.3.6                sass_0.4.10                </span></span>
-<span><span class="co">## [111] digest_0.6.39               progressr_1.1.0            </span></span>
-<span><span class="co">## [113] BiocGenerics_0.58.1         SparseArray_1.12.3         </span></span>
-<span><span class="co">## [115] ggrepel_0.9.8               htmlwidgets_1.6.4          </span></span>
-<span><span class="co">## [117] farver_2.1.2                htmltools_0.5.9            </span></span>
-<span><span class="co">## [119] pkgdown_2.2.1               lifecycle_1.0.5            </span></span>
-<span><span class="co">## [121] statmod_1.5.2               MASS_7.3-66</span></span></code></pre>
+<span><span class="co">##  [67] pillar_1.11.1               affyio_1.82.0              </span></span>
+<span><span class="co">##  [69] BiocManager_1.30.27         MatrixGenerics_1.24.0      </span></span>
+<span><span class="co">##  [71] foreach_1.5.2               stats4_4.6.1               </span></span>
+<span><span class="co">##  [73] MSnbase_2.38.0              MALDIquant_1.22.3          </span></span>
+<span><span class="co">##  [75] ncdf4_1.24                  generics_0.1.4             </span></span>
+<span><span class="co">##  [77] hms_1.1.4                   S4Vectors_0.50.3           </span></span>
+<span><span class="co">##  [79] ggplot2_4.0.3               scales_1.4.0               </span></span>
+<span><span class="co">##  [81] MsExperiment_1.14.0         glue_1.8.1                 </span></span>
+<span><span class="co">##  [83] MsFeatures_1.20.0           lazyeval_0.2.3             </span></span>
+<span><span class="co">##  [85] tools_4.6.1                 mzID_1.50.0                </span></span>
+<span><span class="co">##  [87] data.table_1.18.6.1         QFeatures_1.22.0           </span></span>
+<span><span class="co">##  [89] vsn_3.80.0                  mzR_2.46.0                 </span></span>
+<span><span class="co">##  [91] enviPat_2.8                 fs_2.1.0                   </span></span>
+<span><span class="co">##  [93] XML_3.99-0.25               grid_4.6.1                 </span></span>
+<span><span class="co">##  [95] impute_1.86.0               tidyr_1.3.2                </span></span>
+<span><span class="co">##  [97] MsCoreUtils_1.24.0          patchwork_1.3.2            </span></span>
+<span><span class="co">##  [99] PSMatch_1.16.0              cli_3.6.6                  </span></span>
+<span><span class="co">## [101] textshaping_1.1.0           S4Arrays_1.12.1            </span></span>
+<span><span class="co">## [103] AnnotationFilter_1.36.0     pcaMethods_2.4.0           </span></span>
+<span><span class="co">## [105] gtable_0.3.6                sass_0.4.10                </span></span>
+<span><span class="co">## [107] digest_0.6.39               progressr_1.1.0            </span></span>
+<span><span class="co">## [109] BiocGenerics_0.58.1         SparseArray_1.12.3         </span></span>
+<span><span class="co">## [111] ggrepel_0.9.8               htmlwidgets_1.6.4          </span></span>
+<span><span class="co">## [113] farver_2.1.2                htmltools_0.5.9            </span></span>
+<span><span class="co">## [115] pkgdown_2.2.1               lifecycle_1.0.5            </span></span>
+<span><span class="co">## [117] statmod_1.5.2               MASS_7.3-66</span></span></code></pre>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>

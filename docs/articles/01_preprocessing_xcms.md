@@ -233,19 +233,16 @@ use:
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24 ucrt)
-    ## Platform: x86_64-w64-mingw32/x64
-    ## Running under: Windows 11 x64 (build 26100)
+    ## R version 4.6.1 (2026-06-24)
+    ## Platform: aarch64-apple-darwin23
+    ## Running under: macOS Tahoe 26.6
     ## 
     ## Matrix products: default
-    ##   LAPACK version 3.12.1
+    ## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+    ## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
     ## 
     ## locale:
-    ## [1] LC_COLLATE=English_United States.utf8 
-    ## [2] LC_CTYPE=English_United States.utf8   
-    ## [3] LC_MONETARY=English_United States.utf8
-    ## [4] LC_NUMERIC=C                          
-    ## [5] LC_TIME=English_United States.utf8    
+    ## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
     ## 
     ## time zone: Europe/Berlin
     ## tzcode source: internal
@@ -254,13 +251,10 @@ sessionInfo()
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] vctrs_0.7.3        svglite_2.2.2      cli_3.6.6          knitr_1.52        
-    ##  [5] rlang_1.3.0        xfun_0.62          stringi_1.8.9      otel_0.2.0        
-    ##  [9] textshaping_1.0.5  jsonlite_2.0.0     glue_1.8.1         htmltools_0.5.9   
-    ## [13] ragg_1.5.2         sass_0.4.10        scales_1.4.0       rmarkdown_2.32    
-    ## [17] evaluate_1.0.5     jquerylib_0.1.4    kableExtra_1.4.1   fastmap_1.2.0     
-    ## [21] yaml_2.3.12        lifecycle_1.0.5    stringr_1.6.0      compiler_4.6.1    
-    ## [25] RColorBrewer_1.1-3 fs_2.1.0           htmlwidgets_1.6.4  rstudioapi_0.19.0 
-    ## [29] farver_2.1.2       systemfonts_1.3.2  digest_0.6.39      viridisLite_0.4.3 
-    ## [33] R6_2.6.1           magrittr_2.0.5     bslib_0.12.0       tools_4.6.1       
-    ## [37] xml2_1.5.2         pkgdown_2.2.1      cachem_1.1.0       desc_1.4.3
+    ##  [1] digest_0.6.39     desc_1.4.3        R6_2.6.1          fastmap_1.2.0    
+    ##  [5] xfun_0.62         cachem_1.1.0      knitr_1.52        htmltools_0.5.9  
+    ##  [9] rmarkdown_2.32    lifecycle_1.0.5   cli_3.6.6         sass_0.4.10      
+    ## [13] pkgdown_2.2.1     textshaping_1.1.0 jquerylib_0.1.4   systemfonts_1.3.5
+    ## [17] compiler_4.6.1    rstudioapi_0.19.0 tools_4.6.1       ragg_1.5.2       
+    ## [21] bslib_0.12.0      evaluate_1.0.5    yaml_2.3.12       otel_0.2.0       
+    ## [25] jsonlite_2.0.0    htmlwidgets_1.6.4 rlang_1.3.0       fs_2.1.0

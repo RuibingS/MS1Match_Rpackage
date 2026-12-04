@@ -734,7 +734,7 @@ print(per_cpd,    row.names = FALSE)
     ##                 Phlorizin      52       12       22            8        3
     ##           p-Coumaric acid      48       13       11            2       12
     ##     2-Methoxybenzoic acid      46       17       12            9        0
-    ##                     Rutin      42        6       14            3        4
+    ##                     Rutin      43        6       14            3        4
     ##                Novobiocin      39        8       15            2        2
     ##              Nortriptylin      33        1        8            6        7
     ##   Indole-3-carboxaldehyde      28        8        8            3        2
@@ -749,7 +749,7 @@ print(per_cpd,    row.names = FALSE)
     ##              0             7       23.1       42.3           15.4        5.8
     ##              0            10       27.1       22.9            4.2       25.0
     ##              2             6       37.0       26.1           19.6        0.0
-    ##             12             3       14.3       33.3            7.1        9.5
+    ##             12             4       14.0       32.6            7.0        9.3
     ##              5             7       20.5       38.5            5.1        5.1
     ##              5             6        3.0       24.2           18.2       21.2
     ##              1             6       28.6       28.6           10.7        7.1
@@ -764,7 +764,7 @@ print(per_cpd,    row.names = FALSE)
     ##              0.0            13.5
     ##              0.0            20.8
     ##              4.3            13.0
-    ##             28.6             7.1
+    ##             27.9             9.3
     ##             12.8            17.9
     ##             15.2            18.2
     ##              3.6            21.4
@@ -791,13 +791,13 @@ print(per_cpd_p2, row.names = FALSE)
     ##  Indole-3-acetyl-L-valine      21            3           18                0
     ##   Indole-3-carboxaldehyde      17            1           15                1
     ##                  Naproxen      17            0           17                0
-    ##        Trans-Ferulic acid      15            0           15                0
+    ##        Trans-Ferulic acid      14            0           14                0
     ##              Nortriptylin      12            2           10                0
     ##           p-Coumaric acid      11            0           10                1
     ##                 Phlorizin       4            0            4                0
     ##      3-Indoleacetonitrile       2            0            2                0
-    ##                     Rutin       2            0            2                0
     ##               Biochanin A       1            0            0                1
+    ##                     Rutin       1            0            1                0
     ##               Trimetoprim       1            0            0                1
     ##  n_Tier1d_exp pct_Tier1a_exp pct_Tier1b_exp pct_Tier1c_MS2_exp pct_Tier1d_exp
     ##             0           12.5           83.3                4.2              0
@@ -809,8 +809,8 @@ print(per_cpd_p2, row.names = FALSE)
     ##             0            0.0           90.9                9.1              0
     ##             0            0.0          100.0                0.0              0
     ##             0            0.0          100.0                0.0              0
-    ##             0            0.0          100.0                0.0              0
     ##             0            0.0            0.0              100.0              0
+    ##             0            0.0          100.0                0.0              0
     ##             0            0.0            0.0              100.0              0
 
 ## 7. Exporting the figure
@@ -942,7 +942,7 @@ per_cpd
     ## 4                 Phlorizin      52       12       22            8        3
     ## 5           p-Coumaric acid      48       13       11            2       12
     ## 6     2-Methoxybenzoic acid      46       17       12            9        0
-    ## 7                     Rutin      42        6       14            3        4
+    ## 7                     Rutin      43        6       14            3        4
     ## 8                Novobiocin      39        8       15            2        2
     ## 9              Nortriptylin      33        1        8            6        7
     ## 10  Indole-3-carboxaldehyde      28        8        8            3        2
@@ -957,7 +957,7 @@ per_cpd
     ## 4              0             7       23.1       42.3           15.4        5.8
     ## 5              0            10       27.1       22.9            4.2       25.0
     ## 6              2             6       37.0       26.1           19.6        0.0
-    ## 7             12             3       14.3       33.3            7.1        9.5
+    ## 7             12             4       14.0       32.6            7.0        9.3
     ## 8              5             7       20.5       38.5            5.1        5.1
     ## 9              5             6        3.0       24.2           18.2       21.2
     ## 10             1             6       28.6       28.6           10.7        7.1
@@ -972,7 +972,7 @@ per_cpd
     ## 4              0.0            13.5
     ## 5              0.0            20.8
     ## 6              4.3            13.0
-    ## 7             28.6             7.1
+    ## 7             27.9             9.3
     ## 8             12.8            17.9
     ## 9             15.2            18.2
     ## 10             3.6            21.4
@@ -991,13 +991,13 @@ per_cpd_p2
     ## 2  Indole-3-acetyl-L-valine      21            3           18                0
     ## 3   Indole-3-carboxaldehyde      17            1           15                1
     ## 4                  Naproxen      17            0           17                0
-    ## 5        Trans-Ferulic acid      15            0           15                0
+    ## 5        Trans-Ferulic acid      14            0           14                0
     ## 6              Nortriptylin      12            2           10                0
     ## 7           p-Coumaric acid      11            0           10                1
     ## 8                 Phlorizin       4            0            4                0
     ## 9      3-Indoleacetonitrile       2            0            2                0
-    ## 10                    Rutin       2            0            2                0
-    ## 11              Biochanin A       1            0            0                1
+    ## 10              Biochanin A       1            0            0                1
+    ## 11                    Rutin       1            0            1                0
     ## 12              Trimetoprim       1            0            0                1
     ##    n_Tier1d_exp pct_Tier1a_exp pct_Tier1b_exp pct_Tier1c_MS2_exp pct_Tier1d_exp
     ## 1             0           12.5           83.3                4.2              0
@@ -1009,8 +1009,8 @@ per_cpd_p2
     ## 7             0            0.0           90.9                9.1              0
     ## 8             0            0.0          100.0                0.0              0
     ## 9             0            0.0          100.0                0.0              0
-    ## 10            0            0.0          100.0                0.0              0
-    ## 11            0            0.0            0.0              100.0              0
+    ## 10            0            0.0            0.0              100.0              0
+    ## 11            0            0.0          100.0                0.0              0
     ## 12            0            0.0            0.0              100.0              0
 
 ------------------------------------------------------------------------
@@ -1022,19 +1022,16 @@ per_cpd_p2
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24 ucrt)
-    ## Platform: x86_64-w64-mingw32/x64
-    ## Running under: Windows 11 x64 (build 26100)
+    ## R version 4.6.1 (2026-06-24)
+    ## Platform: aarch64-apple-darwin23
+    ## Running under: macOS Tahoe 26.6
     ## 
     ## Matrix products: default
-    ##   LAPACK version 3.12.1
+    ## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+    ## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
     ## 
     ## locale:
-    ## [1] LC_COLLATE=English_United States.utf8 
-    ## [2] LC_CTYPE=English_United States.utf8   
-    ## [3] LC_MONETARY=English_United States.utf8
-    ## [4] LC_NUMERIC=C                          
-    ## [5] LC_TIME=English_United States.utf8    
+    ## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
     ## 
     ## time zone: Europe/Berlin
     ## tzcode source: internal
@@ -1048,14 +1045,14 @@ sessionInfo()
     ##  [4] MsBackendMgf_1.20.1 Spectra_1.22.2      S4Vectors_0.50.3   
     ##  [7] BiocGenerics_0.58.1 generics_0.1.4      MsExperiment_1.14.0
     ## [10] ProtGenerics_1.44.0 xcms_4.10.1         BiocParallel_1.46.0
-    ## [13] MS1Match_0.0.0.9000
+    ## [13] MS1Match_1.0.0     
     ## 
     ## loaded via a namespace (and not attached):
     ##   [1] DBI_1.3.0                   rlang_1.3.0                
     ##   [3] magrittr_2.0.5              clue_0.3-68                
     ##   [5] MassSpecWavelet_1.78.2      otel_0.2.0                 
     ##   [7] matrixStats_1.5.0           compiler_4.6.1             
-    ##   [9] PTMods_1.0.0                systemfonts_1.3.2          
+    ##   [9] PTMods_1.0.0                systemfonts_1.3.5          
     ##  [11] vctrs_0.7.3                 reshape2_1.4.5             
     ##  [13] stringr_1.6.0               crayon_1.5.3               
     ##  [15] pkgconfig_2.0.3             MetaboCoreUtils_1.20.1     
@@ -1084,7 +1081,7 @@ sessionInfo()
     ##  [61] desc_1.4.3                  pillar_1.11.1              
     ##  [63] affyio_1.82.0               BiocManager_1.30.27        
     ##  [65] MatrixGenerics_1.24.0       foreach_1.5.2              
-    ##  [67] MSnbase_2.38.1              MALDIquant_1.22.3          
+    ##  [67] MSnbase_2.38.0              MALDIquant_1.22.3          
     ##  [69] ncdf4_1.24                  hms_1.1.4                  
     ##  [71] scales_1.4.0                glue_1.8.1                 
     ##  [73] MsFeatures_1.20.0           lazyeval_0.2.3             
@@ -1096,7 +1093,7 @@ sessionInfo()
     ##  [85] impute_1.86.0               tidyr_1.3.2                
     ##  [87] MsCoreUtils_1.24.0          patchwork_1.3.2            
     ##  [89] PSMatch_1.16.0              cli_3.6.6                  
-    ##  [91] textshaping_1.0.5           S4Arrays_1.12.1            
+    ##  [91] textshaping_1.1.0           S4Arrays_1.12.1            
     ##  [93] AnnotationFilter_1.36.0     pcaMethods_2.4.0           
     ##  [95] gtable_0.3.6                sass_0.4.10                
     ##  [97] digest_0.6.39               progressr_1.1.0            

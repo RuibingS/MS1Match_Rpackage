@@ -175,9 +175,9 @@ anno_result$export_feature_compound_summary %>%
     ## 1 Tier1a_AnnoMatch     Phase1             110
     ## 2 Tier1a_exp_AnnoMatch Phase2               8
     ## 3 Tier1b_Isotope       Phase1              15
-    ## 4 Tier1b_exp_Isotope   Phase2              11
-    ## 5 Tier1d_NeutralLoss   Phase1              53
-    ## 6 Tier2_Unexplained    Phase1             125
+    ## 4 Tier1b_exp_Isotope   Phase2              16
+    ## 5 Tier1d_NeutralLoss   Phase1              52
+    ## 6 Tier2_Unexplained    Phase1             121
 
 ## 4. Save the result
 
@@ -224,33 +224,33 @@ do.call(compare_grouping, unname(evals))
     ## 1     Tier1a   110                       0.9                        2.7
     ## 2 Tier1a_exp     8                       0.0                       25.0
     ## 3     Tier1b    15                       0.0                       20.0
-    ## 4 Tier1b_exp    11                       0.0                       18.2
-    ## 5     Tier1d    53                       0.0                        1.9
-    ## 6      Tier2   125                       0.0                        8.0
+    ## 4 Tier1b_exp    16                       0.0                       12.5
+    ## 5     Tier1d    52                       0.0                        1.9
+    ## 6      Tier2   121                       0.0                        8.3
     ## 7      Total   322                       0.3                        6.5
     ##   MZmine_corr_pct_confirmed MZmine_corr_pct_conflicting
     ## 1                      92.7                         3.6
     ## 2                      12.5                        62.5
     ## 3                      66.7                        13.3
-    ## 4                      54.5                        27.3
+    ## 4                      68.8                        18.8
     ## 5                      98.1                         0.0
-    ## 6                      84.0                         8.0
+    ## 6                      83.5                         8.3
     ## 7                      85.7                         7.5
     ##   MZmine_IIN_pct_no_anchor MZmine_IIN_pct_unassigned MZmine_IIN_pct_confirmed
     ## 1                     10.9                      47.3                     38.2
     ## 2                     12.5                      87.5                      0.0
     ## 3                     40.0                      60.0                      0.0
-    ## 4                     27.3                      63.6                      0.0
-    ## 5                     34.0                      62.3                      0.0
-    ## 6                     16.8                      78.4                      0.0
+    ## 4                     18.8                      75.0                      0.0
+    ## 5                     34.6                      61.5                      0.0
+    ## 6                     17.4                      77.7                      0.0
     ## 7                     18.9                      64.0                     13.0
     ##   MZmine_IIN_pct_conflicting
     ## 1                        3.6
     ## 2                        0.0
     ## 3                        0.0
-    ## 4                        9.1
+    ## 4                        6.2
     ## 5                        3.8
-    ## 6                        4.8
+    ## 6                        5.0
     ## 7                        4.0
 
 Two things to keep in mind:
@@ -457,19 +457,16 @@ run the in-source fragment step as in vignette 2a, Sections 2 and 4.
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24 ucrt)
-    ## Platform: x86_64-w64-mingw32/x64
-    ## Running under: Windows 11 x64 (build 26100)
+    ## R version 4.6.1 (2026-06-24)
+    ## Platform: aarch64-apple-darwin23
+    ## Running under: macOS Tahoe 26.6
     ## 
     ## Matrix products: default
-    ##   LAPACK version 3.12.1
+    ## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+    ## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
     ## 
     ## locale:
-    ## [1] LC_COLLATE=English_United States.utf8 
-    ## [2] LC_CTYPE=English_United States.utf8   
-    ## [3] LC_MONETARY=English_United States.utf8
-    ## [4] LC_NUMERIC=C                          
-    ## [5] LC_TIME=English_United States.utf8    
+    ## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
     ## 
     ## time zone: Europe/Berlin
     ## tzcode source: internal
@@ -478,14 +475,14 @@ sessionInfo()
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] dplyr_1.2.1         BiocParallel_1.46.0 MS1Match_0.0.0.9000
+    ## [1] dplyr_1.2.1         BiocParallel_1.46.0 MS1Match_1.0.0     
     ## 
     ## loaded via a namespace (and not attached):
     ##   [1] DBI_1.3.0                   rlang_1.3.0                
     ##   [3] magrittr_2.0.5              clue_0.3-68                
     ##   [5] MassSpecWavelet_1.78.2      otel_0.2.0                 
     ##   [7] matrixStats_1.5.0           compiler_4.6.1             
-    ##   [9] PTMods_1.0.0                systemfonts_1.3.2          
+    ##   [9] PTMods_1.0.0                systemfonts_1.3.5          
     ##  [11] vctrs_0.7.3                 reshape2_1.4.5             
     ##  [13] stringr_1.6.0               ProtGenerics_1.44.0        
     ##  [15] crayon_1.5.3                pkgconfig_2.0.3            
@@ -516,7 +513,7 @@ sessionInfo()
     ##  [65] Spectra_1.22.2              pillar_1.11.1              
     ##  [67] affyio_1.82.0               BiocManager_1.30.27        
     ##  [69] MatrixGenerics_1.24.0       foreach_1.5.2              
-    ##  [71] stats4_4.6.1                MSnbase_2.38.1             
+    ##  [71] stats4_4.6.1                MSnbase_2.38.0             
     ##  [73] MALDIquant_1.22.3           ncdf4_1.24                 
     ##  [75] generics_0.1.4              hms_1.1.4                  
     ##  [77] S4Vectors_0.50.3            ggplot2_4.0.3              
@@ -530,7 +527,7 @@ sessionInfo()
     ##  [93] grid_4.6.1                  impute_1.86.0              
     ##  [95] tidyr_1.3.2                 MsCoreUtils_1.24.0         
     ##  [97] patchwork_1.3.2             PSMatch_1.16.0             
-    ##  [99] cli_3.6.6                   textshaping_1.0.5          
+    ##  [99] cli_3.6.6                   textshaping_1.1.0          
     ## [101] S4Arrays_1.12.1             AnnotationFilter_1.36.0    
     ## [103] pcaMethods_2.4.0            gtable_0.3.6               
     ## [105] sass_0.4.10                 digest_0.6.39              

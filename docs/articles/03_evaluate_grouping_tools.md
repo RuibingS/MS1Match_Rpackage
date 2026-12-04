@@ -102,9 +102,8 @@ Pick the subsection that matches your tool.
 
 ### CAMERA
 
-Use the peak list from
-[`CAMERA::getPeaklist()`](https://rdrr.io/pkg/CAMERA/man/getPeaklist-methods.html).
-If it has no `feature_name` column,
+Use the peak list from `CAMERA::getPeaklist()`. If it has no
+`feature_name` column,
 [`camera_to_grouping()`](https://ruibings.github.io/MS1Match_Rpackage/reference/camera_to_grouping.md)
 creates xcms-style ids from the row order. To be explicit, pass
 `feature_names = rownames(featureDefinitions(xdata))`.
@@ -127,9 +126,8 @@ head(grouping_camera)
 
 ### RAMClustR
 
-Pass the object returned by
-[`RAMClustR::ramclustR()`](https://rdrr.io/pkg/RAMClustR/man/ramclustR.html).
-Features RAMClustR did not cluster (`featclus = 0`) get `group = NA`.
+Pass the object returned by `RAMClustR::ramclustR()`. Features RAMClustR
+did not cluster (`featclus = 0`) get `group = NA`.
 
 ``` r
 
@@ -395,8 +393,7 @@ show_table(eval_camera$benchmark,
 | Tier2 | 151 | 151 | 100 | 125 | 82.8 | 26 | 17.2 | 0 | 0 | 0 | 0 | 0 |
 | Total | 686 | 686 | 100 | 627 | 91.4 | 59 | 8.6 | 0 | 0 | 0 | 0 | 0 |
 
-CAMERA: tier-stratified benchmark (StM14) {.table .table .table-striped
-.table-hover .table-condensed style="width: auto !important; "}
+CAMERA: tier-stratified benchmark (StM14) {.table style="width:100%;"}
 
 ### Status over all features
 
@@ -416,9 +413,7 @@ show_table(eval_camera$status_counts,
 | Ref-unmatched, co-grouped  | 118  | 4.7  |
 | Ref-unmatched, unrelated   | 1715 | 68.1 |
 
-CAMERA: reference-relative status of all features {.table .table
-.table-striped .table-hover .table-condensed
-style="width: auto !important; "}
+CAMERA: reference-relative status of all features {.table}
 
 ### Comparing tools
 
@@ -441,8 +436,7 @@ show_table(do.call(compare_grouping, unname(evals)),
 | Tier2 | 151 | 0 | 0 | 82.8 | 17.2 | 0 | 0.0 | 52.3 | 47.7 |
 | Total | 686 | 0 | 0 | 91.4 | 8.6 | 0 | 0.7 | 66.2 | 33.1 |
 
-Status (%) per tier and tool {.table .table .table-striped .table-hover
-.table-condensed style="width: auto !important; "}
+Status (%) per tier and tool {.table}
 
 ### Single compounds
 
@@ -720,9 +714,7 @@ show_table(per_standard,
 | Trimetoprim | 7 | 7 | 0 | 0 | 7 | 0 | 0 |
 | Kinetin | 5 | 5 | 0 | 0 | 5 | 0 | 0 |
 
-Reference features per standard and their status per tool {.table .table
-.table-striped .table-hover .table-condensed
-style="width: auto !important; "}
+Reference features per standard and their status per tool {.table}
 
 ``` r
 
@@ -831,19 +823,16 @@ repository.
 sessionInfo()
 ```
 
-    ## R version 4.6.1 (2026-06-24 ucrt)
-    ## Platform: x86_64-w64-mingw32/x64
-    ## Running under: Windows 11 x64 (build 26100)
+    ## R version 4.6.1 (2026-06-24)
+    ## Platform: aarch64-apple-darwin23
+    ## Running under: macOS Tahoe 26.6
     ## 
     ## Matrix products: default
-    ##   LAPACK version 3.12.1
+    ## BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+    ## LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
     ## 
     ## locale:
-    ## [1] LC_COLLATE=English_United States.utf8 
-    ## [2] LC_CTYPE=English_United States.utf8   
-    ## [3] LC_MONETARY=English_United States.utf8
-    ## [4] LC_NUMERIC=C                          
-    ## [5] LC_TIME=English_United States.utf8    
+    ## [1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
     ## 
     ## time zone: Europe/Berlin
     ## tzcode source: internal
@@ -852,14 +841,14 @@ sessionInfo()
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] dplyr_1.2.1         MS1Match_0.0.0.9000
+    ## [1] dplyr_1.2.1    MS1Match_1.0.0
     ## 
     ## loaded via a namespace (and not attached):
     ##   [1] DBI_1.3.0                   rlang_1.3.0                
     ##   [3] magrittr_2.0.5              clue_0.3-68                
     ##   [5] MassSpecWavelet_1.78.2      otel_0.2.0                 
     ##   [7] matrixStats_1.5.0           compiler_4.6.1             
-    ##   [9] PTMods_1.0.0                systemfonts_1.3.2          
+    ##   [9] PTMods_1.0.0                systemfonts_1.3.5          
     ##  [11] vctrs_0.7.3                 reshape2_1.4.5             
     ##  [13] stringr_1.6.0               ProtGenerics_1.44.0        
     ##  [15] crayon_1.5.3                pkgconfig_2.0.3            
@@ -888,31 +877,29 @@ sessionInfo()
     ##  [61] withr_3.0.3                 Biobase_2.72.0             
     ##  [63] S7_0.2.2                    evaluate_1.0.5             
     ##  [65] desc_1.4.3                  Spectra_1.22.2             
-    ##  [67] xml2_1.5.2                  pillar_1.11.1              
-    ##  [69] affyio_1.82.0               BiocManager_1.30.27        
-    ##  [71] MatrixGenerics_1.24.0       foreach_1.5.2              
-    ##  [73] stats4_4.6.1                MSnbase_2.38.1             
-    ##  [75] MALDIquant_1.22.3           ncdf4_1.24                 
-    ##  [77] generics_0.1.4              hms_1.1.4                  
-    ##  [79] S4Vectors_0.50.3            ggplot2_4.0.3              
-    ##  [81] scales_1.4.0                MsExperiment_1.14.0        
-    ##  [83] glue_1.8.1                  MsFeatures_1.20.0          
-    ##  [85] lazyeval_0.2.3              tools_4.6.1                
-    ##  [87] mzID_1.50.0                 data.table_1.18.6.1        
-    ##  [89] QFeatures_1.22.0            vsn_3.80.0                 
-    ##  [91] mzR_2.46.0                  enviPat_2.8                
-    ##  [93] fs_2.1.0                    XML_3.99-0.25              
-    ##  [95] grid_4.6.1                  impute_1.86.0              
-    ##  [97] tidyr_1.3.2                 MsCoreUtils_1.24.0         
-    ##  [99] patchwork_1.3.2             PSMatch_1.16.0             
-    ## [101] cli_3.6.6                   kableExtra_1.4.1           
-    ## [103] textshaping_1.0.5           viridisLite_0.4.3          
-    ## [105] S4Arrays_1.12.1             svglite_2.2.2              
-    ## [107] AnnotationFilter_1.36.0     pcaMethods_2.4.0           
-    ## [109] gtable_0.3.6                sass_0.4.10                
-    ## [111] digest_0.6.39               progressr_1.1.0            
-    ## [113] BiocGenerics_0.58.1         SparseArray_1.12.3         
-    ## [115] ggrepel_0.9.8               htmlwidgets_1.6.4          
-    ## [117] farver_2.1.2                htmltools_0.5.9            
-    ## [119] pkgdown_2.2.1               lifecycle_1.0.5            
-    ## [121] statmod_1.5.2               MASS_7.3-66
+    ##  [67] pillar_1.11.1               affyio_1.82.0              
+    ##  [69] BiocManager_1.30.27         MatrixGenerics_1.24.0      
+    ##  [71] foreach_1.5.2               stats4_4.6.1               
+    ##  [73] MSnbase_2.38.0              MALDIquant_1.22.3          
+    ##  [75] ncdf4_1.24                  generics_0.1.4             
+    ##  [77] hms_1.1.4                   S4Vectors_0.50.3           
+    ##  [79] ggplot2_4.0.3               scales_1.4.0               
+    ##  [81] MsExperiment_1.14.0         glue_1.8.1                 
+    ##  [83] MsFeatures_1.20.0           lazyeval_0.2.3             
+    ##  [85] tools_4.6.1                 mzID_1.50.0                
+    ##  [87] data.table_1.18.6.1         QFeatures_1.22.0           
+    ##  [89] vsn_3.80.0                  mzR_2.46.0                 
+    ##  [91] enviPat_2.8                 fs_2.1.0                   
+    ##  [93] XML_3.99-0.25               grid_4.6.1                 
+    ##  [95] impute_1.86.0               tidyr_1.3.2                
+    ##  [97] MsCoreUtils_1.24.0          patchwork_1.3.2            
+    ##  [99] PSMatch_1.16.0              cli_3.6.6                  
+    ## [101] textshaping_1.1.0           S4Arrays_1.12.1            
+    ## [103] AnnotationFilter_1.36.0     pcaMethods_2.4.0           
+    ## [105] gtable_0.3.6                sass_0.4.10                
+    ## [107] digest_0.6.39               progressr_1.1.0            
+    ## [109] BiocGenerics_0.58.1         SparseArray_1.12.3         
+    ## [111] ggrepel_0.9.8               htmlwidgets_1.6.4          
+    ## [113] farver_2.1.2                htmltools_0.5.9            
+    ## [115] pkgdown_2.2.1               lifecycle_1.0.5            
+    ## [117] statmod_1.5.2               MASS_7.3-66
